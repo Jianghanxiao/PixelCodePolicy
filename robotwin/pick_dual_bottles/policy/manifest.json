@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "pick_dual_bottles",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "native_action_horizon": 16,
+  "artifacts": {
+    "model.json": "fd3e33a4c650c27029dcc34fd9977db6664a7d52774272be8c808d2d8dac2853",
+    "parameters.npz": "0698a40059a5d401b29ef2cfa2f9ccedb123732f2470b88c5e14fd2cc6624282"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "platform": "real_world",
+  "task": "toast_preparation",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": false,
+  "robot_state_mode": "current",
+  "observation_cameras": [
+    "head",
+    "left_wrist",
+    "right_wrist"
+  ],
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "execution_stride": 16,
+  "artifacts": {
+    "fit_config.json": "e087b4b8fdf81e11af8b078030033347fe32073bca16b91d1183059a9bba0e48",
+    "parameters.npz": "b455631ad3d85672bb1a73cccccca4d54ace595b8ecf8a6d1cfbeabfe97d5ad2"
+  }
+}

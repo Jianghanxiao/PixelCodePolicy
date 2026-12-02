@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "hanging_mug",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "controller_config.json": "46f44b39e370e409df2899d2452487f766d396f09b5706f8c4a72df6e38239a0",
+    "parameters.npz": "b1f5567287d5ae68b164950b4d4728c7ec139dd0014d500a80fa92f022ffefba",
+    "task_structure.json": "ce2447710dbb7804c6ca639e36e5b2f46a9d9a8f11cc4dd594b07d04a9602758"
+  }
+}

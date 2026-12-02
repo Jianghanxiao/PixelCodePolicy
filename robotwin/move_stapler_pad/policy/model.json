@@ -1,0 +1,61 @@
+{
+  "stage": "FINAL_ALL50_REFIT",
+  "knots": 49,
+  "controller": "hybrid",
+  "grasp_geometry": "quadratic",
+  "axis_to_yaw": -1.0,
+  "mode_axis_weight": 0.03,
+  "direction_margin_min": 0.13574660420417786,
+  "hover_height": [
+    0.9980118870735168,
+    0.9981516301631927
+  ],
+  "duration_bounds": [
+    [
+      28,
+      43
+    ],
+    [
+      18,
+      22
+    ],
+    [
+      21,
+      22
+    ],
+    [
+      13,
+      16
+    ],
+    [
+      16,
+      42
+    ],
+    [
+      17,
+      22
+    ],
+    [
+      20,
+      20
+    ]
+  ],
+  "attainment_m": 0.025,
+  "attainment_rad": 0.3,
+  "pad_overlap_px": 32.0,
+  "feature_state": {
+    "confidence_min": 0.5,
+    "pad_jump_px": 10.0,
+    "object_jump_px": 6.0,
+    "identity_mse": 0.08
+  },
+  "controller_by_skill": [
+    "retrieval_curve",
+    "retrieval_curve",
+    "retrieval_curve",
+    "retrieval_curve",
+    "ridge_curve",
+    "retrieval_curve",
+    "ridge_curve"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "status": "FIXED_REFIT_SOURCE_ONLY",
+  "skills": [
+    "approach_acquire",
+    "lift_clear",
+    "carry",
+    "settle_release"
+  ],
+  "skill_graph": {
+    "approach_acquire": [
+      "lift_clear"
+    ],
+    "lift_clear": [
+      "carry"
+    ],
+    "carry": [
+      "settle_release"
+    ],
+    "settle_release": [
+      "done"
+    ]
+  },
+  "feature_config": {
+    "pad_solidity_min": 0.85,
+    "pad_area_ratio_min": 0.85,
+    "pad_area_ratio_max": 1.15,
+    "pad_update_px": 20.0,
+    "pad_width_height": [
+      27.033073219325928,
+      0.5406275942221481
+    ],
+    "source_update_px": 5.0,
+    "tracking_radius_px": 55.0,
+    "tracking_score_min": 0.9,
+    "tracking_gap_min": 0.12
+  },
+  "arm_split_u": 0.553125,
+  "controller_neighbors": 3,
+  "choices": {
+    "a0s0": {
+      "alpha": 3.0,
+      "neighbors": 3,
+      "mode": 1,
+      "gain": 1.0
+    },
+    "a0s1": {
+      "alpha": 0.001,
+      "neighbors": 3,
+      "mode": 0,
+      "gain": 1.0
+    },
+    "a0s2": {
+      "alpha": 3.0,
+      "neighbors": 3,
+      "mode": 1,
+      "gain": 1.0
+    },
+    "a0s3": {
+      "alpha": 0.001,
+      "neighbors": 3,
+      "mode": 0,
+      "gain": 0.0
+    },
+    "a1s0": {
+      "alpha": 0.001,
+      "neighbors": 1,
+      "mode": 0,
+      "gain": 1.0
+    },
+    "a1s1": {
+      "alpha": 0.001,
+      "neighbors": 3,
+      "mode": 0,
+      "gain": 1.0
+    },
+    "a1s2": {
+      "alpha": 3.0,
+      "neighbors": 3,
+      "mode": 1,
+      "gain": 1.0
+    },
+    "a1s3": {
+      "alpha": 0.03,
+      "neighbors": 1,
+      "mode": 1,
+      "gain": 1.0
+    }
+  },
+  "boundary_position_m": [
+    0.012,
+    0.01,
+    0.012,
+    0.01
+  ],
+  "boundary_angle_rad": [
+    0.14,
+    0.12,
+    0.14,
+    0.12
+  ],
+  "continuation_budget_commands": [
+    160,
+    32,
+    96,
+    70
+  ],
+  "closed_threshold": 0.08,
+  "open_threshold": 0.92,
+  "goal_distance_px": 18.0,
+  "interaction_motion_min_m": 0.022086758521462475,
+  "nominal_only": true,
+  "goals": [
+    "Track one source cylinder through acquisition and placement on the blue planar marker."
+  ],
+  "constraints": [
+    "Keep the passive measured arm parked.",
+    "Preserve the acquired grasp reference and demonstrated relative wrist turn during carry.",
+    "Retain close and release ramps and target descent."
+  ],
+  "uncertain": [
+    "RGB does not establish contact, forces, support, or physical success.",
+    "No demonstrated failure recovery is available."
+  ],
+  "fitted_component_refit_methods": {
+    "background": "Pixelwise median of initial RGB over all refit IDs.",
+    "pad_extent": "Least squares width from height for unoccluded initial markers; same reliability selection.",
+    "visual_calibration": "Retain selected detector/updater and fixed evidence gates; recompute source/marker ranges diagnostics from refit set.",
+    "skill_samples": "Rebuild each skill from its own causal FeatureState at native16 entries.",
+    "regressions": "Refit selected ridge endpoint/residual coefficients with locked alpha/features/mode; source XYZ uses geometry-only columns.",
+    "placement_geometry": "Shared21parameter polynomial marker-to-world map plus fixed tool-frame offset, ridge1e-6, rebuilt from final measured poses and own causal carry-entry marker.",
+    "templates": "Rebuild resampled65-node paths, duration banks and entry-feature normalization for all IDs.",
+    "arm_selector": "Recompute separating initial-source image coordinate from refit arm labels.",
+    "support": "Recompute normalized entry nearest-neighbor95percentile radius.",
+    "execution_budgets": "Recompute demonstrated phase max duration times2; preserve fixed gate formulas.",
+    "source_contact_strengths": "Recompute fit-only leave-one-out ridge selection on the refit IDs using the same five-alpha grid separately for geometry XYZ and shape/color quaternion.",
+    "carried_orientation": "Refit mean sign-invariant world-relative acquired-to-final rotation per arm; keep measured acquired reference at runtime.",
+    "gripper_profiles": "Refit mean native14-row close/open measured profiles and per-entry postclose gaps; retain final six settling rows.",
+    "interaction_effect_threshold": "Recompute half the10percentile measured lift-skill translation, floor5mm; keep selected pixel confidence/identity and contradiction support constants unchanged.",
+    "feature_and_attainment_thresholds": "Prelocked source-selected constants remain identical, including RGB thresholds, morphology, shape/identity support, confidence, geometry-update and measured-attainment limits. Only data-derived marker extent and interaction-motion threshold are re-estimated by fixed formulas.",
+    "precision_contact_controllers": "Preserve stationary closing/opening geometry. Refit90percentile pre-opening native translation/angular steps and use cubic measured-entry descent before the fixed opening interval."
+  }
+}

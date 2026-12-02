@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "place_phone_stand",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "348d49d2e002229664f9525d7f0e700536de35a971ec3141032c87c51ed1198c",
+    "task_structure.json": "12ffa0c44341fa400d43ccaa0241af76d6d680e93fd257bc113709973d915d2c"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "put_object_cabinet",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "fcc6b6f4d15b8d34d73d17a04595dc4e26d5ec547391c08e32a4b2f4ce0dd8bf",
+    "task_structure.json": "4c23e7d88d429ceced01315e59556f3f2691068c6a994791f1df8345b7048bfe"
+  }
+}

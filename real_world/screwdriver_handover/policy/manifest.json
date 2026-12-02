@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "platform": "real_world",
+  "task": "screwdriver_handover",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "observation_cameras": [
+    "head"
+  ],
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "horizon": 16,
+  "execute_action_steps": 8,
+  "artifacts": {
+    "parameters.npz": "40b3035e5598dab1d9003df712269f8e6f61b73610e1b7a02884153ea2092917",
+    "task_structure.json": "d5fbd86da41ac64cba8b77269f74bf818c1ffa0608767b6cb7b28911a7a1a62b",
+    "selection.json": "ad8bd4829777aac3033459ce233228f7c461b75a376f22d4904a7b74c0dac1d3"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "status": "FIXED_COMPLETE_POPULATION_REFIT",
+  "identities": [
+    "blue-label transparent bottle",
+    "red-label dark bottle",
+    "gold patterned bottle"
+  ],
+  "controller": "ridge",
+  "controller_variant": "canonical_matched",
+  "regularization": 0.001,
+  "model_keys": [
+    "mu",
+    "scale",
+    "coef",
+    "durcoef",
+    "x",
+    "y",
+    "d",
+    "duration_min",
+    "duration_max",
+    "condition",
+    "low",
+    "high",
+    "entry_states",
+    "entry_identity"
+  ],
+  "special_modes": [
+    "fallen",
+    "lying"
+  ],
+  "side_cut_pixel": 173.5,
+  "selection": "left-side sources first; descending source-base image y within side; reassess current reliable source geometry at each own skill entry",
+  "vision": {
+    "min_area": [
+      133.0,
+      90.0,
+      164.0
+    ],
+    "method_agreement_px": [
+      20.126052878140218,
+      1.2772327489797874,
+      3.5041218471162914
+    ],
+    "revision_radius_px": [
+      1.0,
+      1.90967096382311,
+      4.5392709964522915
+    ],
+    "source_geometry_low": [
+      [
+        62.204,
+        7.675572519083969,
+        71.0,
+        55.0
+      ],
+      [
+        57.55481727574751,
+        8.47391304347826,
+        69.0,
+        54.0
+      ],
+      [
+        51.513790891597175,
+        9.963414634146341,
+        63.0,
+        22.370000000000005
+      ]
+    ],
+    "source_geometry_high": [
+      [
+        309.40061162079513,
+        88.24365482233503,
+        297.0,
+        119.0
+      ],
+      [
+        317.0777777777778,
+        74.2693661971831,
+        311.0,
+        119.0
+      ],
+      [
+        309.552752293578,
+        88.47477064220183,
+        311.0,
+        118.0
+      ]
+    ],
+    "calibration": "FIT source appearance envelopes; HSV/normalized-RGB agreement plus one-pixel raster tolerance; static revision radius is empirical 90th percentile, only diagnostic and never an update veto",
+    "departure_absent_max": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "departure_present_min": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "departure_occlusion_max": [
+      0.0,
+      0.0,
+      0.045674531155474894
+    ]
+  },
+  "special_mode_selector": "Nearest same-identity current causal design; rare bank contains every classified member of the refit population.",
+  "release_center_xyz": [
+    -0.35719364881515503,
+    -0.1013639084994793,
+    0.9305946528911591
+  ],
+  "release_radius_m": 0.002335014980817523,
+  "release_grip_min": 0.5276381909547738,
+  "release_verification": "Measured decision-boundary witness near learned disposal locus with open receiver; absence of a witness is unknown, not an automatic nominal stop; a currently closed receiver continues final release.",
+  "source_annotations": {
+    "rule": "lower-border appearance -> fallen; direct blue measured first-grasp z above fixed cut -> lying",
+    "lying_blue_direct_z_cut_m": 0.870320200920105,
+    "no_episode_id_overrides": true
+  },
+  "execution": "whole source-grasp through left release; native16 predictions; actually-issued cursor only; no internal nominal replanning",
+  "outcome": "source departure plus measured release proxy; destination containment unknown",
+  "graph": [
+    "select_source",
+    "collect_direct OR collect_transfer OR sparse_changed_source",
+    "verify_measured_release_and_source_effect",
+    "select_remaining_source OR terminal"
+  ],
+  "unsupported_retry": "Only a fresh geometrically changed valid source can re-enter; unchanged contradicted effect is lack of progress, not visit-count exhaustion"
+}

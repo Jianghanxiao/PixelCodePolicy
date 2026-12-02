@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "place_bread_basket",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "e7c03b0a1538407821be3b8b940776da910c57c4718bfdc413cc188b8abd0c9c",
+    "structure.json": "dc3b2fe38b639321af1d1f2ec33b82cd023c14a32abeee3ad20016bcb0c2e37f"
+  }
+}

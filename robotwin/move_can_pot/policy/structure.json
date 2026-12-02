@@ -1,0 +1,40 @@
+{
+  "status": "ALL_DATA_FIXED_CHOICE_REFIT",
+  "nodes": [
+    "acquire",
+    "carry_place",
+    "release"
+  ],
+  "graph": [
+    "acquire -> carry_place -> release"
+  ],
+  "modes": {
+    "0": "left top grasp",
+    "1": "right top grasp",
+    "2": "left low side grasp"
+  },
+  "calibration": {
+    "can_area_fraction_range": [
+      0.0020963541666666665,
+      0.06708333333333333
+    ],
+    "can_fill_min": 0.21881533101045295,
+    "pot_refresh_distance": 1.0712042134796531,
+    "pot_fraction_range": [
+      0.05929539295392954,
+      0.8536585365853658
+    ],
+    "can_jump_distance": 0.15415297870911568,
+    "goal_tolerance": 0.09,
+    "acquire_motion_min": 0.002,
+    "closed_grip_max": 0.1,
+    "open_grip_min": 0.9,
+    "close_settlement_budget": 16,
+    "calibration_sources": "Fitting episodes only: initial geometry, observed image drift, and event-aligned boundary relations."
+  },
+  "ridge": 10.0,
+  "feature_set": "base",
+  "sample_count": 65,
+  "native_horizon": 16,
+  "transitions": "Measured endpoint attainment and noncontradicted task effect permit advancement. Unsupported outcomes retain stage and can resume when later evidence supports it."
+}

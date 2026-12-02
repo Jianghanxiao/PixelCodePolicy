@@ -1,0 +1,7 @@
+*.npz binary
+*.npy binary
+*.gz binary
+*.gif binary
+# Agent-written records are data, not source code, for GitHub's language statistics.
+real_world/**/*.json linguist-generated
+robotwin/**/*.json linguist-generated

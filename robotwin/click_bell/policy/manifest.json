@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "click_bell",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "controller_config.json": "efd4c2db1cc15d63a7ebf5a059a27b5c43adce4dccf5626328a34ddaa6d14bf5",
+    "parameters.npz": "2dd1115b299e3d30f99bc66624d7f87441cca8871b5cad9896fcebb0df7ded3d"
+  }
+}

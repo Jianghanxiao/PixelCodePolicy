@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "platform": "real_world",
+  "task": "whiteboard_erasing",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "observation_cameras": [
+    "head",
+    "wrist_1",
+    "wrist_2"
+  ],
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "horizon": 16,
+  "execute_action_steps": 4,
+  "artifacts": {
+    "parameters.npz": "f6f8d5904c244f3307820825a826b386d40542fa19aeb055ca9564448febbe7d",
+    "semantic_template.npz": "b03eef90322c8eed78d85f40946dc697b3e628e6792bfaf2a60666f263f194ee",
+    "structure.json": "c5aef7a4fe0923164e2ff115df073f3fc1079b4287054df3ad1eecde117d7446"
+  }
+}

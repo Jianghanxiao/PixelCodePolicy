@@ -1,0 +1,63 @@
+{
+  "status": "final",
+  "skills": [
+    {
+      "name": "acquire_object",
+      "precondition": "supported initial source and container; arm selected by source side",
+      "effect": "object grasp geometry acquired; physical contact unknown under occlusion"
+    },
+    {
+      "name": "place_and_release",
+      "precondition": "completed acquisition motion; contact may be unknown",
+      "effect": "object released into container; interior change checked when clear"
+    },
+    {
+      "name": "retract_and_acquire_container",
+      "precondition": "object release program completed",
+      "effect": "object arm retracted; opposite handle grasp"
+    },
+    {
+      "name": "lift_container",
+      "precondition": "container fingers closed after approach",
+      "effect": "container lifted with object; observed container motion + measured lift"
+    }
+  ],
+  "graph": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "feature_limits": {
+    "object_jump": 15.0,
+    "container_jump": 12.0
+  },
+  "attainment_tolerance_m": 0.025,
+  "interior_change_threshold": 0.04394781622234827,
+  "lift_evidence_m": 0.015,
+  "lift_visual_px": 2.0,
+  "container_grasp_z_by_type": [
+    1.031538963317871,
+    1.023323655128479
+  ],
+  "container_type_z_delta": -0.00821530818939209,
+  "motion_support": "template mode is preserved; per-arm affine geometry adaptation selected by development",
+  "selected_controller": "appearance_factored_geometry",
+  "factorized": true,
+  "native_horizon": 16,
+  "observation_cadence": "one current head RGB / current measured state packet per native horizon16 decision; no internal observations",
+  "effect_semantics": "three-valued unknown/supported/contradicted; no contact labels or collection commands provided",
+  "retry_support": "only supported pre-first-command replan after two consistent changed object detections; no demonstrated physical failed-grasp recovery",
+  "material_endpoint_error_m": 0.1,
+  "material_endpoint_rotation_deg": 60.0,
+  "boundary_settle_commands": 32,
+  "boundary_progress_min_score": 0.005
+}

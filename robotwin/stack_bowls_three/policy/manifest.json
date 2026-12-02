@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "stack_bowls_three",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "configuration.json": "5828283badf0e999ef03d1fb585f929b0a038e46d707a615673cf6fd0b99bb1d",
+    "parameters.npz": "705ee67c65b8a285a0ed88d725502f5db960b074d85614c506f16712370b6d08"
+  }
+}

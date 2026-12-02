@@ -1,0 +1,32 @@
+{
+  "confidence": [
+    0.56,
+    0.7,
+    0.6,
+    0.55
+  ],
+  "entry_blend_actions": [
+    22,
+    14,
+    14,
+    16,
+    16,
+    18
+  ],
+  "execution_stride": 16,
+  "fps": 15,
+  "holdout_residue": 4,
+  "lever_observation_wait_actions": 16,
+  "plate_bread_area": 425,
+  "stationary_bread_px": 9,
+  "update_radii_px": [
+    10,
+    5,
+    10,
+    15
+  ],
+  "wrist_bread_area": [
+    405,
+    340
+  ]
+}

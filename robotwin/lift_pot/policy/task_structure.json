@@ -1,0 +1,82 @@
+{
+  "continuation_budget_commands": 128,
+  "skills": [
+    {
+      "name": "prepare",
+      "depends_on": null,
+      "precondition": "object identity available; measured state valid",
+      "expected_effect": "both grippers near .5",
+      "verification": "measured grippers and EE attainment"
+    },
+    {
+      "name": "approach_handles",
+      "depends_on": "prepare",
+      "precondition": "prepared bilateral grippers",
+      "expected_effect": "both wrists at learned precontact geometry",
+      "verification": "measured attainment; object visibility can be unknown"
+    },
+    {
+      "name": "seat_handles",
+      "depends_on": "approach_handles",
+      "precondition": "approach completed and object geometry retained",
+      "expected_effect": "short inward/downward motion to side handles",
+      "verification": "measured attainment; contact not certified by RGB alone"
+    },
+    {
+      "name": "acquire",
+      "depends_on": "seat_handles",
+      "precondition": "contact motion completed",
+      "expected_effect": "bilateral grippers closed; attachment still unverified",
+      "verification": "measured bilateral closure; object visibility recorded separately"
+    },
+    {
+      "name": "raise",
+      "depends_on": "acquire",
+      "precondition": "closure observed",
+      "expected_effect": "fresh object centroid moves upward with wrist rise",
+      "verification": "fresh image rise required to label completion"
+    }
+  ],
+  "vision": {
+    "threshold": 190,
+    "min_score": 0.8433024049428475,
+    "static_jump_px": 4.0,
+    "lift_jump_px": 45.0,
+    "angle_jump_rad": 0.18
+  },
+  "attainment_position_m": [
+    0.012,
+    0.025,
+    0.015,
+    0.015,
+    0.015
+  ],
+  "attainment_orientation_rad": [
+    0.12,
+    0.16,
+    0.12,
+    0.12,
+    0.12
+  ],
+  "verified_rise_px": 17.069689789959217,
+  "boundaries": "initial preparation to row24; contact begins16 rows before first post-row20 gripper target below .49; closure plus23 rows; final measured pose",
+  "execution": "16 native absolute targets; pad skill boundary to next decision; advance only on actual-issued callback and measured attainment; no demonstrated failure recovery",
+  "inferred_task": {
+    "goal": "Raise the observed single lidded vessel with simultaneous opposing side-handle grasps.",
+    "entity_identity": "Enclosed lid appearance with a neutral-gray elongated central handle; no semantic labels or object poses supplied.",
+    "arm_roles": "Both arms approach opposite sides and remain paired through closure and lift.",
+    "coordinate_units": "metres for measured world-frame EE xyz; wxyz quaternions; no privileged object frame",
+    "closed_span_m_range": [
+      0.43828317523002625,
+      0.4451916217803955
+    ],
+    "mean_lift_m_range": [
+      0.0977121889591217,
+      0.10182583332061768
+    ],
+    "lift_relative_displacement_p95_m": 0.003912623262231562,
+    "necessary_vs_incidental": "Bilateral contact, preserved grasp geometry and visible upward object motion are supported goals. Exact initial pose, image coordinates, number of frames and route details are demonstrated support rather than universal task requirements.",
+    "avoidance": "Preserve observed elevated approach, orientation evolution and bilateral clearance; no obstacle geometry or collision labels are available."
+  },
+  "attainment_threshold_note": "These pose/orientation thresholds govern finishing a nominal trajectory, not task success; they are conservative numerical envelopes around held-out model errors. They cannot certify contact."
+}

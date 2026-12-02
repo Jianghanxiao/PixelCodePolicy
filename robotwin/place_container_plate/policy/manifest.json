@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "place_container_plate",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "093ed7035b21330112335b5df4e2c9199770a02ac6d1e8a81514389112b5365b",
+    "task_structure.json": "36804c01f52e50b9656b2fccaa1108ddaf8fab7394d986942fe6e537b330dda5"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "move_pillbottle_pad",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "49c7e1b6bbbb4851c37620881138deed8407f6a12840f7d3ad4d46fe8a477fea",
+    "structure.json": "92b69c21f366fdc808030615041bae4a8e43732f6c4e97778d6fe057367d675b"
+  }
+}

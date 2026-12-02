@@ -1,0 +1,13 @@
+{
+  "red_full_fraction": 0.85,
+  "red_jump": 0.015,
+  "arm_split_u": 0.5576418603081521,
+  "attainment_m": 0.035,
+  "lift_displacement_min": 0.0133887,
+  "stationary_tool_max": 0.004,
+  "feature_method": "rgb",
+  "features": "xy_tool_state",
+  "degree": 1,
+  "ridge": 0.01,
+  "measured_lift_min_m": 0.02
+}

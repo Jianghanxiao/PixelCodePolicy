@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "platform": "real_world",
+  "task": "towel_folding_new_appearance",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": false,
+  "robot_state_mode": "current",
+  "observation_cameras": [
+    "head"
+  ],
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "execution_prefix": 1,
+  "execute_action_steps": 1,
+  "artifacts": {
+    "adaptation.npz": "bb076d6253d4b1314d8968d1a0c21de91c3e6f8d2973f813575767a299526c92",
+    "parameters.json": "5241508cb4cfb06e3dc5242edb7a4116e1cc2f8fac998cec6449b5f7a66e170f",
+    "policy.py": "f1f10a5da0e332c6d6ac41dd6e545090f663f192ecd7d06648e8ce798dad94e4",
+    "prior.npz": "3a38a05aaebe36f81505b4f7380d27d052976aacf2d63af898e8cab19a1f990e",
+    "prior_config.json": "6dc50f690e42c26c8a7102df428081c15ed0d6f08e188ff25bfc4a5cdefcd934",
+    "vision.py": "8269677d8708597575185923e29806f067a94b3112e1c9f0d4a6c1dadd7db8c9"
+  }
+}

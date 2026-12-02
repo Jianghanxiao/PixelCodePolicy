@@ -1,0 +1,55 @@
+{
+  "inferred_from": "nonreserved RGB and measured pose/gripper sequences only",
+  "goal": "Move the separated small upright cylinder into the container, release it, then grasp and raise the container with the opposite arm.",
+  "arm_modes": {
+    "0": "cylinder initially left: left primary, right container lift",
+    "1": "cylinder initially right: right primary, left container lift"
+  },
+  "skills": [
+    {
+      "name": "approach_and_grasp_cylinder",
+      "precondition": "separated cylinder and container identities supported",
+      "effect": "cylinder grasp; visually occluded contact may remain unknown",
+      "dependencies": []
+    },
+    {
+      "name": "transfer_and_release_cylinder",
+      "precondition": "completed approach and measured primary closure",
+      "effect": "cylinder appearance inside container after primary release",
+      "dependencies": [
+        0
+      ]
+    },
+    {
+      "name": "withdraw_and_grasp_container_handle",
+      "precondition": "primary release; contained cylinder evidence supported or unknown",
+      "effect": "primary withdrawal and opposite handle grasp",
+      "dependencies": [
+        1
+      ]
+    },
+    {
+      "name": "raise_container",
+      "precondition": "opposite measured closure and completed reach",
+      "effect": "container upward pixel motion with closed opposite gripper",
+      "dependencies": [
+        2
+      ]
+    }
+  ],
+  "segmentation": "three observed gripper midpoint events +8-frame settling, rounded upward to next native 16-action decision boundary; remaining final lift",
+  "critical_intervals": "primary and opposite grasp ramps +/-8 frames, transfer orientation, release, handle alignment, final 46-51 mm rise",
+  "nominal_graph": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "replanning": "Continue unattained motion tail from current measured feedback; no grasp-reset or free-space recovery invented. Missing task effects remain unknown.",
+  "constraints": [
+    "Preserve the carried cylinder grasp geometry and full orientation path through transfer.",
+    "Release the cylinder before starting the opposite handle interaction.",
+    "Keep the primary arm withdrawal and opposite reach coordinated.",
+    "Use same-family container support; preserve nearest motion branch."
+  ]
+}

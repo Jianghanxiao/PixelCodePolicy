@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "platform": "real_world",
+  "task": "nested_doll_assembly",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "observation_cameras": [
+    "head"
+  ],
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "horizon": 16,
+  "command_rate_hz": 15,
+  "artifacts": {
+    "parameters.npz": "0374e5843046f09d0c904b44d5b79597bad82e29c348abdd0f30a3cabbf1ac7b",
+    "policy.py": "9ad6f52fc9bdf968d52f3c7e280125b26bd2d618e913cb19f262e4eb63106e04"
+  }
+}

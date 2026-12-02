@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "lift_pot",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": false,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "76ab14383056c2ca3705db288cae3a5df452c63d433cb18c0f0e141504c815d9",
+    "task_structure.json": "63721b6e6c5d507124674883d1d4a05e46a0a8bd695bd8f1b3e3320376bd8ac2"
+  }
+}

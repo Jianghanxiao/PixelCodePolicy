@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "place_dual_shoes",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "54eb05bee6ff7c4650fcc102c21a2c1f6cbfd98a36f14779f69663a1f256c483"
+  }
+}

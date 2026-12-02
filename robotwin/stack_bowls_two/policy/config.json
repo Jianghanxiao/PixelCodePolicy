@@ -1,0 +1,70 @@
+{
+  "feature_method": "hsv",
+  "feature_center": "centroid",
+  "base_center": [
+    174.97719385225582,
+    150.10564053537286
+  ],
+  "base_exclusion_radius": 30.058121675123356,
+  "base_detection_radius": 34.41580998725321,
+  "source_update_radius": 65.0,
+  "correspondence_margin": 4.764567691097915,
+  "arm_split_x": 177.97536289944406,
+  "controller": "ridge",
+  "ridge": 0.3,
+  "duration_controller": "ridge",
+  "duration_ridge": 10.0,
+  "closed_measured_max": 0.25,
+  "open_measured_min": 0.75,
+  "acquisition_open_contradiction": 0.9,
+  "effect_displacement_min": 33.14474448633868,
+  "unchanged_source_radius": 9.52913538219583,
+  "attainment_position_tolerance": 0.06781317938410614,
+  "attainment_angle_tolerance": 0.16289229340618588,
+  "horizon": 16,
+  "skill_names": [
+    "acquire_base",
+    "place_base",
+    "acquire_top",
+    "place_top_and_clear"
+  ],
+  "final_to_base_area_ratio_support": [
+    0.6385052802599513,
+    2.1942148760330578
+  ],
+  "final_to_base_center_shift_support": 21.41006197523032,
+  "appearance_support": {
+    "full": {
+      "area": [
+        627.9,
+        4675.2
+      ],
+      "aspect": [
+        0.4636363636363636,
+        1.8214285714285712
+      ],
+      "fit_object_count": 66
+    },
+    "cropped": {
+      "area": [
+        176.04999999999998,
+        4563.2
+      ],
+      "aspect": [
+        0.1894736842105263,
+        1.7307692307692306
+      ],
+      "fit_object_count": 34
+    }
+  },
+  "reacquisition_consistency_radius": 9.52913538219583,
+  "feature_calibration": {
+    "static_16row_jitter_p99_px": 3.1763784607319434,
+    "placement_cluster_count": 55,
+    "initial_order_margin_min_px": 1.996276620311292,
+    "left_source_max_x": 126.21540590405904,
+    "right_source_min_x": 229.7353198948291
+  },
+  "entry_representation": "full",
+  "attainment_threshold_provenance": "1.25 times training endpoint residual p99, with 5mm/0.03rad numerical floors; diagnostic, not task-effect proof"
+}

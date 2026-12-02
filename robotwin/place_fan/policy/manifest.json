@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "place_fan",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "4a0086599360c138b9448e7ce2adf643e5921e84983c48e33a7cb98d3035d769"
+  }
+}

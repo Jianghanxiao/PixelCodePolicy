@@ -1,0 +1,147 @@
+{
+  "status": "final",
+  "skills": [
+    "approach",
+    "secure",
+    "lift",
+    "transport_place",
+    "release_settle"
+  ],
+  "graph": [
+    [
+      "approach",
+      "secure"
+    ],
+    [
+      "secure",
+      "lift"
+    ],
+    [
+      "lift",
+      "transport_place"
+    ],
+    [
+      "transport_place",
+      "release_settle"
+    ]
+  ],
+  "calibration": {
+    "feature_min_confidence": 0.8,
+    "stationary_update_px": {
+      "pad": 5.0,
+      "mouse": 5.0
+    },
+    "verification_confidence": 0.995,
+    "arm_split_x": 0.0,
+    "attainment_position_m": [
+      0.010389845942352524,
+      0.010389845942352524,
+      0.019251963276696635,
+      0.010389845942352524,
+      0.010389845942352524
+    ],
+    "attainment_orientation_rad": 0.3141592653589793,
+    "tracking_wait_budget": [
+      61,
+      23,
+      12,
+      65,
+      20
+    ],
+    "closed_gripper": 0.2,
+    "on_region_distance_px": 15.0,
+    "off_region_distance_px": 35.0
+  },
+  "calibration_evidence": {
+    "position_gate": "contact envelope=one quarter minimum FIT fitted minor footprint; lift envelope=one fifth minimum FIT lift displacement; geometry-derived engineering tolerance, not certified tracking/success threshold",
+    "minor_footprint_fit_range_m": [
+      0.041559383769410096,
+      0.09732302206508826
+    ],
+    "position_p99_step_m": [
+      0.022796424691952633,
+      0.0005626353249133022,
+      0.012612918486842506,
+      0.016180811962240808,
+      0.0001898833498924694
+    ],
+    "tracking_budget": "largest demonstrated corresponding skill duration",
+    "feature_update": "FIT typed-mask consistency and source-only feature probe; shape confidence is not a probability"
+  },
+  "goals": [
+    "Move the dark rounded object from its initial support to the flat quadrilateral region",
+    "Preserve a closed grasp and object-to-gripper relation during lift and transport",
+    "Align the final long axis with the region as demonstrated, release without a demonstrated retract"
+  ],
+  "constraints": [
+    "One arm moves; arm choice correlates with source lateral position",
+    "Approach while open; close near the low contact pose; lift before lateral transfer; open only after descent",
+    "Keep inactive arm at its measured pose; do not invent post-contact recovery"
+  ],
+  "verification": {
+    "secure": "measured closure is gripper evidence only; grasp remains unknown when occluded",
+    "lift": "visually displaced source may support movement; contrary evidence must match source identity",
+    "place": "Untracked post-contact contours remain unknown; no placement success/failure without supported identity",
+    "unknown": "continue supported nominal execution, never treat absence as success",
+    "measured_gripper": "stage0/4 opening >=.8; stage1/2/3 closure <=.2; bounded endpoint continuation and explicit unsupported gripper nonattainment"
+  },
+  "retry_support": "Await fresh initial geometry on missing or ambiguous initial detection; no demonstrated post-contact retry. Significant tracking/effect contradiction terminates with explicit unsupported status.",
+  "precision_intervals": [
+    "Last approach/contact",
+    "Measured closing ramp and dwell",
+    "Maintained grasp through lift and rotation",
+    "Last transport/descent and release"
+  ],
+  "fitting_semantics": "successor measured RAW16 as pose targets; original collection commands unavailable",
+  "horizon": 16,
+  "observation_cadence": "native horizon16; current RGB/state at each decision; terminal skill suffix padded with endpoint until next observation",
+  "source_partition": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    28,
+    30,
+    31,
+    32,
+    33,
+    35,
+    36,
+    37,
+    38,
+    40,
+    41,
+    42,
+    43,
+    45,
+    46,
+    47,
+    48
+  ],
+  "reserved_test_unopened": [
+    9,
+    19,
+    29,
+    39,
+    49
+  ]
+}

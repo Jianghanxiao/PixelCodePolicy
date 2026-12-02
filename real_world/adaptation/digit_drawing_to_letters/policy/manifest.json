@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "platform": "real_world",
+  "task": "digit_drawing_to_letters",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "observation_cameras": [
+    "head",
+    "wrist_2"
+  ],
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "prediction_horizon": 16,
+  "execution_prefix": 1,
+  "execute_action_steps": 1,
+  "nominal_hz": 15,
+  "artifacts": {
+    "calibration_ink.py": "5ccd0caa23b4d7aa5059b0ac9f64e28b862f6b7f315566eae046261477e96c7a",
+    "contact_model.npz": "7e129d1fe1b99a1a61cbf1c901619ad9c84241259f78cc5c03597d45872a6b59",
+    "continuous.py": "311df5aa6aa3171e2d51fa00477f59ed519b28c5de59a3a4d6fce620e715fc66",
+    "geometry.npz": "d2a3e38ce0b080bbf06af5bdf460a67b9f5169ad8051b921f71a982a7909b338",
+    "ink_route.py": "a4b2aa4f1e44474be5d9cfc155ac84af0583e1166f8635db872f00cd4af9752e",
+    "metric_effect.py": "89d0a97aa0476d0e3c1dab09f0577486fcec6e95f48bf2617e62113194e8a0ef",
+    "metric_motion.py": "2ac6ff20d5ca8f80b55ddb64723ec79e9a2f6116f6af6b00d4ebe595da74dcf1",
+    "metric_plane.npz": "a8119049457bf74a8329f9672fc0f28f44593bd59b8925665ed9a2a72e54aaeb",
+    "policy.py": "8743ce9d54d4b0472a6b09af4a19a31f32dbe3b9bd3523bb287e4be7cc8d574f",
+    "prior_parameters.npz": "12246b29947a4bb6742c63d0f42c918d05b387296b3a25ab44c3dcba00d1c07a",
+    "stroke_decode.py": "6f3bfcc6b244f6181352a6305b668dd38f830cc466856e7e28d7ece24494962b",
+    "stroke_geometry.py": "5588d67e60316107c809707e2f9e7c64cf172a81f4d13a665aa69bf75befb1d0",
+    "stroke_groups.py": "658930c24aa67e424f89004f65a0a69c1b36ef227c6f772e1d133ad7bf47baee",
+    "temporal.py": "b3320dfccc78dad2a663ef11a986767681ac6191b11a4b6a0dc3f6fb1f5ab754"
+  }
+}

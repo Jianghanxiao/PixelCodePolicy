@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "platform": "real_world",
+  "task": "small_pin_insertion_moving_light",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "observation_cameras": [
+    "head"
+  ],
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "prediction_horizon": 16,
+  "execution_prefix": 1,
+  "execute_action_steps": 1,
+  "artifacts": {
+    "appearance.npz": "318ce51ff338a828a8088c652a7cdd2a639be64898471059e6ad3df36a5d5093",
+    "motion.npz": "72e5a677d120bb25c90182c2cb210ed5ed35e03b920c4714ee34c26f24f5a7e2",
+    "task_structure.json": "7bbbaa76ce8ea4ebfedf7f0b78eb69b01f17c059d467e61203a74fadeca7b4be"
+  }
+}

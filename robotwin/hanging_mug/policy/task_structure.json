@@ -1,0 +1,84 @@
+{
+  "status": "REFITTED_FIXED_ALL_DATA",
+  "inferred_goal": "Move the handled vessel from its initial tabletop location through a second grasp and suspend it at the gray upright fixture.",
+  "evidence": "Native head RGB and measured bimanual poses/gripper ramps; no privileged object state or success labels.",
+  "skills": [
+    {
+      "name": "acquire_left",
+      "entry": "Own causal FeatureState and current measured RAW16 at a native decision boundary",
+      "expected_effect": "Left vessel grasp",
+      "verification": "Measured closure; actual contact unknown under head occlusion"
+    },
+    {
+      "name": "transfer_and_set",
+      "entry": "Own causal FeatureState and current measured RAW16 at a native decision boundary",
+      "expected_effect": "Vessel set in central handoff region and left grip open",
+      "verification": "Current chromatic vessel in learned handoff support; missing image evidence unknown"
+    },
+    {
+      "name": "acquire_right",
+      "entry": "Own causal FeatureState and current measured RAW16 at a native decision boundary",
+      "expected_effect": "Right vessel grasp",
+      "verification": "Measured closure plus handoff identity; contact unknown"
+    },
+    {
+      "name": "orient_and_carry",
+      "entry": "Own causal FeatureState and current measured RAW16 at a native decision boundary",
+      "expected_effect": "Vessel reoriented and carried toward fixture",
+      "verification": "Preserve remembered measured deposit-to-grasp geometry; no arbitrary in-skill replans"
+    },
+    {
+      "name": "seat_release_retreat",
+      "entry": "Own causal FeatureState and current measured RAW16 at a native decision boundary",
+      "expected_effect": "Vessel near fixture after release and wrist withdrawal",
+      "verification": "Current chromatic vessel/fixture proximity; handle engagement not certified"
+    }
+  ],
+  "dependencies": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "handoff_pixel_support": [
+    156.60609418282547,
+    160.0327022375215,
+    191.6056338028169,
+    199.94868421052632
+  ],
+  "final_object_fixture_delta_support": [
+    [
+      -70.30366010012617,
+      -69.063713626386
+    ],
+    [
+      5.783455384905551,
+      -15.571148551401947
+    ]
+  ],
+  "critical_intervals": "Pregrasp descent, both 14-row closing/opening ramps, set-down, right wrist curved reorientation, fixture insertion and release",
+  "motion_modes": "Three initial-shape selected object/gripper families preserved across held-object skills. Measured right x thresholds are a fallback only when family history is absent.",
+  "singleton_terminal_mode": "FIT episode7 has a long articulated retreat not causally identifiable. Stored training path contributes to robust fit; no unsupported branch trigger invented.",
+  "avoidance_constraints": [
+    "Retain pregrasp clearance and all taught full orientation paths.",
+    "Carry contact-relative geometry across skills; keep opposite arm trajectory.",
+    "No speculative recovery motions beyond demonstrated segment completion."
+  ],
+  "unknowns": [
+    "Grasp/contact state",
+    "Handle engagement and true success",
+    "Counterfactual recovery applicability"
+  ]
+}

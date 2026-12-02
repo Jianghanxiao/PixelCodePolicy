@@ -1,0 +1,427 @@
+{
+  "feature_variant": "grouped",
+  "feature_bounds": {
+    "phone": {
+      "lower": [
+        -27.49346389770507,
+        94.1918960571289,
+        -1.58,
+        23.60822105407715,
+        48.39949417114258,
+        929.65
+      ],
+      "upper": [
+        378.18208541870115,
+        241.1685317993164,
+        1.58,
+        56.031558990478516,
+        105.68605041503906,
+        4072.85
+      ],
+      "score_min": 0.32992371755309796
+    },
+    "support": {
+      "lower": [
+        61.133795763777066,
+        48.5,
+        20.0,
+        33.9,
+        356.45000000000005,
+        -0.3
+      ],
+      "upper": [
+        274.71530032417917,
+        168.5,
+        52.0,
+        109.1,
+        3290.05,
+        1.3
+      ],
+      "score_min": 0.3381786616161616
+    }
+  },
+  "area_ratio": {
+    "phone": [
+      0.72,
+      1.35
+    ],
+    "support": [
+      0.72,
+      1.35
+    ]
+  },
+  "update_jump_px": {
+    "phone": 10.0,
+    "support": 10.0
+  },
+  "contradiction_confirm_px": 4.0,
+  "shape_update_fraction": {
+    "phone": 0.12,
+    "support": 0.15
+  },
+  "phone_axis_update_rad": 0.12,
+  "blue_reference_min_pixels": 100,
+  "phone_candidate_margin_min": 0.15,
+  "arm_split_pixel": 172.38681030273438,
+  "controller_modes": [
+    "ridge",
+    "world_relative",
+    "world_relative",
+    "robust_ridge",
+    "tool_relative",
+    "tool_relative"
+  ],
+  "relative_position": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "entry_bridge_rows": [
+    2,
+    0,
+    0,
+    2,
+    0,
+    0
+  ],
+  "support_standardized_max": [
+    4.224600239266785,
+    4.0,
+    4.0,
+    4.319207382507568,
+    10.358690874894656,
+    10.364220416831156
+  ],
+  "duration_bounds": [
+    [
+      30,
+      39
+    ],
+    [
+      17,
+      19
+    ],
+    [
+      22,
+      23
+    ],
+    [
+      17,
+      25
+    ],
+    [
+      16,
+      19
+    ],
+    [
+      19,
+      19
+    ]
+  ],
+  "attainment_position_m": [
+    0.018,
+    0.009,
+    0.009,
+    0.02,
+    0.012,
+    0.012
+  ],
+  "attainment_angle_rad": [
+    0.16,
+    0.12,
+    0.12,
+    0.2,
+    0.12,
+    0.12
+  ],
+  "effect_near_support_px": 55.0,
+  "effect_at_pickup_px": 14.0,
+  "retry_detection_min": 0.9,
+  "retry_entry_distance_m": 0.04,
+  "nominal_dependencies": [
+    [
+      "reach",
+      "descend"
+    ],
+    [
+      "descend",
+      "grasp"
+    ],
+    [
+      "grasp",
+      "carry"
+    ],
+    [
+      "carry",
+      "seat"
+    ],
+    [
+      "seat",
+      "release"
+    ]
+  ],
+  "robust_carry": true,
+  "attainment_gripper": 0.07537692785263062,
+  "attainment_gripper_rule": "One95th-percentile nonzero measured gripper increment, floor0.01, fit only on fitting IDs. Pose/contact effect remains separate.",
+  "carry_contact_residual_references": [
+    4,
+    23
+  ],
+  "carry_contact_residual_scope": "A rare measured route is retained by conservative correspondence of its own causal contact patch. No appearance-only generalization to its whole phone family is claimed.",
+  "entry_position_bounds": [
+    [
+      {
+        "lower": [
+          -0.3280684243221397,
+          -0.3439485918064231,
+          0.9118538905601388
+        ],
+        "upper": [
+          -0.26777900352286155,
+          -0.283659171007145,
+          0.9721433113594169
+        ],
+        "margin_m": 0.030144710399639042
+      },
+      {
+        "lower": [
+          0.2738580313300427,
+          -0.3453748616600696,
+          0.9084232655143079
+        ],
+        "upper": [
+          0.339008251133031,
+          -0.2802246418570813,
+          0.9735734853172962
+        ],
+        "margin_m": 0.032575109901494176
+      }
+    ],
+    [
+      {
+        "lower": [
+          -0.2960300529003143,
+          -0.2319713318347931,
+          0.9144193744659423
+        ],
+        "upper": [
+          -0.022922507524490356,
+          0.041719905878417195,
+          1.000335910320282
+        ],
+        "margin_m": 0.04
+      },
+      {
+        "lower": [
+          0.007131359577178954,
+          -0.24011168718338013,
+          0.9143400406837463
+        ],
+        "upper": [
+          0.28983248114585874,
+          0.01264431044459343,
+          1.0003989124298096
+        ],
+        "margin_m": 0.04
+      }
+    ],
+    [
+      {
+        "lower": [
+          -0.29488075613975523,
+          -0.2310911649465561,
+          0.8556008553504943
+        ],
+        "upper": [
+          -0.02238119676709175,
+          0.04150562368799001,
+          0.9362962031364441
+        ],
+        "margin_m": 0.04
+      },
+      {
+        "lower": [
+          0.006983227133750915,
+          -0.23926281273365022,
+          0.8556104516983032
+        ],
+        "upper": [
+          0.2883890801668167,
+          0.012029766067862512,
+          0.9367031836509705
+        ],
+        "margin_m": 0.04
+      }
+    ],
+    [
+      {
+        "lower": [
+          -0.29354710221290586,
+          -0.23138999283313752,
+          0.8555265283584594
+        ],
+        "upper": [
+          -0.023859611749649047,
+          0.0410835548164323,
+          0.9364736461639405
+        ],
+        "margin_m": 0.04
+      },
+      {
+        "lower": [
+          0.00798789694905281,
+          -0.2386444741487503,
+          0.8556739902496338
+        ],
+        "upper": [
+          0.287078076004982,
+          0.012510525956749917,
+          0.9369652652740479
+        ],
+        "margin_m": 0.04
+      }
+    ],
+    [
+      {
+        "lower": [
+          -0.34716389417648313,
+          -0.2621925854682922,
+          0.9026614046096801
+        ],
+        "upper": [
+          0.02643168993294239,
+          0.07356093913316727,
+          1.0887117767333985
+        ],
+        "margin_m": 0.04
+      },
+      {
+        "lower": [
+          -0.046759229581803084,
+          -0.21568597197532655,
+          0.9771822309494018
+        ],
+        "upper": [
+          0.17847586512565614,
+          0.004427653700113297,
+          1.0791497611999512
+        ],
+        "margin_m": 0.04
+      }
+    ],
+    [
+      {
+        "lower": [
+          -0.25517102420330046,
+          -0.17705587387084962,
+          0.8913133358955383
+        ],
+        "upper": [
+          0.025650799237191678,
+          0.1034804517030716,
+          1.040742793083191
+        ],
+        "margin_m": 0.04
+      },
+      {
+        "lower": [
+          -0.047331321481615306,
+          -0.12975476026535035,
+          0.9327245569229126
+        ],
+        "upper": [
+          0.17443547487258912,
+          0.08988117516040803,
+          1.0343261742591858
+        ],
+        "margin_m": 0.04
+      }
+    ]
+  ],
+  "entry_position_bounds_meaning": "Per-arm FIT measured entry xyz envelope, expanded by twice median native peak step; minimum10mm for home entry and40mm for later scene-dependent entries. Home entry rejects unsupported new invocations. Later scene-dependent envelopes are diagnostics only, so nearby target extrapolation does not interrupt nominal execution.",
+  "execution_budget_rows": [
+    96,
+    80,
+    80,
+    80,
+    80,
+    80
+  ],
+  "execution_budget_meaning": "Maximum observed phase duration rounded to horizon16 plus three additional decision chunks. After three stagnant measured boundary checks beyond it, hold current pose and report unsupported endpoint nonattainment; reliable later progress/attainment can resume. This is an engineering execution budget, not demonstrated recovery evidence.",
+  "goals": [
+    "The movable rectangular object leaves its table pickup site.",
+    "The object is carried upright to the colored support.",
+    "The object is seated into the support and the measured active gripper opens."
+  ],
+  "skills": [
+    {
+      "name": "reach",
+      "precondition": "Reliable source rectangle and support memory; taught home entry pose.",
+      "subgoal": "Reach above the source rectangle with object-aligned wrist orientation.",
+      "completion_evidence": "Measured endpoint attainment; source rectangle may become occluded.",
+      "causal_inputs": "Current measured active RAW8 and confidence-aware head RGB memory at this skill entry",
+      "critical": false
+    },
+    {
+      "name": "descend",
+      "precondition": "Reached pregrasp pose.",
+      "subgoal": "Descend approximately world vertically to the taught contact height.",
+      "completion_evidence": "Measured attainment; actual contact remains unknown.",
+      "causal_inputs": "Current measured active RAW8 and confidence-aware head RGB memory at this skill entry",
+      "critical": true
+    },
+    {
+      "name": "grasp",
+      "precondition": "Measured contact pose with open gripper.",
+      "subgoal": "Close along the learned13-row ramp and preserve the measured entry pose.",
+      "completion_evidence": "Measured gripper closure; grasp effect remains unknown until transport evidence.",
+      "causal_inputs": "Current measured active RAW8 and confidence-aware head RGB memory at this skill entry",
+      "critical": true
+    },
+    {
+      "name": "carry",
+      "precondition": "Closed measured gripper at the source and reliable current/historical support geometry.",
+      "subgoal": "Carry the held rectangle to the learned support-relative pre-seat pose.",
+      "completion_evidence": "Measured endpoint and optional source-clearing/target-region chroma evidence.",
+      "causal_inputs": "Current measured active RAW8 and confidence-aware head RGB memory at this skill entry",
+      "critical": false
+    },
+    {
+      "name": "seat",
+      "precondition": "Carry endpoint attained.",
+      "subgoal": "Advance approximately96mm along entry tool+x, retaining held-object orientation.",
+      "completion_evidence": "Measured endpoint; support contact remains visually unknown.",
+      "causal_inputs": "Current measured active RAW8 and confidence-aware head RGB memory at this skill entry",
+      "critical": true
+    },
+    {
+      "name": "release",
+      "precondition": "Seating endpoint attained or corroborated object-at-support region.",
+      "subgoal": "Open along the learned13-row ramp and settle.",
+      "completion_evidence": "Measured opening plus optional object-in-support-region evidence; no certified seating label.",
+      "causal_inputs": "Current measured active RAW8 and confidence-aware head RGB memory at this skill entry",
+      "critical": true
+    }
+  ],
+  "data_inferred_constraints": [
+    "Exactly one active arm per demonstrated episode; inactive measured arm is held.",
+    "Descent is approximately world vertical.",
+    "Four complete measured motion bouts; close then open interaction order.",
+    "Seating approximately follows tool+x; maintain orientation and held-object relation.",
+    "No collision geometry or certified contact sensor is supplied."
+  ],
+  "effect_check_limits": "Head view frequently occludes object/support; unknown is not success. Visual checks are corroborating evidence, not contact labels.",
+  "recovery_scope": "Continue unfinished trajectory/endpoint; no demonstrated return from an already displaced failed grasp. Unsupported recovery is reported, not invented.",
+  "duration_modes": [
+    "ridge",
+    "ridge",
+    "ridge",
+    "mean",
+    "ridge",
+    "ridge"
+  ],
+  "duration_conversion": "np.rint then clip to observed fitting duration bounds; ridge intercept unpenalized"
+}

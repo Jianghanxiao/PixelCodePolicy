@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "open_laptop",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "a30cbe5edfc4229f4c7bb9231becbeeccf59bbacc175d35b0b5ade88b3d0e849",
+    "task_structure.json": "4d7c627238b9c87453e1fbc83c7a2e1ff52a4c4e56c7d903736d5793010d0b1f"
+  }
+}

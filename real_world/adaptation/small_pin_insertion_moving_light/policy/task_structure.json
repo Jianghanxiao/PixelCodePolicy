@@ -1,0 +1,33 @@
+{
+  "closed_threshold": 0.35,
+  "effect_margin": 0.08,
+  "effect_orange_max": 0.02,
+  "effect_score_min": 0.8,
+  "execution_prefix": 1,
+  "fixture_roi": [
+    130,
+    108,
+    178,
+    154
+  ],
+  "fixture_score_min": 0.76,
+  "max_feedback_repeats": 150,
+  "max_reacquisitions": 2,
+  "minimum_std": 0.32,
+  "orange_fraction_max": 0.2,
+  "peg_score_min": 0.82,
+  "phase_names": [
+    "approach_and_grasp",
+    "lift_and_transfer",
+    "engage_and_release",
+    "reclose_seat_release_and_withdraw"
+  ],
+  "prediction_horizon": 16,
+  "release_threshold": 0.42,
+  "workspace_roi": [
+    75,
+    80,
+    265,
+    215
+  ]
+}

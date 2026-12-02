@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "pick_diverse_bottles",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "453010f6d3e21e30eb9e43bbf8672497c169eee4a857600ed52a04e074546c2e",
+    "task_structure.json": "ace2ab7452f83207ec8556c50d168a808cafa141442e456669669392b2f67ac8"
+  }
+}

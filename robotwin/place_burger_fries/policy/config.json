@@ -1,0 +1,130 @@
+{
+  "tray_tracking": "corners",
+  "corner_match_min": 0.9,
+  "corner_search_pixels": 12,
+  "corner_reprojection_pixels": 1.75,
+  "tray_quality_min": 0.66,
+  "tray_shape_low": 0.83,
+  "tray_shape_high": 1.17,
+  "tray_update_distance": 0.025,
+  "right_quality_min": 0.3,
+  "left_template_min": 0.82,
+  "max_feature_age": 4,
+  "method": "bbox",
+  "tray_method": "chroma20",
+  "horizon": 16,
+  "observation_cadence": 16,
+  "attainment_position_m": 0.018,
+  "attainment_orientation_rad": 0.12,
+  "attainment_gripper": 0.15,
+  "nominal_budget_commands": 288,
+  "unsupported_budget_commands": 723,
+  "feature_configuration": "chroma_bbox",
+  "source_area_ratio_min": 0.3983169705469846,
+  "left_target_low": [
+    0.002,
+    0.19280523255813953,
+    0.296026936026936,
+    0.036250000000000004,
+    0.026666666666666665
+  ],
+  "left_target_high": [
+    0.07477777777777778,
+    0.5265151515151516,
+    0.685959595959596,
+    0.32,
+    0.3844444444444444
+  ],
+  "skills": [
+    {
+      "skill": "approach_sources",
+      "kind": "ridge",
+      "controller": "geometry_state",
+      "alpha": 0.1,
+      "length": 50,
+      "duration": {
+        "kind": "constant",
+        "minimum": 48,
+        "maximum": 52,
+        "value": 50
+      }
+    },
+    {
+      "skill": "close_both",
+      "kind": "ridge",
+      "controller": "state",
+      "alpha": 0.01,
+      "length": 13,
+      "duration": {
+        "kind": "constant",
+        "minimum": 13,
+        "maximum": 13,
+        "value": 13
+      }
+    },
+    {
+      "skill": "lift_and_place_left",
+      "kind": "ridge",
+      "controller": "geometry_state",
+      "alpha": 1.0,
+      "length": 59,
+      "duration": {
+        "kind": "ridge",
+        "minimum": 56,
+        "maximum": 61
+      }
+    },
+    {
+      "skill": "release_left",
+      "kind": "ridge",
+      "controller": "state",
+      "alpha": 0.01,
+      "length": 13,
+      "duration": {
+        "kind": "constant",
+        "minimum": 13,
+        "maximum": 13,
+        "value": 13
+      }
+    },
+    {
+      "skill": "retreat_left_and_place_right",
+      "kind": "ridge",
+      "controller": "state",
+      "alpha": 0.01,
+      "length": 72,
+      "duration": {
+        "kind": "constant",
+        "minimum": 71,
+        "maximum": 74,
+        "value": 72
+      }
+    },
+    {
+      "skill": "release_right",
+      "kind": "retrieval",
+      "controller": "retrieval",
+      "alpha": null,
+      "length": 13,
+      "duration": {
+        "kind": "constant",
+        "minimum": 13,
+        "maximum": 13,
+        "value": 13
+      }
+    },
+    {
+      "skill": "retreat_right",
+      "kind": "ridge",
+      "controller": "mode_mean",
+      "alpha": 0.01,
+      "length": 21,
+      "duration": {
+        "kind": "constant",
+        "minimum": 21,
+        "maximum": 21,
+        "value": 21
+      }
+    }
+  ]
+}

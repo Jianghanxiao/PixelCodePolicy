@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "place_shoe",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "model_config.json": "4dff035e0d6a62fd7d9e1317559def9a44fd57f5f9162f04fa6b14c003c60b00",
+    "parameters.npz": "80f38210160504c5abcca4c94206b7a441d988ee397692860828905e3782b1d5"
+  }
+}

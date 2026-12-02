@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "click_alarmclock",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "6ff41b6699f4939a03543b92f0a5e4d709ac89ae966492f3759e17ad1f67d7e7",
+    "structure.json": "eac39d16f2710606394471419375d888d2249c4f57f0aa5a37e41b5a25b3a342"
+  }
+}

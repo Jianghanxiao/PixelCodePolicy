@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "place_object_basket",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "bd81c4b1e69e5d998356651013453ac3015a72a59f7928438f5d4380cf6189a3",
+    "task_structure.json": "b1f27f4ff3398ae96d79338df3d26538e4b4fc71a58fad4475cc7fec35cbc58a"
+  }
+}

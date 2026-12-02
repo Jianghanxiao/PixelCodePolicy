@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "stage_names": [
+    "acquire",
+    "secure_grasps",
+    "lift",
+    "orient_support",
+    "transfer",
+    "release"
+  ],
+  "limits": {
+    "bread": {
+      "area_min": 114.632,
+      "area_max": 1917.4080000000001,
+      "jump_max": 0.30014895761615384,
+      "relative_area_min": 0.698261676211091,
+      "relative_area_max": 1.0707121021115669,
+      "fragment_color_tolerance": [
+        0.007375077793759569,
+        0.11374543002697038,
+        0.3116294283112439
+      ],
+      "fragment_ratio_min": 0.13562343777054597,
+      "fragment_ratio_max": 1.2525842696629215
+    },
+    "pan": {
+      "area_min": 1885.0720000000001,
+      "area_max": 25304.976000000013,
+      "jump_max": 0.2391106514428459,
+      "relative_area_min": 0.9218726647851275,
+      "relative_area_max": 1.4942220219981224
+    }
+  },
+  "models": {
+    "m0_0": {
+      "kind": "ridge",
+      "mode": "current_geometry",
+      "k": 0,
+      "duration": 49,
+      "condition": 150.94197087741003
+    },
+    "m0_1": {
+      "kind": "ridge",
+      "mode": "state",
+      "k": 0,
+      "duration": 14,
+      "condition": 1565.203560437165
+    },
+    "m0_2": {
+      "kind": "ridge",
+      "mode": "state",
+      "k": 0,
+      "duration": 27,
+      "condition": 146.5364881445684
+    },
+    "m0_3": {
+      "kind": "ridge",
+      "mode": "state",
+      "k": 0,
+      "duration": 19,
+      "condition": 1450.7621540057414
+    },
+    "m0_4": {
+      "kind": "ridge",
+      "mode": "geometry",
+      "k": 0,
+      "duration": 33,
+      "condition": 19.61370627188238
+    },
+    "m0_5": {
+      "kind": "ridge",
+      "mode": "state",
+      "k": 0,
+      "duration": 20,
+      "condition": 1211.199602795893
+    },
+    "m1_0": {
+      "kind": "ridge",
+      "mode": "centers",
+      "k": 0,
+      "duration": 50,
+      "condition": 63.79786479619074
+    },
+    "m1_1": {
+      "kind": "ridge",
+      "mode": "state_shape",
+      "k": 0,
+      "duration": 14,
+      "condition": 1488.4328098246992
+    },
+    "m1_2": {
+      "kind": "knn",
+      "mode": "state",
+      "k": 1,
+      "duration": 27,
+      "condition": 139.40573159343393
+    },
+    "m1_3": {
+      "kind": "ridge",
+      "mode": "centers",
+      "k": 0,
+      "duration": 19,
+      "condition": 164.87800507963502
+    },
+    "m1_4": {
+      "kind": "knn",
+      "mode": "centers",
+      "k": 3,
+      "duration": 38,
+      "condition": 51.760395914193374
+    },
+    "m1_5": {
+      "kind": "ridge",
+      "mode": "state",
+      "k": 0,
+      "duration": 20,
+      "condition": 1274.3474078256093
+    }
+  },
+  "fit_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "development_ids": [],
+  "reserved_ids": [
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "runtime_horizon": 16,
+  "current_state": true,
+  "geometric_acquire_mask": 15,
+  "primitive_k": 3,
+  "attainment_position_by_stage": [
+    0.004636127806926936,
+    0.004636127806926936,
+    0.009272255613853872,
+    0.009272255613853872,
+    0.004636127806926936,
+    0.004636127806926936
+  ],
+  "attainment_rotation_by_stage": [
+    0.04238540793103542,
+    0.04238540793103542,
+    0.08477081586207084,
+    0.12715622379310626,
+    0.08477081586207084,
+    0.04238540793103542
+  ],
+  "endpoint_wait_actions": [
+    126,
+    44,
+    76,
+    66,
+    114,
+    56
+  ],
+  "reentry_visual_shift": 0.02196135926352213
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "move_playingcard_away",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "b1f680c099daee053b3c9ad989faee93556feae0ffe266b51d3a9e1f32d575cc"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "place_cans_plasticbox",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "e178cb77ed342efac79b0b001741a88427394c5072abe9db9d76675f394c869e",
+    "task_structure.json": "c2cb5520aa8117de6bfff89eb637423c57d2ebd72502427817248667a2004e24"
+  }
+}

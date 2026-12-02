@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "turn_switch",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "config.json": "084273bc9f84b2a73df347b88e96445d1a9ef1107de1921fda52968462be50c5",
+    "learned_task.json": "b5736c050ad55d279a69683f8e006b621ad00f327f957a3e0c6fb918f7b9fa08",
+    "parameters.npz": "2d703cc1b9fe59e26252cef8ddb272f6d18bd2fa4c78dda60a1bbd8c7a3eae8b"
+  }
+}

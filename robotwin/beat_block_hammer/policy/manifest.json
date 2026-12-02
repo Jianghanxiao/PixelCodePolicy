@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "beat_block_hammer",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "model_config.json": "a4eda09cb7c1e3375a3c9bb4af9160f914b1b4c5c5e57ec39903238b60a909f9",
+    "parameters.npz": "8a05d550138d4d88d84b38d86254fc5f5f6dc0802e374ab2583d27b38435cc43"
+  }
+}

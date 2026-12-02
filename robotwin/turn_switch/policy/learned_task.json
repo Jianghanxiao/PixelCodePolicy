@@ -1,0 +1,72 @@
+{
+  "inference_scope": "demonstration-only hypotheses; no certified mechanism/contact labels",
+  "nominal_goal": "change the visible inset/control region while keeping the support body approximately fixed",
+  "graph": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "roles": "one active arm, selected from target appearance/orientation; passive arm preserves measured pose",
+  "skills": [
+    {
+      "id": 0,
+      "name": "prepare_tool",
+      "duration_min": 16,
+      "duration_max": 16,
+      "duration_median": 16.0,
+      "entry_gripper_median": 1.0,
+      "entry_current_feature_state": "own causal update at entry frame, using only observations through entry",
+      "precondition": [
+        "target correspondence supported",
+        "measured bootstrap pose"
+      ],
+      "expected_effect": "active gripper closure",
+      "attainment_is_not_task_effect": true
+    },
+    {
+      "id": 1,
+      "name": "approach_target",
+      "duration_min": 32,
+      "duration_max": 64,
+      "duration_median": 32.0,
+      "entry_gripper_median": 0.0,
+      "entry_current_feature_state": "own causal update at entry frame, using only observations through entry",
+      "precondition": [
+        "target correspondence supported",
+        "tool gripper closed"
+      ],
+      "expected_effect": "target-relative wrist approach",
+      "attainment_is_not_task_effect": true
+    },
+    {
+      "id": 2,
+      "name": "contact_and_settle",
+      "duration_min": 37,
+      "duration_max": 59,
+      "duration_median": 48.0,
+      "entry_gripper_median": 0.0,
+      "entry_current_feature_state": "own causal update at entry frame, using only observations through entry",
+      "precondition": [
+        "target correspondence supported",
+        "tool gripper closed"
+      ],
+      "expected_effect": "inset appearance change consistent with demonstrated final patches",
+      "attainment_is_not_task_effect": true
+    }
+  ],
+  "observed_motion_modes": {
+    "direct": 47,
+    "large_excursion": 3
+  },
+  "unsupported_behaviors": [
+    "withdrawal",
+    "object regrasp",
+    "physical recovery after missed actuation"
+  ],
+  "effect_verification": "task-region appearance consistency can remain unknown under occlusion; wrist attainment is separate"
+}

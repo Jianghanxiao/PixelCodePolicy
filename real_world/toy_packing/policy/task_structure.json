@@ -1,0 +1,145 @@
+{
+  "inferred_goal": "Move the small blue soft object from the table into the open pink hinged box, then fold and press its lid closed and withdraw both arms.",
+  "entities": [
+    "small blue soft object",
+    "pink hinged box with connected lid",
+    "two grippers"
+  ],
+  "skills": [
+    {
+      "name": "acquire_toy",
+      "entry": "Current reliable causal feature memory plus current measured RAW16 pose.",
+      "duration_frames": 64
+    },
+    {
+      "name": "transfer_and_release",
+      "entry": "Current reliable causal feature memory plus current measured RAW16 pose.",
+      "duration_frames": 56
+    },
+    {
+      "name": "clear_and_prepare",
+      "entry": "Current reliable causal feature memory plus current measured RAW16 pose.",
+      "duration_frames": 24
+    },
+    {
+      "name": "engage_lid",
+      "entry": "Current reliable causal feature memory plus current measured RAW16 pose.",
+      "duration_frames": 56
+    },
+    {
+      "name": "fold_and_press",
+      "entry": "Current reliable causal feature memory plus current measured RAW16 pose.",
+      "duration_frames": 104
+    },
+    {
+      "name": "withdraw",
+      "entry": "Current reliable causal feature memory plus current measured RAW16 pose.",
+      "duration_frames": 36
+    }
+  ],
+  "graph": [
+    [
+      "acquire_toy",
+      "transfer_and_release"
+    ],
+    [
+      "transfer_and_release",
+      "clear_and_prepare"
+    ],
+    [
+      "clear_and_prepare",
+      "engage_lid"
+    ],
+    [
+      "engage_lid",
+      "fold_and_press"
+    ],
+    [
+      "fold_and_press",
+      "withdraw"
+    ],
+    [
+      "transfer_and_release",
+      "acquire_toy"
+    ]
+  ],
+  "necessary_constraints_supported": [
+    "Observe acquiring contact-compatible measured pose and closure before transfer. Object-load certainty can remain unknown.",
+    "Release toy over box before lid-folding motion.",
+    "Keep acquiring gripper closed during transfer.",
+    "Preserve demonstrated wrist orientations, bimanual lid approach, and continuous gripper settings."
+  ],
+  "uncertain_constraints": [
+    "Projection inside the box does not prove supported placement.",
+    "A compact pink silhouette does not prove latch engagement.",
+    "Wrist toy visibility alone does not prove a load-bearing grasp."
+  ],
+  "critical_intervals": [
+    "Final acquisition approach and initial closure.",
+    "Transfer descent and opening.",
+    "Lid contact, coordinated folding arc, and downward pressing."
+  ],
+  "execution_consumers": "Accepted callbacks advance issued progress. Causal measured acquisition contact supports transfer. Unattained prerequisites continue the immutable plan suffix within demonstrated budgets and preserve sequence_end false on unsupported termination.",
+  "replanning": "Finish committed skills. Stable reliable released-toy evidence outside the box selects a new acquisition only within its fitted entry support. Repeated unchanged scene geometry or an unsupported retry entry requests terminal. Missing evidence remains unknown and nominal composition continues. Physical retry success remains unproven.",
+  "closed_silhouette_calibration": {
+    "threshold": 1.1893390357494353,
+    "initial_open_ratio": {
+      "count": 40,
+      "mean": 1.4562950640916825,
+      "median": 1.4596763253211975,
+      "p90": 1.5248677492141725,
+      "p95": 1.5383483946323395,
+      "max": 1.5555555820465088
+    },
+    "final_closed_ratio": {
+      "count": 40,
+      "mean": 0.9095685556530952,
+      "median": 0.9109690189361572,
+      "p90": 0.9824018120765686,
+      "p95": 1.0032696366310119,
+      "max": 1.050147533416748
+    },
+    "calibration_indices": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      14,
+      15,
+      16,
+      19,
+      20,
+      21,
+      24,
+      25,
+      26,
+      29,
+      30,
+      31,
+      34,
+      35,
+      36,
+      39,
+      40,
+      41,
+      44,
+      45,
+      46,
+      49,
+      3,
+      8,
+      13,
+      18,
+      23,
+      28,
+      33,
+      38,
+      43,
+      48
+    ]
+  }
+}

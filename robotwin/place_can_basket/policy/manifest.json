@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "place_can_basket",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": false,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "model_config.json": "aa9e99580e1f5fe09a8eef69bbc2cdc3cb3bc0a75b4a33767eb89422dcb97a06",
+    "parameters.npz": "6d4413bdec24596a690bcda4a035a77a45f8a65bb7b997041de8b68a2da08f38",
+    "feature_calibration.json": "1edddf7388541399a872afbef1a806ed1df0b46682bde87e1c1099efb00b96ac",
+    "task_structure.json": "5647e4d14b50bf4d981e7ed652dfab1cb04d0ec8ca8e58d2b77ddef252c9b55b"
+  }
+}

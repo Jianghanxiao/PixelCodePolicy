@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "blocks_ranking_rgb",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "model_config.json": "5c63df1240b070333f65a9f66428990d9f0db6c3ac6ec305cfde0fee4f7cc71e",
+    "parameters.npz": "98c4c287e6876db4dd94c3236fb7df80f19f0e884fab8a996554eb9e56b8ff81"
+  }
+}

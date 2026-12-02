@@ -1,0 +1,36 @@
+{
+  "status": "final",
+  "variants": [
+    "typed",
+    "color",
+    "state",
+    "state",
+    "state"
+  ],
+  "knot_counts": [
+    6,
+    7,
+    7,
+    4,
+    5
+  ],
+  "mode_thresholds": [
+    0,
+    0.048
+  ],
+  "attainment": {
+    "position_m": 0.025,
+    "orientation_rad": 0.35,
+    "gripper": 0.25
+  },
+  "feature_update": {
+    "identity_color_max": 0.7,
+    "update_pixel_max": 90,
+    "fixture_update_pixels": 2
+  },
+  "native_observation_stride": 16,
+  "prediction_horizon": 16,
+  "no_supported_failure_recovery_demonstrations": true,
+  "entry_blend_actions": 0,
+  "static_object_pixels": 8
+}

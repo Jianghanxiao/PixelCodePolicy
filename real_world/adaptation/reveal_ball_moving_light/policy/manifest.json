@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "platform": "real_world",
+  "task": "reveal_ball_moving_light",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "observation_cameras": [
+    "head"
+  ],
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "execution_prefix": 1,
+  "execute_action_steps": 1,
+  "control_rate_hz": 15,
+  "artifacts": {
+    "parameters.npz": "54eb77772a6fd2f1afda14011d2be9e398fc24abcaa02db1b22ce19b9f75f76e"
+  }
+}

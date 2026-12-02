@@ -1,0 +1,255 @@
+{
+  "stage": "FIXED_CHOICE_SOURCE_ONLY",
+  "feature": {
+    "method": "edge_cap",
+    "difference_threshold": 18,
+    "saturation_threshold": 45,
+    "chroma_threshold": 17,
+    "roi": [
+      25,
+      30,
+      295,
+      190
+    ],
+    "minimum_component_area": 35,
+    "canny_low": 10,
+    "canny_high": 30,
+    "contour_area_bounds": [
+      400,
+      9000
+    ],
+    "area_bounds": [
+      220.92,
+      12214.800000000001
+    ],
+    "ratio_bounds": [
+      1.0,
+      4.7616701460942465
+    ],
+    "typical_area": 3807.5,
+    "stationary_jitter": 3.5960972475769553,
+    "association_distance": 7.1921944951539105,
+    "identity_distance": 0.5049552800309662,
+    "axis_update_limit": 1.5584747846804663,
+    "ambiguity_margin": 0.15,
+    "contradiction_confirmations": 2,
+    "memory_max_age": 7
+  },
+  "arm_u_threshold": 162.70920019706847,
+  "skill_names": [
+    "reach_and_descend",
+    "acquire",
+    "lift_and_reorient",
+    "held_repeated_motion"
+  ],
+  "position_tolerance": 0.003,
+  "orientation_tolerance": 0.053082082711555546,
+  "gripper_tolerance": 0.05,
+  "closed_gripper_upper": 0.05,
+  "minimum_lift": 0.0449126660823822,
+  "continuation_budget": 147,
+  "history_length": 32,
+  "motion_evidence_fraction": 0.12352887406109991,
+  "tracking_lag_radius": 0.026201921572381805,
+  "motion_evidence_calibration": {
+    "semantic_episode_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "minimum_native16_observed_extremum_fraction": 0.49411549624439965,
+    "selected_fraction": 0.12352887406109991,
+    "rule": "one quarter of weakest observed native16 excursion; floor0.05; no endpoint-only completion",
+    "phase_order": "ordered alternating fitted rotational extrema; observed only after new accepted commands; no phase expiry for lag"
+  },
+  "models": {
+    "m0s0": {
+      "method": "ridge",
+      "shape": [
+        65,
+        7
+      ],
+      "support_limit": 1.7933905365532397,
+      "duration_min": 48,
+      "duration_max": 64,
+      "condition_number": 7.635246548499124,
+      "alpha": 1.0,
+      "training_count": 25,
+      "timing": "native",
+      "quantize_duration": true,
+      "rotation_frame": "world",
+      "input_indices": [
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "m0s1": {
+      "method": "ridge",
+      "shape": [
+        129,
+        7
+      ],
+      "support_limit": 2.21729538273482,
+      "duration_min": 16,
+      "duration_max": 32,
+      "condition_number": 9813890.593357129,
+      "alpha": 1e-05,
+      "training_count": 25,
+      "timing": "normalized",
+      "quantize_duration": true,
+      "rotation_frame": "world",
+      "input_indices": null
+    },
+    "m0s2": {
+      "method": "local3",
+      "shape": [
+        129,
+        7
+      ],
+      "support_limit": 3.094969933650006,
+      "duration_min": 48,
+      "duration_max": 64,
+      "condition_number": 94.57691919348966,
+      "alpha": 1.0,
+      "training_count": 25,
+      "timing": "normalized",
+      "quantize_duration": true,
+      "rotation_frame": "world",
+      "input_indices": null
+    },
+    "m0s3": {
+      "method": "ridge",
+      "shape": [
+        129,
+        7
+      ],
+      "support_limit": 2.0221411953339725,
+      "duration_min": 129,
+      "duration_max": 147,
+      "condition_number": 8277.609919034387,
+      "alpha": 0.01,
+      "training_count": 25,
+      "timing": "normalized",
+      "quantize_duration": false,
+      "rotation_frame": "world",
+      "input_indices": null
+    },
+    "m1s0": {
+      "method": "ridge",
+      "shape": [
+        65,
+        7
+      ],
+      "support_limit": 2.125830551119832,
+      "duration_min": 48,
+      "duration_max": 64,
+      "condition_number": 3.589536589723767,
+      "alpha": 10.0,
+      "training_count": 25,
+      "timing": "native",
+      "quantize_duration": true,
+      "rotation_frame": "relative",
+      "input_indices": [
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "m1s1": {
+      "method": "nearest",
+      "shape": [
+        129,
+        7
+      ],
+      "support_limit": 3.388334780022099,
+      "duration_min": 16,
+      "duration_max": 32,
+      "condition_number": 40.85255039971568,
+      "alpha": 1.0,
+      "training_count": 25,
+      "timing": "normalized",
+      "quantize_duration": true,
+      "rotation_frame": "relative",
+      "input_indices": null
+    },
+    "m1s2": {
+      "method": "ridge",
+      "shape": [
+        65,
+        7
+      ],
+      "support_limit": 2.5870117286080503,
+      "duration_min": 48,
+      "duration_max": 64,
+      "condition_number": 8839627.817183973,
+      "alpha": 1e-05,
+      "training_count": 25,
+      "timing": "native",
+      "quantize_duration": true,
+      "rotation_frame": "relative",
+      "input_indices": null
+    },
+    "m1s3": {
+      "method": "ridge",
+      "shape": [
+        129,
+        7
+      ],
+      "support_limit": 2.9813632198674824,
+      "duration_min": 129,
+      "duration_max": 147,
+      "condition_number": 7916.121591158256,
+      "alpha": 0.01,
+      "training_count": 25,
+      "timing": "normalized",
+      "quantize_duration": false,
+      "rotation_frame": "world",
+      "input_indices": null
+    }
+  }
+}

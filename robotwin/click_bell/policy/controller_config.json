@@ -1,0 +1,8 @@
+{
+  "controller": "affine",
+  "canonical_samples": 65,
+  "horizon": 16,
+  "observation_cadence": "unchanged native adapter decision cadence",
+  "feature": "chromatic dome or dark-base convex-hull ellipse",
+  "stage": "final"
+}

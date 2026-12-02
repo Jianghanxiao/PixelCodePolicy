@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "place_mouse_pad",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "f3d4d67ef90c4f5be3bccaf2db68da3e8c06dd3e1ba5e1637f0d3e45d36eb116",
+    "task_structure.json": "5b349945cbf798a87dab593917c8aab8a781435bb23c142ee089617407d46cec"
+  }
+}

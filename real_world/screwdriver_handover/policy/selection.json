@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "recipe": "shared_reference_task_frame_warp_and_relative_precision",
+  "observation_cameras": [
+    "head"
+  ],
+  "horizon": 16,
+  "execute_action_steps": 8,
+  "phase_samples": 96,
+  "precision_ridge": 3.0,
+  "feature_method": "source_template_and_cup_local_below_finger_handle",
+  "internal_folds": "episode index modulo5",
+  "final_refit_rule": "Estimate the same source-calibrated parameters on all 50 demonstrations with these selected methods/options and identical Python sources, without another method/hyperparameter search.",
+  "perception_parameters": {
+    "orange_lower_edge_quantile": 0.95,
+    "green_excess_min": 3,
+    "regional_appearance_change_threshold": "source-positive min/2",
+    "source_presence_threshold": "midpoint of unoccluded-positive and post-handoff-negative joint NCC minus normalized photometric error, or strongest negative plus numerical epsilon when overlapping",
+    "cup_body_ncc_min": "minimum source-supported training correspondence score",
+    "source_coordinate_annotation_uncertainty_pixels": 5,
+    "source_tracking_search_radius": "half initial handle width",
+    "current_handle_support": "causal source footprint, or cup-local changed handle below orange fingers"
+  },
+  "contact_segmentation": "uniform-grid recipient release onset, after the held tool approaches the cup",
+  "handoff_geometry": "shared complete source XYZ/SO3/gripper path with grasp translation fading to its fixed transfer frame",
+  "release_withdrawal_geometry": "donor/recipient releases use source-relative motion at current/issued entry. Released withdrawal blends current entry to a demonstrated free endpoint.",
+  "task_frame_map": "least-squares tool/cup pixels to same-mode task-anchor XY, retaining reference contact Z/SO3 and offset geometry",
+  "donor_release_segmentation": "Extend the threshold-onset release segment through the first cadence boundary that emits the demonstrated later donor-open configuration. Preserve every source row and downstream contact boundaries.",
+  "gripper_condition_support": "Per-selected-reference commanded and measured held/released configurations. Held examples use source closed-command rows. Released support includes the demonstrated released interval and the same source initial/final free configurations. Overlap and intermediate configurations remain unknown.",
+  "partial_mouth_geometry": "A current identified visible-region centroid supports the source-conditioned precision controller when full-body geometry or the demonstrated mouth association is available. Partial regions outside the source goal interval remain unknown and cannot trigger a strong contradiction or precision correction.",
+  "recipient_engagement_precondition": "A strongly open current recipient contradicts donor-release, retained transport and contact applicability. Unknown measured configurations preserve nominal execution. Current visible released placement is checked first."
+}

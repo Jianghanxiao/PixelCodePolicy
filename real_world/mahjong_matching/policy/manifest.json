@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "platform": "real_world",
+  "task": "mahjong_matching",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "observation_cameras": [
+    "head"
+  ],
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "prediction_horizon": 16,
+  "execution_prefix": 8,
+  "execute_action_steps": 8,
+  "nominal_hz": 15,
+  "artifacts": {
+    "calibration.json": "a6c9235f4be100affe70d0f7c1342a3ed4b6179090594d577a26492c9ce16402",
+    "parameters.npz": "d15d7d9af336af3362889483f09f0d7b1761cc8d322b4a8a3e88e527677c3759",
+    "policy.py": "c68ba29d51a66a7e119218b82d704262fe04dda604928ca1b202f423036c9843"
+  }
+}

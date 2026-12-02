@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "scan_object",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "choices.json": "7d78490f62ab5913b58194ea83f481cf711b324f5c6220d0e32e425df44c2a17",
+    "parameters.npz": "484e9b0f85a7fe59032a36a900a8d8f16fac618b84d669f4732c1f7edc7c51fe"
+  }
+}

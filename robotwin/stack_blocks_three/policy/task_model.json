@@ -1,0 +1,483 @@
+{
+  "stage": "FIXED_50",
+  "source_support": [
+    [
+      [
+        0.11220949909747292,
+        0.39650377433452516
+      ],
+      [
+        0.9718331659973225,
+        0.6244855967078189
+      ]
+    ],
+    [
+      [
+        0.09850866336633662,
+        0.40068142361111103
+      ],
+      [
+        0.9785261824324324,
+        0.617346630401934
+      ]
+    ],
+    [
+      [
+        0.09952625570776256,
+        0.3989195736434108
+      ],
+      [
+        0.9715935430463576,
+        0.6197237318840579
+      ]
+    ]
+  ],
+  "effect_models": [
+    {
+      "placed_color_count": 1,
+      "calibration_phase": "own release+24/28/32 clear observations",
+      "colors": {
+        "0": {
+          "center": [
+            0.5506502712031558,
+            0.7165081219986091
+          ],
+          "tolerance": [
+            0.014934215702660314,
+            0.025941850979815856
+          ],
+          "min_area": 698.5999999999999,
+          "min_purity": 0.6662133514881134,
+          "calibration_samples": 150
+        }
+      },
+      "relations": {}
+    },
+    {
+      "placed_color_count": 2,
+      "calibration_phase": "own release+24/28/32 clear observations",
+      "colors": {
+        "0": {
+          "center": [
+            0.5507291666666666,
+            0.759722043617468
+          ],
+          "tolerance": [
+            0.014037356321839023,
+            0.027303114507362475
+          ],
+          "min_area": 203.0,
+          "min_purity": 0.6233564257621765,
+          "calibration_samples": 150
+        },
+        "1": {
+          "center": [
+            0.5440494397390536,
+            0.6458040997886121
+          ],
+          "tolerance": [
+            0.016077016592579783,
+            0.02726535663934307
+          ],
+          "min_area": 765.8,
+          "min_purity": 0.622983330488205,
+          "calibration_samples": 150
+        }
+      },
+      "relations": {
+        "1": {
+          "minimum": [
+            -0.008546941598856961,
+            0.09751135165285293
+          ],
+          "maximum": [
+            0.01758948609468349,
+            0.1239531411379046
+          ],
+          "measurement_margin": [
+            0.00625,
+            0.008333333333333333
+          ]
+        }
+      }
+    },
+    {
+      "placed_color_count": 3,
+      "calibration_phase": "own release+24/28/32 clear observations",
+      "colors": {
+        "0": {
+          "center": [
+            0.5505198470376523,
+            0.7591364323507181
+          ],
+          "tolerance": [
+            0.013709502210066083,
+            0.026129348085244614
+          ],
+          "min_area": 202.29999999999998,
+          "min_purity": 0.6208982884883881,
+          "calibration_samples": 112
+        },
+        "1": {
+          "center": [
+            0.5466886848428927,
+            0.686849938012996
+          ],
+          "tolerance": [
+            0.01924727859289268,
+            0.028159022560480668
+          ],
+          "min_area": 251.99999999999997,
+          "min_purity": 0.5574105620384217,
+          "calibration_samples": 112
+        },
+        "2": {
+          "center": [
+            0.5372057793876782,
+            0.5659671037248871
+          ],
+          "tolerance": [
+            0.018671714946684424,
+            0.02808861992614667
+          ],
+          "min_area": 894.5999999999999,
+          "min_purity": 0.6323612987995147,
+          "calibration_samples": 112
+        }
+      },
+      "relations": {
+        "1": {
+          "minimum": [
+            -0.012915846241358242,
+            0.0452158730013594
+          ],
+          "maximum": [
+            0.017886137000786916,
+            0.0900560373057743
+          ],
+          "measurement_margin": [
+            0.00625,
+            0.008333333333333333
+          ]
+        },
+        "2": {
+          "minimum": [
+            -0.008936714395511936,
+            0.10501033758210074
+          ],
+          "maximum": [
+            0.030696542641636924,
+            0.13163646025142642
+          ],
+          "measurement_margin": [
+            0.00625,
+            0.008333333333333333
+          ]
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "name": "establish_red_base",
+      "source_color": "red",
+      "expected_effect": "red occupies central support location",
+      "precondition": "supported non-invalidated source geometry is required; reliable prior-effect contradiction blocks dependent invocation; unknown prior visibility permits nominal continuation after measured release",
+      "controller": "entry-conditioned complete trajectory; preserve issued progress",
+      "next": 1,
+      "precision_intervals": [
+        "vertical source approach and closure",
+        "held-object lift/transport",
+        "destination descent and release"
+      ]
+    },
+    {
+      "name": "place_green_on_red",
+      "source_color": "green",
+      "expected_effect": "green is horizontally aligned above red",
+      "precondition": "supported non-invalidated source geometry is required; reliable prior-effect contradiction blocks dependent invocation; unknown prior visibility permits nominal continuation after measured release",
+      "controller": "entry-conditioned complete trajectory; preserve issued progress",
+      "next": 2,
+      "precision_intervals": [
+        "vertical source approach and closure",
+        "held-object lift/transport",
+        "destination descent and release"
+      ]
+    },
+    {
+      "name": "place_blue_on_green",
+      "source_color": "blue",
+      "expected_effect": "blue is horizontally aligned above green",
+      "precondition": "supported non-invalidated source geometry is required; reliable prior-effect contradiction blocks dependent invocation; unknown prior visibility permits nominal continuation after measured release",
+      "controller": "entry-conditioned complete trajectory; preserve issued progress",
+      "next": null,
+      "precision_intervals": [
+        "vertical source approach and closure",
+        "held-object lift/transport",
+        "destination descent and release"
+      ]
+    }
+  ],
+  "features": {
+    "min_layer_purity": [
+      0.6208982884883881,
+      0.5574105620384217,
+      0.6323612987995147
+    ],
+    "pixel_to_grasp": [
+      [
+        -0.4611395595144358,
+        0.3649399233781223
+      ],
+      [
+        0.7971665941282778,
+        0.00493449623345632
+      ],
+      [
+        0.2210926320004149,
+        -0.9004946744168201
+      ],
+      [
+        0.02098883191023171,
+        -0.007592899077633497
+      ],
+      [
+        -0.32035885720467927,
+        -0.0008462783637691595
+      ],
+      [
+        -0.047788045067074236,
+        0.2931039572290241
+      ]
+    ],
+    "angle_offset_rad": 0.008426181776027738,
+    "layer_min_area": [
+      202.29999999999998,
+      251.99999999999997,
+      894.5999999999999
+    ],
+    "min_area": [
+      261.45,
+      207.2,
+      264.25
+    ],
+    "max_area": [
+      2041.2,
+      1985.4,
+      2005.2
+    ],
+    "min_purity": [
+      0.7731045305728913,
+      0.7714044928550721,
+      0.7691380262374878
+    ],
+    "reference_area": [
+      980.0,
+      955.0,
+      942.0
+    ],
+    "default_features": [
+      [
+        0.7916760207721838,
+        0.5276225709967753,
+        0.115625,
+        0.1625,
+        0.012760416666666666,
+        0.07694732988450209,
+        0.08810675059188616,
+        -0.0034684567723902264,
+        -0.026586248003000038,
+        1.2246467991473532e-16,
+        -0.33840646259916685,
+        0.35440402813291877,
+        -0.4023842778137938,
+        0.42764643428490123,
+        -0.4563960538590934,
+        0.4499371655374266,
+        -0.42621650123042043,
+        0.3958519742616051,
+        0.829529993196816,
+        -0.10984399303321571
+      ],
+      [
+        0.5418374703969224,
+        0.5192880015783403,
+        0.109375,
+        0.15833333333333333,
+        0.012434895833333334,
+        0.07207952524147757,
+        0.09362215478256783,
+        -0.00032221029632401076,
+        0.4729674482263626,
+        -2.4492935982947064e-16,
+        -0.3631224949488637,
+        0.3821559000892678,
+        -0.41932632112322876,
+        0.4205543546638739,
+        -0.465627965837653,
+        0.45288834836458775,
+        -0.4252952892837928,
+        0.4220011981150671,
+        0.9596070450912896,
+        0.07008024230285131
+      ],
+      [
+        0.3117149282485451,
+        0.500647073473945,
+        0.1109375,
+        0.16041666666666665,
+        0.012265625,
+        0.0746769146555292,
+        0.09030405748131509,
+        0.0012344765426752446,
+        0.07533758574359818,
+        -0.08646501792213156,
+        -0.35425191078561064,
+        0.36025002072179807,
+        -0.424722723462359,
+        0.415065830079571,
+        -0.45190336620936344,
+        0.4452688137377633,
+        -0.41924133126552127,
+        0.427249018423437,
+        0.8962405794765548,
+        -0.052941935354185926
+      ]
+    ],
+    "expected_centers": [
+      [
+        0.5506502712031558,
+        0.7165081219986091
+      ],
+      [
+        0.5440494397390536,
+        0.6458040997886121
+      ],
+      [
+        0.5372057793876782,
+        0.5659671037248871
+      ]
+    ],
+    "max_second_ratio": 0.6,
+    "stationary_jump": 0.009971236446913601
+  },
+  "role_u_threshold": 0.5388994356782818,
+  "effect_radius": [
+    0.025941850979815856,
+    0.02726535663934307,
+    0.02808861992614667
+  ],
+  "layer_relation": {
+    "1": {
+      "minimum": [
+        -0.012915846241358242,
+        0.0452158730013594
+      ],
+      "maximum": [
+        0.017886137000786916,
+        0.0900560373057743
+      ],
+      "measurement_margin": [
+        0.00625,
+        0.008333333333333333
+      ]
+    },
+    "2": {
+      "minimum": [
+        -0.008936714395511936,
+        0.10501033758210074
+      ],
+      "maximum": [
+        0.030696542641636924,
+        0.13163646025142642
+      ],
+      "measurement_margin": [
+        0.00625,
+        0.008333333333333333
+      ]
+    }
+  },
+  "controller": {
+    "method": "hybrid",
+    "feature_mode": "box",
+    "ridge": 0.1,
+    "duration_model": {
+      "subset": "all",
+      "regularizer": 10.0,
+      "selection": "fixed before reserved exposure"
+    },
+    "aligned_intervals": 12,
+    "samples_per_interval": 16,
+    "cadence": 16,
+    "duration_rounding": "ceil total to a 16-command decision boundary by extending final clear withdrawal interval",
+    "source": "successor measured poses, not certified collection commands"
+  },
+  "attainment_xyz_tolerance": 0.025,
+  "attainment_orientation_tolerance_deg": 15.0,
+  "partition": {
+    "stage": "before_fitting",
+    "declared_before_image_or_action_semantic_inspection": true,
+    "utc": "2026-11-14T15:54:55.076152+00:00",
+    "rule": "RES id % 10 == 4; DEV id % 10 == 9; FIT remaining IDs",
+    "FIT": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      25,
+      26,
+      27,
+      28,
+      30,
+      31,
+      32,
+      33,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42,
+      43,
+      45,
+      46,
+      47,
+      48
+    ],
+    "DEV": [
+      9,
+      19,
+      29,
+      39,
+      49
+    ],
+    "RES": [
+      4,
+      14,
+      24,
+      34,
+      44
+    ],
+    "reserved_access": "SHA256, dataset paths, shapes and dtypes only. No decoded RGB or pose/gripper values.",
+    "semantic_exposure": [],
+    "isolation": "Explicit workspace/read boundary, not OS enforced sandbox."
+  },
+  "retry_support": "No failed demonstrations or labeled retries; no invented recovery trajectory."
+}

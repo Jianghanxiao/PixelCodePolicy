@@ -1,0 +1,1707 @@
+{
+  "attainment_tolerance_m": 0.035,
+  "continuation_budget": {
+    "no_progress_commands": 32,
+    "total_commands": 48
+  },
+  "continuation_budget_basis": "Two native observations without a 0.02 measured-gripper improvement, or three native observations total. Source gripper ramps are about14 frames; these are explicit software support limits, not validated physical timeouts.",
+  "feature_variant": "tight",
+  "memory": {
+    "basket_jump_pixels": 3.0,
+    "contradiction_observations": 2,
+    "object_jump_pixels": 5.0
+  },
+  "retrieval_weights": [
+    3,
+    3,
+    2,
+    2,
+    3,
+    3,
+    0.5,
+    0.5,
+    0.8,
+    0.8,
+    0.8,
+    0.5
+  ],
+  "selected_controller": "absolute_geometry",
+  "skill_graph": [
+    "observe/reconcile inventory before contact",
+    "pickup with measured closure continuation",
+    "carry with entry-specific source geometry",
+    "release attempt and persistent outcome verification",
+    "withdraw or next object; unsupported contradictions do not invent retries"
+  ],
+  "templates": [
+    {
+      "episode": 0,
+      "events": [
+        {
+          "arrive": 98,
+          "close": 54,
+          "close_end": 61,
+          "close_start": 48,
+          "leave": 84,
+          "object": 0,
+          "open": 125,
+          "open_end": 132,
+          "open_start": 119,
+          "side": 0
+        },
+        {
+          "arrive": 185,
+          "close": 54,
+          "close_end": 61,
+          "close_start": 48,
+          "leave": 159,
+          "object": 1,
+          "open": 210,
+          "open_end": 217,
+          "open_start": 204,
+          "side": 1
+        }
+      ],
+      "length": 224,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 1,
+      "events": [
+        {
+          "arrive": 104,
+          "close": 58,
+          "close_end": 65,
+          "close_start": 52,
+          "leave": 90,
+          "object": 0,
+          "open": 133,
+          "open_end": 140,
+          "open_start": 127,
+          "side": 0
+        },
+        {
+          "arrive": 196,
+          "close": 58,
+          "close_end": 65,
+          "close_start": 52,
+          "leave": 167,
+          "object": 1,
+          "open": 221,
+          "open_end": 228,
+          "open_start": 215,
+          "side": 1
+        }
+      ],
+      "length": 235,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 2,
+      "events": [
+        {
+          "arrive": 96,
+          "close": 53,
+          "close_end": 60,
+          "close_start": 47,
+          "leave": 84,
+          "object": 0,
+          "open": 124,
+          "open_end": 131,
+          "open_start": 118,
+          "side": 0
+        },
+        {
+          "arrive": 186,
+          "close": 53,
+          "close_end": 60,
+          "close_start": 47,
+          "leave": 159,
+          "object": 1,
+          "open": 212,
+          "open_end": 219,
+          "open_start": 206,
+          "side": 1
+        }
+      ],
+      "length": 226,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 3,
+      "events": [
+        {
+          "arrive": 100,
+          "close": 56,
+          "close_end": 63,
+          "close_start": 50,
+          "leave": 88,
+          "object": 0,
+          "open": 129,
+          "open_end": 136,
+          "open_start": 123,
+          "side": 0
+        },
+        {
+          "arrive": 190,
+          "close": 56,
+          "close_end": 63,
+          "close_start": 50,
+          "leave": 162,
+          "object": 1,
+          "open": 216,
+          "open_end": 223,
+          "open_start": 210,
+          "side": 1
+        }
+      ],
+      "length": 230,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 4,
+      "events": [
+        {
+          "arrive": 101,
+          "close": 57,
+          "close_end": 64,
+          "close_start": 51,
+          "leave": 86,
+          "object": 0,
+          "open": 129,
+          "open_end": 136,
+          "open_start": 123,
+          "side": 0
+        },
+        {
+          "arrive": 188,
+          "close": 57,
+          "close_end": 64,
+          "close_start": 51,
+          "leave": 162,
+          "object": 1,
+          "open": 213,
+          "open_end": 220,
+          "open_start": 207,
+          "side": 1
+        }
+      ],
+      "length": 227,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 5,
+      "events": [
+        {
+          "arrive": 99,
+          "close": 53,
+          "close_end": 60,
+          "close_start": 47,
+          "leave": 88,
+          "object": 0,
+          "open": 127,
+          "open_end": 134,
+          "open_start": 121,
+          "side": 0
+        },
+        {
+          "arrive": 250,
+          "close": 203,
+          "close_end": 210,
+          "close_start": 197,
+          "leave": 237,
+          "object": 1,
+          "open": 277,
+          "open_end": 284,
+          "open_start": 271,
+          "side": 0
+        }
+      ],
+      "length": 313,
+      "mode": [
+        2,
+        0
+      ]
+    },
+    {
+      "episode": 6,
+      "events": [
+        {
+          "arrive": 103,
+          "close": 56,
+          "close_end": 63,
+          "close_start": 50,
+          "leave": 89,
+          "object": 0,
+          "open": 131,
+          "open_end": 138,
+          "open_start": 125,
+          "side": 1
+        }
+      ],
+      "length": 163,
+      "mode": [
+        0,
+        1
+      ]
+    },
+    {
+      "episode": 7,
+      "events": [
+        {
+          "arrive": 100,
+          "close": 52,
+          "close_end": 59,
+          "close_start": 46,
+          "leave": 87,
+          "object": 0,
+          "open": 128,
+          "open_end": 135,
+          "open_start": 122,
+          "side": 1
+        },
+        {
+          "arrive": 252,
+          "close": 205,
+          "close_end": 212,
+          "close_start": 199,
+          "leave": 239,
+          "object": 1,
+          "open": 280,
+          "open_end": 287,
+          "open_start": 274,
+          "side": 1
+        }
+      ],
+      "length": 316,
+      "mode": [
+        0,
+        2
+      ]
+    },
+    {
+      "episode": 8,
+      "events": [
+        {
+          "arrive": 98,
+          "close": 53,
+          "close_end": 60,
+          "close_start": 47,
+          "leave": 88,
+          "object": 0,
+          "open": 126,
+          "open_end": 133,
+          "open_start": 120,
+          "side": 0
+        },
+        {
+          "arrive": 250,
+          "close": 202,
+          "close_end": 209,
+          "close_start": 196,
+          "leave": 236,
+          "object": 1,
+          "open": 278,
+          "open_end": 285,
+          "open_start": 272,
+          "side": 0
+        }
+      ],
+      "length": 314,
+      "mode": [
+        2,
+        0
+      ]
+    },
+    {
+      "episode": 9,
+      "events": [
+        {
+          "arrive": 100,
+          "close": 53,
+          "close_end": 60,
+          "close_start": 47,
+          "leave": 86,
+          "object": 0,
+          "open": 127,
+          "open_end": 134,
+          "open_start": 121,
+          "side": 1
+        }
+      ],
+      "length": 160,
+      "mode": [
+        0,
+        1
+      ]
+    },
+    {
+      "episode": 10,
+      "events": [
+        {
+          "arrive": 103,
+          "close": 59,
+          "close_end": 66,
+          "close_start": 53,
+          "leave": 91,
+          "object": 0,
+          "open": 131,
+          "open_end": 138,
+          "open_start": 125,
+          "side": 0
+        },
+        {
+          "arrive": 193,
+          "close": 59,
+          "close_end": 66,
+          "close_start": 53,
+          "leave": 165,
+          "object": 1,
+          "open": 218,
+          "open_end": 225,
+          "open_start": 212,
+          "side": 1
+        }
+      ],
+      "length": 232,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 11,
+      "events": [
+        {
+          "arrive": 102,
+          "close": 54,
+          "close_end": 61,
+          "close_start": 48,
+          "leave": 89,
+          "object": 0,
+          "open": 129,
+          "open_end": 136,
+          "open_start": 123,
+          "side": 0
+        }
+      ],
+      "length": 162,
+      "mode": [
+        1,
+        0
+      ]
+    },
+    {
+      "episode": 12,
+      "events": [
+        {
+          "arrive": 98,
+          "close": 52,
+          "close_end": 59,
+          "close_start": 46,
+          "leave": 86,
+          "object": 0,
+          "open": 126,
+          "open_end": 133,
+          "open_start": 120,
+          "side": 1
+        },
+        {
+          "arrive": 245,
+          "close": 200,
+          "close_end": 207,
+          "close_start": 194,
+          "leave": 233,
+          "object": 1,
+          "open": 273,
+          "open_end": 280,
+          "open_start": 267,
+          "side": 1
+        }
+      ],
+      "length": 309,
+      "mode": [
+        0,
+        2
+      ]
+    },
+    {
+      "episode": 13,
+      "events": [
+        {
+          "arrive": 103,
+          "close": 57,
+          "close_end": 64,
+          "close_start": 51,
+          "leave": 89,
+          "object": 0,
+          "open": 132,
+          "open_end": 139,
+          "open_start": 126,
+          "side": 0
+        },
+        {
+          "arrive": 187,
+          "close": 57,
+          "close_end": 64,
+          "close_start": 51,
+          "leave": 165,
+          "object": 1,
+          "open": 219,
+          "open_end": 226,
+          "open_start": 213,
+          "side": 1
+        }
+      ],
+      "length": 233,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 14,
+      "events": [
+        {
+          "arrive": 101,
+          "close": 57,
+          "close_end": 64,
+          "close_start": 51,
+          "leave": 89,
+          "object": 0,
+          "open": 130,
+          "open_end": 137,
+          "open_start": 124,
+          "side": 0
+        },
+        {
+          "arrive": 184,
+          "close": 57,
+          "close_end": 64,
+          "close_start": 51,
+          "leave": 164,
+          "object": 1,
+          "open": 215,
+          "open_end": 222,
+          "open_start": 209,
+          "side": 1
+        }
+      ],
+      "length": 229,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 15,
+      "events": [
+        {
+          "arrive": 102,
+          "close": 57,
+          "close_end": 64,
+          "close_start": 51,
+          "leave": 89,
+          "object": 0,
+          "open": 130,
+          "open_end": 137,
+          "open_start": 124,
+          "side": 0
+        },
+        {
+          "arrive": 201,
+          "close": 57,
+          "close_end": 64,
+          "close_start": 51,
+          "leave": 165,
+          "object": 1,
+          "open": 218,
+          "open_end": 225,
+          "open_start": 212,
+          "side": 1
+        }
+      ],
+      "length": 232,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 16,
+      "events": [
+        {
+          "arrive": 96,
+          "close": 54,
+          "close_end": 61,
+          "close_start": 48,
+          "leave": 85,
+          "object": 0,
+          "open": 125,
+          "open_end": 132,
+          "open_start": 119,
+          "side": 0
+        },
+        {
+          "arrive": 180,
+          "close": 54,
+          "close_end": 61,
+          "close_start": 48,
+          "leave": 160,
+          "object": 1,
+          "open": 212,
+          "open_end": 219,
+          "open_start": 206,
+          "side": 1
+        }
+      ],
+      "length": 226,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 17,
+      "events": [
+        {
+          "arrive": 103,
+          "close": 59,
+          "close_end": 66,
+          "close_start": 53,
+          "leave": 91,
+          "object": 0,
+          "open": 130,
+          "open_end": 137,
+          "open_start": 124,
+          "side": 0
+        },
+        {
+          "arrive": 186,
+          "close": 59,
+          "close_end": 66,
+          "close_start": 53,
+          "leave": 166,
+          "object": 1,
+          "open": 219,
+          "open_end": 226,
+          "open_start": 213,
+          "side": 1
+        }
+      ],
+      "length": 233,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 18,
+      "events": [
+        {
+          "arrive": 101,
+          "close": 53,
+          "close_end": 60,
+          "close_start": 47,
+          "leave": 87,
+          "object": 0,
+          "open": 129,
+          "open_end": 136,
+          "open_start": 123,
+          "side": 1
+        },
+        {
+          "arrive": 246,
+          "close": 202,
+          "close_end": 209,
+          "close_start": 196,
+          "leave": 235,
+          "object": 1,
+          "open": 273,
+          "open_end": 280,
+          "open_start": 267,
+          "side": 1
+        }
+      ],
+      "length": 309,
+      "mode": [
+        0,
+        2
+      ]
+    },
+    {
+      "episode": 19,
+      "events": [
+        {
+          "arrive": 96,
+          "close": 54,
+          "close_end": 61,
+          "close_start": 48,
+          "leave": 85,
+          "object": 0,
+          "open": 125,
+          "open_end": 132,
+          "open_start": 119,
+          "side": 0
+        },
+        {
+          "arrive": 185,
+          "close": 54,
+          "close_end": 61,
+          "close_start": 48,
+          "leave": 159,
+          "object": 1,
+          "open": 211,
+          "open_end": 218,
+          "open_start": 205,
+          "side": 1
+        }
+      ],
+      "length": 225,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 20,
+      "events": [
+        {
+          "arrive": 101,
+          "close": 56,
+          "close_end": 63,
+          "close_start": 50,
+          "leave": 87,
+          "object": 0,
+          "open": 129,
+          "open_end": 136,
+          "open_start": 123,
+          "side": 0
+        },
+        {
+          "arrive": 183,
+          "close": 56,
+          "close_end": 63,
+          "close_start": 50,
+          "leave": 163,
+          "object": 1,
+          "open": 216,
+          "open_end": 223,
+          "open_start": 210,
+          "side": 1
+        }
+      ],
+      "length": 230,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 21,
+      "events": [
+        {
+          "arrive": 98,
+          "close": 56,
+          "close_end": 63,
+          "close_start": 50,
+          "leave": 86,
+          "object": 0,
+          "open": 126,
+          "open_end": 133,
+          "open_start": 120,
+          "side": 0
+        },
+        {
+          "arrive": 181,
+          "close": 56,
+          "close_end": 63,
+          "close_start": 50,
+          "leave": 160,
+          "object": 1,
+          "open": 213,
+          "open_end": 220,
+          "open_start": 207,
+          "side": 1
+        }
+      ],
+      "length": 227,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 22,
+      "events": [
+        {
+          "arrive": 98,
+          "close": 55,
+          "close_end": 62,
+          "close_start": 49,
+          "leave": 86,
+          "object": 0,
+          "open": 126,
+          "open_end": 133,
+          "open_start": 120,
+          "side": 0
+        },
+        {
+          "arrive": 181,
+          "close": 55,
+          "close_end": 62,
+          "close_start": 49,
+          "leave": 160,
+          "object": 1,
+          "open": 211,
+          "open_end": 218,
+          "open_start": 205,
+          "side": 1
+        }
+      ],
+      "length": 225,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 23,
+      "events": [
+        {
+          "arrive": 102,
+          "close": 57,
+          "close_end": 64,
+          "close_start": 51,
+          "leave": 88,
+          "object": 0,
+          "open": 130,
+          "open_end": 137,
+          "open_start": 124,
+          "side": 0
+        },
+        {
+          "arrive": 183,
+          "close": 57,
+          "close_end": 64,
+          "close_start": 51,
+          "leave": 164,
+          "object": 1,
+          "open": 215,
+          "open_end": 222,
+          "open_start": 209,
+          "side": 1
+        }
+      ],
+      "length": 229,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 24,
+      "events": [
+        {
+          "arrive": 99,
+          "close": 54,
+          "close_end": 61,
+          "close_start": 48,
+          "leave": 87,
+          "object": 0,
+          "open": 126,
+          "open_end": 133,
+          "open_start": 120,
+          "side": 1
+        },
+        {
+          "arrive": 253,
+          "close": 206,
+          "close_end": 213,
+          "close_start": 200,
+          "leave": 239,
+          "object": 1,
+          "open": 281,
+          "open_end": 288,
+          "open_start": 275,
+          "side": 1
+        }
+      ],
+      "length": 317,
+      "mode": [
+        0,
+        2
+      ]
+    },
+    {
+      "episode": 25,
+      "events": [
+        {
+          "arrive": 103,
+          "close": 55,
+          "close_end": 62,
+          "close_start": 49,
+          "leave": 90,
+          "object": 0,
+          "open": 131,
+          "open_end": 138,
+          "open_start": 125,
+          "side": 0
+        }
+      ],
+      "length": 164,
+      "mode": [
+        1,
+        0
+      ]
+    },
+    {
+      "episode": 26,
+      "events": [
+        {
+          "arrive": 105,
+          "close": 59,
+          "close_end": 66,
+          "close_start": 53,
+          "leave": 92,
+          "object": 0,
+          "open": 133,
+          "open_end": 140,
+          "open_start": 127,
+          "side": 0
+        }
+      ],
+      "length": 165,
+      "mode": [
+        1,
+        0
+      ]
+    },
+    {
+      "episode": 27,
+      "events": [
+        {
+          "arrive": 97,
+          "close": 52,
+          "close_end": 59,
+          "close_start": 46,
+          "leave": 86,
+          "object": 0,
+          "open": 124,
+          "open_end": 131,
+          "open_start": 118,
+          "side": 1
+        },
+        {
+          "arrive": 244,
+          "close": 199,
+          "close_end": 206,
+          "close_start": 193,
+          "leave": 232,
+          "object": 1,
+          "open": 272,
+          "open_end": 279,
+          "open_start": 266,
+          "side": 1
+        }
+      ],
+      "length": 308,
+      "mode": [
+        0,
+        2
+      ]
+    },
+    {
+      "episode": 28,
+      "events": [
+        {
+          "arrive": 102,
+          "close": 52,
+          "close_end": 59,
+          "close_start": 46,
+          "leave": 88,
+          "object": 0,
+          "open": 130,
+          "open_end": 137,
+          "open_start": 124,
+          "side": 0
+        },
+        {
+          "arrive": 250,
+          "close": 203,
+          "close_end": 210,
+          "close_start": 197,
+          "leave": 238,
+          "object": 1,
+          "open": 278,
+          "open_end": 285,
+          "open_start": 272,
+          "side": 0
+        }
+      ],
+      "length": 314,
+      "mode": [
+        2,
+        0
+      ]
+    },
+    {
+      "episode": 29,
+      "events": [
+        {
+          "arrive": 100,
+          "close": 53,
+          "close_end": 60,
+          "close_start": 47,
+          "leave": 87,
+          "object": 0,
+          "open": 128,
+          "open_end": 135,
+          "open_start": 122,
+          "side": 1
+        },
+        {
+          "arrive": 265,
+          "close": 218,
+          "close_end": 225,
+          "close_start": 212,
+          "leave": 252,
+          "object": 1,
+          "open": 293,
+          "open_end": 300,
+          "open_start": 287,
+          "side": 1
+        }
+      ],
+      "length": 329,
+      "mode": [
+        0,
+        2
+      ]
+    },
+    {
+      "episode": 30,
+      "events": [
+        {
+          "arrive": 101,
+          "close": 55,
+          "close_end": 62,
+          "close_start": 49,
+          "leave": 89,
+          "object": 0,
+          "open": 129,
+          "open_end": 136,
+          "open_start": 123,
+          "side": 0
+        }
+      ],
+      "length": 162,
+      "mode": [
+        1,
+        0
+      ]
+    },
+    {
+      "episode": 31,
+      "events": [
+        {
+          "arrive": 100,
+          "close": 57,
+          "close_end": 64,
+          "close_start": 51,
+          "leave": 88,
+          "object": 0,
+          "open": 128,
+          "open_end": 135,
+          "open_start": 122,
+          "side": 0
+        },
+        {
+          "arrive": 182,
+          "close": 57,
+          "close_end": 64,
+          "close_start": 51,
+          "leave": 162,
+          "object": 1,
+          "open": 213,
+          "open_end": 220,
+          "open_start": 207,
+          "side": 1
+        }
+      ],
+      "length": 227,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 32,
+      "events": [
+        {
+          "arrive": 99,
+          "close": 53,
+          "close_end": 60,
+          "close_start": 47,
+          "leave": 88,
+          "object": 0,
+          "open": 127,
+          "open_end": 134,
+          "open_start": 121,
+          "side": 0
+        }
+      ],
+      "length": 159,
+      "mode": [
+        1,
+        0
+      ]
+    },
+    {
+      "episode": 33,
+      "events": [
+        {
+          "arrive": 98,
+          "close": 52,
+          "close_end": 59,
+          "close_start": 46,
+          "leave": 86,
+          "object": 0,
+          "open": 126,
+          "open_end": 133,
+          "open_start": 120,
+          "side": 1
+        },
+        {
+          "arrive": 258,
+          "close": 211,
+          "close_end": 218,
+          "close_start": 205,
+          "leave": 244,
+          "object": 1,
+          "open": 285,
+          "open_end": 292,
+          "open_start": 279,
+          "side": 1
+        }
+      ],
+      "length": 321,
+      "mode": [
+        0,
+        2
+      ]
+    },
+    {
+      "episode": 34,
+      "events": [
+        {
+          "arrive": 100,
+          "close": 52,
+          "close_end": 59,
+          "close_start": 46,
+          "leave": 86,
+          "object": 0,
+          "open": 128,
+          "open_end": 135,
+          "open_start": 122,
+          "side": 1
+        },
+        {
+          "arrive": 249,
+          "close": 203,
+          "close_end": 210,
+          "close_start": 197,
+          "leave": 236,
+          "object": 1,
+          "open": 276,
+          "open_end": 283,
+          "open_start": 270,
+          "side": 1
+        }
+      ],
+      "length": 312,
+      "mode": [
+        0,
+        2
+      ]
+    },
+    {
+      "episode": 35,
+      "events": [
+        {
+          "arrive": 104,
+          "close": 58,
+          "close_end": 65,
+          "close_start": 52,
+          "leave": 90,
+          "object": 0,
+          "open": 133,
+          "open_end": 140,
+          "open_start": 127,
+          "side": 0
+        },
+        {
+          "arrive": 195,
+          "close": 58,
+          "close_end": 65,
+          "close_start": 52,
+          "leave": 167,
+          "object": 1,
+          "open": 220,
+          "open_end": 227,
+          "open_start": 214,
+          "side": 1
+        }
+      ],
+      "length": 234,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 36,
+      "events": [
+        {
+          "arrive": 105,
+          "close": 60,
+          "close_end": 67,
+          "close_start": 54,
+          "leave": 92,
+          "object": 0,
+          "open": 132,
+          "open_end": 139,
+          "open_start": 126,
+          "side": 0
+        },
+        {
+          "arrive": 193,
+          "close": 60,
+          "close_end": 67,
+          "close_start": 54,
+          "leave": 166,
+          "object": 1,
+          "open": 219,
+          "open_end": 226,
+          "open_start": 213,
+          "side": 1
+        }
+      ],
+      "length": 233,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 37,
+      "events": [
+        {
+          "arrive": 100,
+          "close": 53,
+          "close_end": 60,
+          "close_start": 47,
+          "leave": 87,
+          "object": 0,
+          "open": 128,
+          "open_end": 135,
+          "open_start": 122,
+          "side": 0
+        }
+      ],
+      "length": 160,
+      "mode": [
+        1,
+        0
+      ]
+    },
+    {
+      "episode": 38,
+      "events": [
+        {
+          "arrive": 97,
+          "close": 54,
+          "close_end": 61,
+          "close_start": 48,
+          "leave": 86,
+          "object": 0,
+          "open": 127,
+          "open_end": 134,
+          "open_start": 121,
+          "side": 0
+        },
+        {
+          "arrive": 181,
+          "close": 54,
+          "close_end": 61,
+          "close_start": 48,
+          "leave": 161,
+          "object": 1,
+          "open": 212,
+          "open_end": 219,
+          "open_start": 206,
+          "side": 1
+        }
+      ],
+      "length": 226,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 39,
+      "events": [
+        {
+          "arrive": 100,
+          "close": 56,
+          "close_end": 63,
+          "close_start": 50,
+          "leave": 87,
+          "object": 0,
+          "open": 128,
+          "open_end": 135,
+          "open_start": 122,
+          "side": 0
+        },
+        {
+          "arrive": 190,
+          "close": 56,
+          "close_end": 63,
+          "close_start": 50,
+          "leave": 162,
+          "object": 1,
+          "open": 214,
+          "open_end": 221,
+          "open_start": 208,
+          "side": 1
+        }
+      ],
+      "length": 228,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 40,
+      "events": [
+        {
+          "arrive": 99,
+          "close": 53,
+          "close_end": 60,
+          "close_start": 47,
+          "leave": 87,
+          "object": 0,
+          "open": 125,
+          "open_end": 132,
+          "open_start": 119,
+          "side": 0
+        }
+      ],
+      "length": 157,
+      "mode": [
+        1,
+        0
+      ]
+    },
+    {
+      "episode": 41,
+      "events": [
+        {
+          "arrive": 102,
+          "close": 57,
+          "close_end": 64,
+          "close_start": 51,
+          "leave": 88,
+          "object": 0,
+          "open": 130,
+          "open_end": 137,
+          "open_start": 124,
+          "side": 0
+        },
+        {
+          "arrive": 192,
+          "close": 57,
+          "close_end": 64,
+          "close_start": 51,
+          "leave": 163,
+          "object": 1,
+          "open": 217,
+          "open_end": 224,
+          "open_start": 211,
+          "side": 1
+        }
+      ],
+      "length": 231,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 42,
+      "events": [
+        {
+          "arrive": 99,
+          "close": 56,
+          "close_end": 63,
+          "close_start": 50,
+          "leave": 87,
+          "object": 0,
+          "open": 127,
+          "open_end": 134,
+          "open_start": 121,
+          "side": 0
+        },
+        {
+          "arrive": 189,
+          "close": 56,
+          "close_end": 63,
+          "close_start": 50,
+          "leave": 161,
+          "object": 1,
+          "open": 215,
+          "open_end": 222,
+          "open_start": 209,
+          "side": 1
+        }
+      ],
+      "length": 229,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 43,
+      "events": [
+        {
+          "arrive": 99,
+          "close": 53,
+          "close_end": 60,
+          "close_start": 47,
+          "leave": 87,
+          "object": 0,
+          "open": 127,
+          "open_end": 134,
+          "open_start": 121,
+          "side": 1
+        },
+        {
+          "arrive": 252,
+          "close": 203,
+          "close_end": 210,
+          "close_start": 197,
+          "leave": 239,
+          "object": 1,
+          "open": 280,
+          "open_end": 287,
+          "open_start": 274,
+          "side": 1
+        }
+      ],
+      "length": 316,
+      "mode": [
+        0,
+        2
+      ]
+    },
+    {
+      "episode": 44,
+      "events": [
+        {
+          "arrive": 97,
+          "close": 53,
+          "close_end": 60,
+          "close_start": 47,
+          "leave": 84,
+          "object": 0,
+          "open": 125,
+          "open_end": 132,
+          "open_start": 119,
+          "side": 0
+        },
+        {
+          "arrive": 185,
+          "close": 53,
+          "close_end": 60,
+          "close_start": 47,
+          "leave": 160,
+          "object": 1,
+          "open": 211,
+          "open_end": 218,
+          "open_start": 205,
+          "side": 1
+        }
+      ],
+      "length": 225,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 45,
+      "events": [
+        {
+          "arrive": 97,
+          "close": 56,
+          "close_end": 63,
+          "close_start": 50,
+          "leave": 87,
+          "object": 0,
+          "open": 125,
+          "open_end": 132,
+          "open_start": 119,
+          "side": 0
+        },
+        {
+          "arrive": 186,
+          "close": 56,
+          "close_end": 63,
+          "close_start": 50,
+          "leave": 158,
+          "object": 1,
+          "open": 212,
+          "open_end": 219,
+          "open_start": 206,
+          "side": 1
+        }
+      ],
+      "length": 226,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 46,
+      "events": [
+        {
+          "arrive": 104,
+          "close": 59,
+          "close_end": 66,
+          "close_start": 53,
+          "leave": 91,
+          "object": 0,
+          "open": 133,
+          "open_end": 140,
+          "open_start": 127,
+          "side": 0
+        },
+        {
+          "arrive": 196,
+          "close": 59,
+          "close_end": 66,
+          "close_start": 53,
+          "leave": 167,
+          "object": 1,
+          "open": 220,
+          "open_end": 227,
+          "open_start": 214,
+          "side": 1
+        }
+      ],
+      "length": 234,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 47,
+      "events": [
+        {
+          "arrive": 96,
+          "close": 54,
+          "close_end": 61,
+          "close_start": 48,
+          "leave": 85,
+          "object": 0,
+          "open": 124,
+          "open_end": 131,
+          "open_start": 118,
+          "side": 0
+        },
+        {
+          "arrive": 184,
+          "close": 54,
+          "close_end": 61,
+          "close_start": 48,
+          "leave": 157,
+          "object": 1,
+          "open": 210,
+          "open_end": 217,
+          "open_start": 204,
+          "side": 1
+        }
+      ],
+      "length": 224,
+      "mode": [
+        1,
+        1
+      ]
+    },
+    {
+      "episode": 48,
+      "events": [
+        {
+          "arrive": 101,
+          "close": 54,
+          "close_end": 61,
+          "close_start": 48,
+          "leave": 87,
+          "object": 0,
+          "open": 130,
+          "open_end": 137,
+          "open_start": 124,
+          "side": 1
+        },
+        {
+          "arrive": 254,
+          "close": 206,
+          "close_end": 213,
+          "close_start": 200,
+          "leave": 240,
+          "object": 1,
+          "open": 282,
+          "open_end": 289,
+          "open_start": 276,
+          "side": 1
+        }
+      ],
+      "length": 318,
+      "mode": [
+        0,
+        2
+      ]
+    },
+    {
+      "episode": 49,
+      "events": [
+        {
+          "arrive": 100,
+          "close": 57,
+          "close_end": 64,
+          "close_start": 51,
+          "leave": 87,
+          "object": 0,
+          "open": 128,
+          "open_end": 135,
+          "open_start": 122,
+          "side": 0
+        },
+        {
+          "arrive": 189,
+          "close": 57,
+          "close_end": 64,
+          "close_start": 51,
+          "leave": 161,
+          "object": 1,
+          "open": 214,
+          "open_end": 221,
+          "open_start": 208,
+          "side": 1
+        }
+      ],
+      "length": 228,
+      "mode": [
+        1,
+        1
+      ]
+    }
+  ],
+  "timing_medians": {
+    "0,1": {
+      "events": [
+        {
+          "close_end": 62,
+          "close_start": 48,
+          "open_end": 136,
+          "open_start": 123
+        }
+      ],
+      "length": 162
+    },
+    "0,2": {
+      "events": [
+        {
+          "close_end": 60,
+          "close_start": 46,
+          "open_end": 134,
+          "open_start": 122
+        },
+        {
+          "close_end": 211,
+          "close_start": 198,
+          "open_end": 287,
+          "open_start": 274
+        }
+      ],
+      "length": 316
+    },
+    "1,0": {
+      "events": [
+        {
+          "close_end": 61,
+          "close_start": 48,
+          "open_end": 136,
+          "open_start": 123
+        }
+      ],
+      "length": 162
+    },
+    "1,1": {
+      "events": [
+        {
+          "close_end": 64,
+          "close_start": 50,
+          "open_end": 136,
+          "open_start": 122
+        },
+        {
+          "close_end": 64,
+          "close_start": 50,
+          "open_end": 222,
+          "open_start": 208
+        }
+      ],
+      "length": 228
+    },
+    "2,0": {
+      "events": [
+        {
+          "close_end": 60,
+          "close_start": 47,
+          "open_end": 134,
+          "open_start": 121
+        },
+        {
+          "close_end": 210,
+          "close_start": 197,
+          "open_end": 285,
+          "open_start": 272
+        }
+      ],
+      "length": 314
+    }
+  },
+  "timing_mode": "median",
+  "verification": "Attempted and verified sets are separate. Unknown permits nominal continuation and is reassessed. Persistent positive source-object contradiction is exposed as unsupported at terminal."
+}

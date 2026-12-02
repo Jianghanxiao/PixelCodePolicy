@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "move_can_pot",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": false,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "df683d1851c4f4b360ad3872cd941ddde373617786381c4b6185fd8346f557a8",
+    "structure.json": "75f5a532b93ef507e9e3338341212eb83cbf6b95a0c3f9180092127c55b1fad0"
+  }
+}

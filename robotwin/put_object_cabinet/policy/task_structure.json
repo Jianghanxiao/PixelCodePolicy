@@ -1,0 +1,238 @@
+{
+  "status": "ALL50_REFIT",
+  "samples": 80,
+  "skills": [
+    "grasp_table_object",
+    "grasp_drawer_handle",
+    "pull_drawer_open",
+    "lift_object",
+    "carry_into_drawer",
+    "lower_object",
+    "release_object"
+  ],
+  "controllers": [
+    {
+      "skill": "grasp_table_object",
+      "method": "registered_grasp",
+      "active_arm": "left",
+      "feature_mode": "robust",
+      "ridge_alpha": 0.03,
+      "duration_support": [
+        68,
+        73
+      ],
+      "fit_examples": 50,
+      "conditioning": 1299.347819875278
+    },
+    {
+      "skill": "grasp_drawer_handle",
+      "method": "retrieved_handle",
+      "active_arm": "right",
+      "feature_mode": "minimal",
+      "ridge_alpha": 0.03,
+      "duration_support": [
+        69,
+        91
+      ],
+      "fit_examples": 50,
+      "conditioning": 1667.6670215058161
+    },
+    {
+      "skill": "pull_drawer_open",
+      "method": "ridge",
+      "active_arm": "right",
+      "feature_mode": "geometry",
+      "ridge_alpha": 3.0,
+      "duration_support": [
+        40,
+        45
+      ],
+      "fit_examples": 50,
+      "conditioning": 205.17961980064405
+    },
+    {
+      "skill": "lift_object",
+      "method": "relative_lift",
+      "active_arm": "left",
+      "feature_mode": "minimal",
+      "ridge_alpha": 3.0,
+      "duration_support": [
+        19,
+        20
+      ],
+      "fit_examples": 50,
+      "conditioning": 1.319240688295419
+    },
+    {
+      "skill": "carry_into_drawer",
+      "method": "object_reference",
+      "active_arm": "left",
+      "feature_mode": "minimal",
+      "ridge_alpha": 0.03,
+      "duration_support": [
+        23,
+        36
+      ],
+      "fit_examples": 50,
+      "conditioning": 5905.908860208306
+    },
+    {
+      "skill": "lower_object",
+      "method": "object_reference",
+      "active_arm": "left",
+      "feature_mode": "geometry",
+      "ridge_alpha": 3.0,
+      "duration_support": [
+        11,
+        21
+      ],
+      "fit_examples": 50,
+      "conditioning": 208.9498189799506
+    },
+    {
+      "skill": "release_object",
+      "method": "release_reference",
+      "active_arm": "left",
+      "feature_mode": "minimal",
+      "ridge_alpha": 300.0,
+      "duration_support": [
+        21,
+        21
+      ],
+      "fit_examples": 50,
+      "conditioning": 7.330071525804949
+    }
+  ],
+  "calibration": {
+    "object_confidence_min": 0.55,
+    "max_geometry_age": 8,
+    "object_jump_pixels": 18.0,
+    "attainment_position_m": 0.015,
+    "attainment_rotation_rad": 0.2,
+    "attainment_gripper": 0.16,
+    "closed_grip_max": 0.2,
+    "open_grip_min": 0.8,
+    "drawer_open_y": 143.39,
+    "drawer_closed_y": 109.0,
+    "lift_min_m": 0.1,
+    "object_pixel_support": [
+      756.6999999999999,
+      7226.4
+    ],
+    "deposit_color_min_pixels": 10,
+    "deposit_color_enabled": false
+  },
+  "recipe": {
+    "version": 2,
+    "selection_scope": "FIT/DEV source evidence only; frozen before RESERVED",
+    "samples": 80,
+    "registration_histogram_support": 0.5,
+    "registration_histogram_penalty": 0.4,
+    "registration_candidates": 12,
+    "registration_coarse_degrees": 10,
+    "registration_fine_degrees": 2,
+    "grasp_xy_ridge_alpha": 0.1,
+    "baseline_features": [
+      "robust",
+      "minimal",
+      "geometry",
+      "minimal",
+      "minimal",
+      "geometry",
+      "minimal"
+    ],
+    "baseline_alphas": [
+      0.03,
+      0.03,
+      3.0,
+      3.0,
+      0.03,
+      3.0,
+      300.0
+    ],
+    "methods": [
+      "registered_grasp",
+      "retrieved_handle",
+      "ridge",
+      "relative_lift",
+      "object_reference",
+      "object_reference",
+      "release_reference"
+    ],
+    "calibration": {
+      "object_confidence_min": 0.55,
+      "max_geometry_age": 8,
+      "object_jump_pixels": 18.0,
+      "attainment_position_m": 0.015,
+      "attainment_rotation_rad": 0.2,
+      "attainment_gripper": 0.16,
+      "closed_grip_max": 0.2,
+      "open_grip_min": 0.8,
+      "drawer_open_y": 143.39,
+      "drawer_closed_y": 109.0,
+      "lift_min_m": 0.1,
+      "object_pixel_support": [
+        923.9999999999999,
+        7221.599999999999
+      ],
+      "deposit_color_min_pixels": 10,
+      "deposit_color_enabled": false
+    },
+    "handle_retrieval": {
+      "handle_scale_pixels": 10,
+      "left_position_scale_m": 0.05,
+      "left_position_weight": 1.0,
+      "left_rotation_weight": 0.1
+    },
+    "source_uncertainty": [
+      "Unseen appearance uses the fitted grasp rotation/height fallback without certifying contact.",
+      "Full handle approach style is not uniquely predicted by available RGB and measured EE state; choose one actual nearby demonstrated path and report paired-source errors.",
+      "Possession and final deposit remain unknown."
+    ],
+    "validation_selection": [
+      "Held-out contact errors prompted separate grasp XY fitting and mode-preserving rotation registration.",
+      "Compared foreground moments, scalar-heading ridge, histogram/shape retrieval, normalized-correlation registration and appearance support.",
+      "Compared whole-skill regression, event-aligned regression, context regression, path medoid and measured-entry path retrieval for the handle skill.",
+      "Blend the fitted centroid mapping with a registered reference grasp anchor for strong appearance matches or appearance-consistent boundary-clipped foreground; validate resulting closure XYZ separately."
+    ],
+    "registered_xy_correlation_min": 0.92,
+    "registered_xy_clipped_histogram_max": 0.1,
+    "registered_xy_blend": 0.5
+  },
+  "graph": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "goal_inferred": "Move the tabletop object into the opened drawer using the demonstrated two-arm order.",
+  "constraints": [
+    "Object grip remains closed from grasp to placement.",
+    "Handle arm remains closed and holds the pulled drawer during transfer.",
+    "Lift precedes lateral carry.",
+    "Grasp mode is registered without averaging incompatible rotation matrices; its chosen object reference continues through lift/carry/lower."
+  ],
+  "verification": "Measured preclosure pose precedes closing; measured skill attainment and visible drawer opening influence transitions. Possession and deposit remain unknown.",
+  "causal_fit_entry": "Every later baseline and retrieval uses its own measured entry plus current preceding-grid RGB and historical grasp-entry object evidence.",
+  "recovery_support": "Continue partial execution; update each invocation from current measured entry. No unsupported blind contact retries."
+}

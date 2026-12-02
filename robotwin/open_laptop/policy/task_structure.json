@@ -1,0 +1,32 @@
+{
+  "inferred_goal": "Raise the hinged rectangular panel relative to the supported base while retaining one grasp.",
+  "evidence": "Head RGB sequences show the top panel rotate upward while one gripper closes once and the opposite arm stays fixed.",
+  "skills": [
+    {
+      "name": "approach",
+      "condition": "initial dominant panel edge selects active arm; fitted geometry plans the full reach",
+      "effect": "arrive at demonstrated preclosure contact pose"
+    },
+    {
+      "name": "secure_lift",
+      "condition": "current measured entry pose and current scene",
+      "effect": "close once, retain grasp, perform initial lift and settle"
+    },
+    {
+      "name": "opening_pulse",
+      "condition": "causal contact anchor, current measured tool tilt, current RGB evidence, completed pulse count",
+      "effect": "one fitted opening increment plus measured settle; re-invoke from updated state while continuation model supports"
+    }
+  ],
+  "constraints": [
+    "Passive arm remains at current measured pose.",
+    "Gripper remains closed throughout opening increments.",
+    "Local-frame curves transform position and orientation together to preserve grasp geometry.",
+    "Observe only every16 issued-command opportunities; suffix endpoint padding does not initialize future skills."
+  ],
+  "uncertain": [
+    "No contact or object-pose ground truth.",
+    "A visually similar final appearance is indirect effect evidence."
+  ],
+  "replanning": "Boundary continuation uses fitted measured states; tracking lag resumes a remaining supported suffix; no invented regrasp."
+}

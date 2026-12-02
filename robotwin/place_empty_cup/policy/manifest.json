@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "place_empty_cup",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "83f39c29d2ef3b0fd13b2d2888f3615b3de6d084a3bd2741c899e4ce15805a9d",
+    "task_structure.json": "76918ca8620f78c0b3e456633a4a5c059704561ffbc1cd03d47105249452fcc7"
+  }
+}

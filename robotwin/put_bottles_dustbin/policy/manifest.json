@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "put_bottles_dustbin",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": false,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "a4b8199d99c02c960bdb88d92940c32f3130d9617d4a55a5011c3e77755de4d8",
+    "structure.json": "2c7ab99c78148ca9d8cbeef97fddda05c071afd4988148d21d3200dc8d6fb306"
+  }
+}

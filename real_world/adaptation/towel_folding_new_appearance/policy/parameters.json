@@ -1,0 +1,366 @@
+{
+  "action_provenance": "stored_target",
+  "color": {
+    "area_max": 0.3,
+    "coefficient": [
+      [
+        101.81515426463366,
+        127.51843804816004,
+        138.52075060119154
+      ],
+      [
+        123.91168736680365,
+        8.121017802621909,
+        7.1679519896453865
+      ],
+      [
+        51.06827832652699,
+        -1.0819481908659387,
+        -0.9329516824086359
+      ],
+      [
+        -90.1891190971206,
+        -6.420692085268476,
+        -8.100906499742797
+      ],
+      [
+        -40.29032356049105,
+        -1.3879828318053122,
+        -0.34715910355275215
+      ],
+      [
+        -13.451496638154879,
+        2.363516159264921,
+        1.7629504127251774
+      ]
+    ],
+    "coverage_semantics": "Actual contrasted foreground only; exterior contour is an envelope, never filled material. Interior voids and required contact/fold footprints remain unknown.",
+    "learned_background_pixels": 19590,
+    "max_circularity": 0.86,
+    "maximum_internal_hole_fraction": 0.12,
+    "method": "surface_contrast",
+    "minimum_area": 0.0015,
+    "minimum_contact_coverage": 0.55,
+    "minimum_fill": 0.42,
+    "minimum_fold_coverage": 0.72,
+    "minimum_material_occupancy": 0.72,
+    "minimum_solidity": 0.56,
+    "roi": [
+      0.12,
+      0.24,
+      0.88,
+      0.92
+    ],
+    "scale": [
+      11.220121819975644,
+      2.5,
+      2.5
+    ],
+    "source": "support initial-frame surface; HSV seed only excludes cloth from the surface fit",
+    "threshold": 2.8
+  },
+  "controllers": [
+    {
+      "alpha": 10.0,
+      "method": "ridge"
+    },
+    {
+      "alpha": 10.0,
+      "method": "ridge"
+    },
+    {
+      "alpha": 10.0,
+      "method": "ridge"
+    },
+    {
+      "alpha": 1.0,
+      "method": "ridge"
+    },
+    {
+      "alpha": 10.0,
+      "method": "ridge"
+    }
+  ],
+  "duration_support": [
+    [
+      41,
+      74
+    ],
+    [
+      50,
+      94
+    ],
+    [
+      20,
+      79
+    ],
+    [
+      31,
+      57
+    ],
+    [
+      7,
+      47
+    ]
+  ],
+  "effects": [
+    [
+      [
+        0.8450991437584497,
+        0.854080995008179,
+        0.9390540825387219
+      ],
+      [
+        1.007508742214759,
+        1.0374527716561837,
+        1.0523919184141184
+      ]
+    ],
+    [
+      [
+        0.3010066872831575,
+        0.7988860302287837,
+        0.4072334936988925
+      ],
+      [
+        0.5637561964849032,
+        0.9172676514934097,
+        0.6599963570777141
+      ]
+    ],
+    [
+      [
+        0.32346688706880555,
+        0.7555964348185024,
+        0.39638977877303716
+      ],
+      [
+        0.4058668841650337,
+        0.915819092033444,
+        0.4910393162022413
+      ]
+    ],
+    [
+      [
+        -0.009112013837464999,
+        0.0379104618426427,
+        0.23138229316183567
+      ],
+      [
+        0.21771892314833818,
+        0.6457950837995912,
+        0.6110922989230166
+      ]
+    ],
+    [
+      [
+        0.1091436767550102,
+        0.3722113238881811,
+        0.36324069007943194
+      ],
+      [
+        0.27116944569625956,
+        0.6250215866525316,
+        0.7527798042245001
+      ]
+    ]
+  ],
+  "endpoint_limits": [
+    {
+      "calibration": "recorded next-boundary measured state versus final stored target, plus 12mm/4deg/.06 margin; not physical success tolerances",
+      "gripper": [
+        0.13141762971878052,
+        0.17222681403160095
+      ],
+      "position_m": [
+        0.02795209986794053,
+        0.025942456855763858
+      ],
+      "rotation_deg": [
+        7.060335842350211,
+        6.553650394602579
+      ]
+    },
+    {
+      "calibration": "recorded next-boundary measured state versus final stored target, plus 12mm/4deg/.06 margin; not physical success tolerances",
+      "gripper": [
+        0.21557515621185303,
+        0.19503840565681457
+      ],
+      "position_m": [
+        0.026515678657002634,
+        0.024425358253357756
+      ],
+      "rotation_deg": [
+        6.767719358289453,
+        6.291149086613224
+      ]
+    },
+    {
+      "calibration": "recorded next-boundary measured state versus final stored target, plus 12mm/4deg/.06 margin; not physical success tolerances",
+      "gripper": [
+        0.06259935855865478,
+        0.18444990873336792
+      ],
+      "position_m": [
+        0.021657229148051113,
+        0.02260035864395702
+      ],
+      "rotation_deg": [
+        6.3835710681991475,
+        5.832893629165566
+      ]
+    },
+    {
+      "calibration": "recorded next-boundary measured state versus final stored target, plus 12mm/4deg/.06 margin; not physical success tolerances",
+      "gripper": [
+        0.06151580572128296,
+        0.22710653901100158
+      ],
+      "position_m": [
+        0.01863536708861646,
+        0.04727009433834545
+      ],
+      "rotation_deg": [
+        5.847876021599518,
+        8.896574178363585
+      ]
+    },
+    {
+      "calibration": "recorded next-boundary measured state versus final stored target, plus 12mm/4deg/.06 margin; not physical success tolerances",
+      "gripper": [
+        0.06151580572128296,
+        0.061138091087341306
+      ],
+      "position_m": [
+        0.01843102739787597,
+        0.024027717592307242
+      ],
+      "rotation_deg": [
+        5.686783295574699,
+        6.869581339958879
+      ]
+    }
+  ],
+  "entry_bridge_rows": 8,
+  "geometry_mapping": {
+    "arm_corner_indices": [
+      2,
+      3
+    ],
+    "arm_offsets": [
+      [
+        0.2183025373539156,
+        -0.366019888560854
+      ],
+      [
+        0.1474858257889119,
+        -0.01029318822521598
+      ]
+    ],
+    "assignment_diagnostics": [
+      {
+        "arm_corner_indices": [
+          3,
+          2
+        ],
+        "arm_offsets": [
+          [
+            -0.04036068443090517,
+            -0.2414583130110141
+          ],
+          [
+            0.6670922540126488,
+            0.022559276523422545
+          ]
+        ],
+        "fit_samples": 100,
+        "matrix": [
+          [
+            -0.7667943804841935,
+            -0.06259746227740268
+          ],
+          [
+            -0.043672651681439245,
+            0.38660073749202584
+          ]
+        ],
+        "score": 0.02143399083941816,
+        "xy_rmse_m": [
+          0.010164400296938738,
+          0.01887063671177667
+        ]
+      },
+      {
+        "arm_corner_indices": [
+          2,
+          3
+        ],
+        "arm_offsets": [
+          [
+            0.2183025373539156,
+            -0.366019888560854
+          ],
+          [
+            0.1474858257889119,
+            -0.01029318822521598
+          ]
+        ],
+        "fit_samples": 100,
+        "matrix": [
+          [
+            -0.785175368842657,
+            -0.06479173751108085
+          ],
+          [
+            -0.028613388305934268,
+            0.6074807654427004
+          ]
+        ],
+        "score": 0.011870630700364903,
+        "xy_rmse_m": [
+          0.00902146559101408,
+          0.0077152467111943155
+        ]
+      }
+    ],
+    "fit_samples": 100,
+    "matrix": [
+      [
+        -0.785175368842657,
+        -0.06479173751108085
+      ],
+      [
+        -0.028613388305934268,
+        0.6074807654427004
+      ]
+    ],
+    "score": 0.011870630700364903,
+    "source": "immutable prior paired grasp endpoint bank; both arm assignments compared",
+    "xy_rmse_m": [
+      0.00902146559101408,
+      0.0077152467111943155
+    ]
+  },
+  "grid": 65,
+  "memory": {
+    "area_min": 0.00161908203125,
+    "confirmation_distance": 0.010272403627636572,
+    "max_center_update": 0.1434649009338378,
+    "quality_min": 0.3706816412486018
+  },
+  "observation_cadence": 1,
+  "open_gripper_min": [
+    0.65,
+    0.6
+  ],
+  "residual_radius": 0.75,
+  "schema": 1,
+  "skill_names": [
+    "paired_edge_acquisition",
+    "paired_fold_and_release",
+    "single_edge_acquisition",
+    "single_fold_and_release",
+    "released_retreat"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "handover_block",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "7281b869794c70697e3f0b635cfdc60e55c47e3246c9ee69186c8abb2ce2e942",
+    "structure.json": "269a38c2627d7f9f4bb7296dcb5672d7d2f01b33564e80b6df1e1ab3ab884293"
+  }
+}

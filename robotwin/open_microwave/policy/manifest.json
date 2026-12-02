@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "open_microwave",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "48ab89037f56f992e8a1b870f0c7a8cc7c12f8f96ff3f5455a6c03ab13e9beea",
+    "structure.json": "fbc4b85c9c11e1213ef4616f8693e0b913fa5cf39c7b10b567bd199f063b87ef"
+  }
+}

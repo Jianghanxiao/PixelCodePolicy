@@ -1,0 +1,105 @@
+{
+  "skills": [
+    {
+      "name": "approach",
+      "index": 0,
+      "entry": "current measured RAW16 and causal object memory",
+      "expected_effect": "collision-clear pregrasp"
+    },
+    {
+      "name": "insert",
+      "index": 1,
+      "entry": "current measured RAW16 and causal object memory",
+      "expected_effect": "object-aligned contact"
+    },
+    {
+      "name": "close",
+      "index": 2,
+      "entry": "current measured RAW16 and causal object memory",
+      "expected_effect": "closed grippers; grasp remains unconfirmed"
+    },
+    {
+      "name": "lift",
+      "index": 3,
+      "entry": "current measured RAW16 and causal object memory",
+      "expected_effect": "closed-gripper object movement"
+    },
+    {
+      "name": "transport",
+      "index": 4,
+      "entry": "current measured RAW16 and causal object memory",
+      "expected_effect": "both objects brought toward foreground terminal region"
+    },
+    {
+      "name": "settle",
+      "index": 5,
+      "entry": "current measured RAW16 and causal object memory",
+      "expected_effect": "settled dual hold"
+    }
+  ],
+  "edges": [
+    [
+      "approach",
+      "insert"
+    ],
+    [
+      "insert",
+      "close"
+    ],
+    [
+      "close",
+      "lift"
+    ],
+    [
+      "lift",
+      "transport"
+    ],
+    [
+      "transport",
+      "settle"
+    ]
+  ],
+  "feature_calibration": {
+    "detector": "hybrid",
+    "hist_threshold": 0.2,
+    "stationary_update_px": 2.0,
+    "area_ratio_min": 0.9938470698827151,
+    "area_ratio_max": 1.007460046606826,
+    "effect_motion_px": 8.0,
+    "effect_lift_m": 0.07
+  },
+  "completion": {
+    "position_tolerance_m": 0.035,
+    "rotation_tolerance_rad": 0.2,
+    "closed_gripper_threshold": 0.15,
+    "strong_open_threshold": 0.5
+  },
+  "controllers": {
+    "approach": "ridge_with_geometric_pregrasp_endpoint",
+    "insert": "entry_local_native_profile_to_causal_contact",
+    "later": "measured_entry_relative_ridge"
+  },
+  "execution_budgets": {
+    "initial_missing_native": 132,
+    "phase_total_native": [
+      144,
+      96,
+      96,
+      48,
+      96,
+      48
+    ],
+    "phase_no_progress_native": [
+      96,
+      64,
+      64,
+      32,
+      64,
+      32
+    ],
+    "rationale": "Engineering limits of three and two maximum demonstrated phase durations, rounded to horizon16; no empirical recovery claim."
+  },
+  "unsupported_recovery": "No demonstrated release/retry behavior. Continue unfinished segment; never restart merely for tracking error.",
+  "target_provenance": "Successor measured poses. Commands at collection are not certified.",
+  "task_inference": "Two separated upright objects are grasped synchronously, lifted about 0.10m, brought toward a common foreground region, and held. No release demonstrated."
+}

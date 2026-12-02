@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "grab_roller",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "e270768dac33a20b3a95094773fd1fc98fa65de44432045f9d5907f14bdbedcb"
+  }
+}

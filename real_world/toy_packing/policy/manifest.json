@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "platform": "real_world",
+  "task": "toy_packing",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "observation_cameras": [
+    "head"
+  ],
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "prediction_horizon": 16,
+  "execution_prefix": 4,
+  "artifacts": {
+    "parameters.npz": "1e89fcc4bf96ad7a8e3307f8655ff5643f074e8fb51424bbbb26948577e275bc",
+    "task_structure.json": "f52f6fb46b30a657ddadda1f4cff59f33db65c8d99088779212f629d2d7310c0"
+  }
+}

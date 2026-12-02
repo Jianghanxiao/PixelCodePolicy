@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "shake_bottle",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "background.npy": "3d108381a61c50d6b10af1e784aa64898081fe37deffa5c48524125c137bae92",
+    "configuration.json": "7f5d37a772256b5a3252505aed7e0e8913bdc1bf8e855a6d00c0f22e32372efa",
+    "parameters.npz": "8860e57cbd71d10031647f8c801bc4529a227fd875844439cfb478d48d8a8ced"
+  }
+}

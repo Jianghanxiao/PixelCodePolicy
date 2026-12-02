@@ -1,0 +1,38 @@
+{
+  "threshold": 190,
+  "track_ncc": 0.88,
+  "track_margin": 0.025,
+  "track_step": 6.0,
+  "mode_neighbors": 3,
+  "neighbors": 3,
+  "attainment_m": 0.035,
+  "attainment_rad": 0.3,
+  "attainment_wait_commands": 64,
+  "darkening_cutoff": 50.0,
+  "smooth_dark_cutoff": 0.55,
+  "texture_ratio_cutoff": 0.55,
+  "visible_cutoff": 0.9,
+  "skills": [
+    "approach",
+    "engage",
+    "swing"
+  ],
+  "controllers": {
+    "0": [
+      "ridge",
+      "ridge",
+      "ridge"
+    ],
+    "1": [
+      "neighbors",
+      "ridge",
+      "neighbors"
+    ],
+    "2": [
+      "ridge",
+      "nearest",
+      "neighbors"
+    ]
+  },
+  "phase": "final"
+}

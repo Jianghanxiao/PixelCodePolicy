@@ -1,0 +1,38 @@
+{
+  "action_horizon": 16,
+  "arm_boundary_u": 160.0,
+  "controller": "ridge_local",
+  "design": "pooled",
+  "entry_attainment_m": 0.045,
+  "feature_method": "centroid",
+  "local_gain": 1.0,
+  "local_neighbors": 3,
+  "min_effect_quality": 0.65,
+  "min_update_quality": 0.35,
+  "observation_stride": 16,
+  "ridge": 0.1,
+  "source_order_coeff": {
+    "0": [
+      -0.028988134810872687,
+      -0.00418526464345867,
+      -0.28000364030165764,
+      -0.0011763789151711527,
+      0.025398876048983346,
+      0.049771131970857356
+    ],
+    "1": [
+      -0.11386015680179364,
+      0.2597334841911371,
+      -0.2768735112554554,
+      -0.19149067575143397,
+      -0.014253973766932403,
+      0.03875701795778358
+    ]
+  },
+  "source_persistence_px": 15.0,
+  "stack_uv": [
+    175.0,
+    151.0
+  ],
+  "tracking_gate_px": 42.0
+}

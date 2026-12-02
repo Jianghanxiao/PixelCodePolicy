@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "move_stapler_pad",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "horizon": 16,
+  "artifacts": {
+    "model.json": "5738f7901394281a986fcc284ed6469f737eb0d45e43b7e8c315d11797ec119b",
+    "parameters.npz": "589ec5723e625008af8de7ab492cb6ef8514961ab5b27928b50d24e666147ba0"
+  }
+}

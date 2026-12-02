@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "place_bread_skillet",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "model_config.json": "1fb450aa295285c9974d96f6749897df5559a99849abf90a8bc5b9d472382ddf",
+    "parameters.npz": "d39d0e21614e60d2880cc16fbcf56db4b60f5def65f9a9bec2d5b1d148c27d39"
+  }
+}

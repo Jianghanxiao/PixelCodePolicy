@@ -1,0 +1,96 @@
+{
+  "feature_method": "hough",
+  "min_confidence": 0.15,
+  "update_jump": 0.012,
+  "update_confirm": 0.006,
+  "feature_default": [
+    [
+      0.2,
+      0.67
+    ],
+    [
+      0.87,
+      0.65
+    ],
+    [
+      0.55,
+      0.88,
+      0.25,
+      0.43
+    ]
+  ],
+  "skills": [
+    {
+      "name": "approach_and_dual_grasp",
+      "preconditions": [
+        "two source geometries or historical geometry",
+        "both hands free"
+      ],
+      "expected_effect": "objects acquired; often visually occluded",
+      "critical": "last approach and closure"
+    },
+    {
+      "name": "left_transport_place_release",
+      "preconditions": [
+        "dual grasp nominally completed"
+      ],
+      "expected_effect": "one cylinder visually inside container with left fingers open",
+      "critical": "lowering and release; right grasp retained"
+    },
+    {
+      "name": "right_transport_place_release",
+      "preconditions": [
+        "left placement completed or effect unknown"
+      ],
+      "expected_effect": "two cylinders visually inside container with right fingers open",
+      "critical": "right lowering and release; avoid first cylinder"
+    },
+    {
+      "name": "withdraw",
+      "preconditions": [
+        "release sequence completed"
+      ],
+      "expected_effect": "two cylinders remain in container; both hands open",
+      "critical": "initial withdrawal"
+    }
+  ],
+  "graph": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "attainment_tolerance": 0.03,
+  "max_extension": 96,
+  "support_z_max": 6.0,
+  "feature_vector": [
+    "left_source_selected_xy",
+    "right_source_selected_xy",
+    "container_lower_edge_xy",
+    "initial_container_wh",
+    "entry_measured_left_xyz",
+    "entry_measured_right_xyz"
+  ],
+  "geometry_updates": "sources observed before measured closure; manipulated source geometry explicitly historical thereafter; container lower edge refreshed while initial size is retained",
+  "goals": [
+    "both demonstrated cylindrical objects lie within the projected container interior after release"
+  ],
+  "constraints": [
+    "both arms close initially; left is released before right",
+    "maintain right grasp during left placement",
+    "retain full demonstrated orientations and intermediate waypoints",
+    "source identity follows initial image side, not product label color"
+  ],
+  "retry_policy": "Measured xyz, sign-invariant orientation and gripper contradictions continue the same endpoint. Only accepted continuation commands consume the diagnostic budget. At budget exhaustion report unsupported boundary state; remain resumable on later measured attainment, with no unsupported recovery or restart.",
+  "terminal_policy": "Hold final demonstrated pose after measured attainment; task effect remains unknown. Raw circles are explicitly weak projected image evidence and never distinct-object or physical containment proof.",
+  "orientation_attainment_rad": 0.35,
+  "gripper_attainment_tolerance": 0.2
+}

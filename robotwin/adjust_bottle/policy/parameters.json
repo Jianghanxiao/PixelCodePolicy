@@ -1,0 +1,732 @@
+{
+  "stage": "ALL_DATA_REFIT",
+  "models": {
+    "0": {
+      "standard": [
+        {
+          "prefix": "a0_standard_s0_c0",
+          "kind": "ridge",
+          "ridge": 1.0,
+          "nodes": 81,
+          "skill": 0,
+          "relative": false,
+          "representation_dim": 8,
+          "q_reference": [
+            0.7000003761887634,
+            -8.753059588251233e-07,
+            -9.515881489785544e-06,
+            0.7141424740514118
+          ],
+          "orientation_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "anchor_prefix": "anchor_a0_s0",
+          "duration_low": 36,
+          "duration_high": 47,
+          "train_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            17,
+            19,
+            21,
+            23,
+            24,
+            26,
+            27,
+            29,
+            31,
+            34,
+            35,
+            36,
+            38,
+            39,
+            41,
+            43,
+            45,
+            48
+          ],
+          "design_condition": 15.71189542695584
+        },
+        {
+          "prefix": "a0_standard_s1_c0",
+          "kind": "ridge",
+          "ridge": 1.0,
+          "nodes": 81,
+          "skill": 1,
+          "relative": true,
+          "representation_dim": 7,
+          "q_reference": [
+            0.7089377019674649,
+            -0.015743737576372485,
+            0.7050836902417746,
+            -0.004056995348426305
+          ],
+          "orientation_axis": [
+            -0.9974634865421802,
+            -0.051286543680037974,
+            -0.0493587221519517
+          ],
+          "anchor_prefix": "anchor_a0_s1",
+          "duration_low": 13,
+          "duration_high": 15,
+          "train_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            17,
+            19,
+            21,
+            23,
+            24,
+            26,
+            27,
+            29,
+            31,
+            34,
+            35,
+            36,
+            38,
+            39,
+            41,
+            43,
+            45,
+            48
+          ],
+          "design_condition": 16.686733844828264
+        },
+        {
+          "prefix": "a0_standard_s2_c0",
+          "kind": "nearest",
+          "ridge": 0.1,
+          "nodes": 81,
+          "skill": 2,
+          "relative": true,
+          "representation_dim": 7,
+          "q_reference": [
+            0.7092597233095596,
+            -0.014220045734257503,
+            0.7047960930741903,
+            -0.0033018748492223624
+          ],
+          "orientation_axis": [
+            -0.9976123493281323,
+            -0.053080131201860725,
+            -0.044182577330866404
+          ],
+          "duration_low": 13,
+          "duration_high": 13,
+          "train_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            17,
+            19,
+            21,
+            23,
+            24,
+            26,
+            27,
+            29,
+            31,
+            34,
+            35,
+            36,
+            38,
+            39,
+            41,
+            43,
+            45,
+            48
+          ],
+          "design_condition": 20.651537584750944
+        },
+        {
+          "prefix": "a0_standard_s3_c0",
+          "kind": "nearest",
+          "ridge": 0.1,
+          "nodes": 81,
+          "skill": 3,
+          "relative": true,
+          "representation_dim": 7,
+          "q_reference": [
+            0.7091044904872581,
+            -0.012736420219900957,
+            0.7049782072625066,
+            -0.003785822992536592
+          ],
+          "orientation_axis": [
+            -0.9975977460461041,
+            -0.051940497749499576,
+            -0.045835813260667276
+          ],
+          "duration_low": 28,
+          "duration_high": 34,
+          "train_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            17,
+            19,
+            21,
+            23,
+            24,
+            26,
+            27,
+            29,
+            31,
+            34,
+            35,
+            36,
+            38,
+            39,
+            41,
+            43,
+            45,
+            48
+          ],
+          "design_condition": 20.521111620118706
+        },
+        {
+          "prefix": "a0_standard_s4_c0",
+          "kind": "nearest",
+          "ridge": 0.1,
+          "nodes": 81,
+          "skill": 4,
+          "relative": false,
+          "representation_dim": 8,
+          "q_reference": [
+            0.7184647229005556,
+            -0.014936199187165822,
+            0.6948439740881365,
+            0.027878371090749126
+          ],
+          "orientation_axis": [
+            -0.9974277755100892,
+            -0.06381792017145468,
+            -0.03263595725552552
+          ],
+          "duration_low": 40,
+          "duration_high": 52,
+          "train_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            17,
+            19,
+            21,
+            23,
+            24,
+            26,
+            27,
+            29,
+            31,
+            34,
+            35,
+            36,
+            38,
+            39,
+            41,
+            43,
+            45,
+            48
+          ],
+          "design_condition": 23.76258948846564
+        }
+      ],
+      "long_rotation": [
+        {
+          "prefix": "a0_long_rotation_s0_c0",
+          "kind": "nearest",
+          "ridge": 0.1,
+          "nodes": 81,
+          "skill": 0,
+          "relative": false,
+          "representation_dim": 8,
+          "q_reference": [
+            0.7000003761887633,
+            -8.75305958714101e-07,
+            -9.515881489785546e-06,
+            0.714142474051412
+          ],
+          "orientation_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "duration_low": 49,
+          "duration_high": 49,
+          "train_ids": [
+            16
+          ],
+          "design_condition": 10.0
+        },
+        {
+          "prefix": "a0_long_rotation_s1_c0",
+          "kind": "nearest",
+          "ridge": 0.1,
+          "nodes": 81,
+          "skill": 1,
+          "relative": true,
+          "representation_dim": 7,
+          "q_reference": [
+            0.6981626433559123,
+            0.07909134348182234,
+            0.7100099610507946,
+            0.04689710030667908
+          ],
+          "orientation_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "duration_low": 24,
+          "duration_high": 24,
+          "train_ids": [
+            16
+          ],
+          "design_condition": 10.0
+        },
+        {
+          "prefix": "a0_long_rotation_s2_c0",
+          "kind": "nearest",
+          "ridge": 0.1,
+          "nodes": 81,
+          "skill": 2,
+          "relative": true,
+          "representation_dim": 7,
+          "q_reference": [
+            0.7077635526730306,
+            0.05710759013950284,
+            0.7008607387615212,
+            0.06785058230231841
+          ],
+          "orientation_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "duration_low": 13,
+          "duration_high": 13,
+          "train_ids": [
+            16
+          ],
+          "design_condition": 10.0
+        },
+        {
+          "prefix": "a0_long_rotation_s3_c0",
+          "kind": "nearest",
+          "ridge": 0.1,
+          "nodes": 81,
+          "skill": 3,
+          "relative": true,
+          "representation_dim": 7,
+          "q_reference": [
+            0.7082534618125156,
+            0.05403828017548529,
+            0.7007054274234643,
+            0.06684909936239686
+          ],
+          "orientation_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "duration_low": 29,
+          "duration_high": 29,
+          "train_ids": [
+            16
+          ],
+          "design_condition": 10.0
+        },
+        {
+          "prefix": "a0_long_rotation_s4_c0",
+          "kind": "nearest",
+          "ridge": 0.1,
+          "nodes": 81,
+          "skill": 4,
+          "relative": false,
+          "representation_dim": 8,
+          "q_reference": [
+            0.7138580966548128,
+            0.09315100686287248,
+            0.6919365207051091,
+            0.0543448164529883
+          ],
+          "orientation_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "duration_low": 58,
+          "duration_high": 58,
+          "train_ids": [
+            16
+          ],
+          "design_condition": 10.0
+        }
+      ]
+    },
+    "8": {
+      "standard": [
+        {
+          "prefix": "a8_standard_s0_c0",
+          "kind": "ridge",
+          "ridge": 1.0,
+          "nodes": 81,
+          "skill": 0,
+          "relative": false,
+          "representation_dim": 8,
+          "q_reference": [
+            0.7035623129028672,
+            -9.66238253075069e-07,
+            -9.60518327175474e-06,
+            0.7106335706744895
+          ],
+          "orientation_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "anchor_prefix": "anchor_a8_s0",
+          "duration_low": 30,
+          "duration_high": 45,
+          "train_ids": [
+            6,
+            7,
+            12,
+            15,
+            18,
+            20,
+            22,
+            25,
+            28,
+            30,
+            32,
+            33,
+            37,
+            40,
+            42,
+            44,
+            46,
+            47,
+            49
+          ],
+          "design_condition": 13.791233511087034
+        },
+        {
+          "prefix": "a8_standard_s1_c0",
+          "kind": "nearest",
+          "ridge": 0.1,
+          "nodes": 81,
+          "skill": 1,
+          "relative": true,
+          "representation_dim": 7,
+          "q_reference": [
+            0.035694055965101314,
+            -0.7056645855309964,
+            -0.030389223036082436,
+            0.7069935800411419
+          ],
+          "orientation_axis": [
+            -0.9939762021755612,
+            -0.07800634138588305,
+            0.07698259681406436
+          ],
+          "anchor_prefix": "anchor_a8_s1",
+          "duration_low": 13,
+          "duration_high": 22,
+          "train_ids": [
+            6,
+            7,
+            12,
+            15,
+            18,
+            20,
+            22,
+            25,
+            28,
+            30,
+            32,
+            33,
+            37,
+            40,
+            42,
+            44,
+            46,
+            47,
+            49
+          ],
+          "design_condition": 17.45247708105585
+        },
+        {
+          "prefix": "a8_standard_s2_c0",
+          "kind": "nearest",
+          "ridge": 0.1,
+          "nodes": 81,
+          "skill": 2,
+          "relative": true,
+          "representation_dim": 7,
+          "q_reference": [
+            0.030903037054927883,
+            -0.7050806183878134,
+            -0.035128610035857544,
+            0.7075820126540737
+          ],
+          "orientation_axis": [
+            -0.9938621703718609,
+            -0.08569461331156153,
+            0.06996012830974463
+          ],
+          "duration_low": 13,
+          "duration_high": 13,
+          "train_ids": [
+            6,
+            7,
+            12,
+            15,
+            18,
+            20,
+            22,
+            25,
+            28,
+            30,
+            32,
+            33,
+            37,
+            40,
+            42,
+            44,
+            46,
+            47,
+            49
+          ],
+          "design_condition": 18.22785486683502
+        },
+        {
+          "prefix": "a8_standard_s3_c0",
+          "kind": "ridge",
+          "ridge": 1.0,
+          "nodes": 81,
+          "skill": 3,
+          "relative": true,
+          "representation_dim": 7,
+          "q_reference": [
+            0.030811634473463967,
+            -0.7054031317563194,
+            -0.033006627095068825,
+            0.7073666852893608
+          ],
+          "orientation_axis": [
+            -0.9940496714961273,
+            -0.08241936566618575,
+            0.07122007274374982
+          ],
+          "duration_low": 28,
+          "duration_high": 29,
+          "train_ids": [
+            6,
+            7,
+            12,
+            15,
+            18,
+            20,
+            22,
+            25,
+            28,
+            30,
+            32,
+            33,
+            37,
+            40,
+            42,
+            44,
+            46,
+            47,
+            49
+          ],
+          "design_condition": 12.891816454313778
+        },
+        {
+          "prefix": "a8_standard_s4_c0",
+          "kind": "ridge",
+          "ridge": 1.0,
+          "nodes": 81,
+          "skill": 4,
+          "relative": false,
+          "representation_dim": 8,
+          "q_reference": [
+            0.06661847042516203,
+            -0.6959206065625367,
+            -0.04005147487017643,
+            0.713899410365751
+          ],
+          "orientation_axis": [
+            -0.9927711691464586,
+            -0.07788107824850306,
+            0.09132329036135481
+          ],
+          "duration_low": 41,
+          "duration_high": 43,
+          "train_ids": [
+            6,
+            7,
+            12,
+            15,
+            18,
+            20,
+            22,
+            25,
+            28,
+            30,
+            32,
+            33,
+            37,
+            40,
+            42,
+            44,
+            46,
+            47,
+            49
+          ],
+          "design_condition": 13.948712102222975
+        }
+      ]
+    }
+  },
+  "feature_calibration": {
+    "shape_low": [
+      116.42860181310651,
+      31.4749135221023,
+      3058.4
+    ],
+    "shape_high": [
+      146.9423975152161,
+      39.43624951160848,
+      4685.6
+    ],
+    "neck_margin": 0.33245460557188716,
+    "table_motion_px": 2.0,
+    "table_motion_angle": 0.03,
+    "color_min_area": [
+      274.08,
+      68.0
+    ],
+    "color_motion_px": 95.0
+  },
+  "attainment": [
+    {
+      "position_m": 0.01685944068342943,
+      "orientation_rad": 0.05918270121142957,
+      "gripper": 0.1
+    },
+    {
+      "position_m": 0.008,
+      "orientation_rad": 0.04,
+      "gripper": 0.1
+    },
+    {
+      "position_m": 0.008,
+      "orientation_rad": 0.04,
+      "gripper": 0.1
+    },
+    {
+      "position_m": 0.010837836819001424,
+      "orientation_rad": 0.06381471221671198,
+      "gripper": 0.1
+    },
+    {
+      "position_m": 0.008,
+      "orientation_rad": 0.04,
+      "gripper": 0.1
+    }
+  ],
+  "continuation_suffix": [
+    10,
+    3,
+    3,
+    7,
+    11
+  ],
+  "continuity_density": [
+    {
+      "position_m": 0.022791116753129066,
+      "orientation_rad": 0.12326595983715286
+    },
+    {
+      "position_m": 0.01331017292840432,
+      "orientation_rad": 0.01
+    },
+    {
+      "position_m": 0.001,
+      "orientation_rad": 0.01
+    },
+    {
+      "position_m": 0.012398469154153338,
+      "orientation_rad": 0.020632530449331436
+    },
+    {
+      "position_m": 0.01717141258749077,
+      "orientation_rad": 0.11016135719789458
+    }
+  ],
+  "effects": {
+    "table_grasp_height_m": 0.8968326151371002,
+    "lift_min_m": 0.07,
+    "lift_min_px": 7.0,
+    "upright_axis_y": 0.82,
+    "upright_wrist_angle_rad": 0.4,
+    "cap_above_label_px": 14.0,
+    "cap_horizontal_px": 24.0
+  },
+  "chosen_feature": "silhouette center, undirected axis angle, appearance; neck direction routes arm",
+  "native_horizon": 16,
+  "observation_cadence": "one head RGB and measured RAW16 per 16 accepted actions; partial chunks honored"
+}

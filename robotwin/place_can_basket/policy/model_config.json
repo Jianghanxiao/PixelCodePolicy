@@ -1,0 +1,67 @@
+{
+  "controller": "local_ridge",
+  "neighbors": 10,
+  "ridge": 0.5,
+  "appearance_weight": 0.25,
+  "geometry_weight": 1.0,
+  "state_weight": 1.0,
+  "rotation_weight": 0.8,
+  "same_basket_family": true,
+  "preserve_transfer_modes": false,
+  "threshold": 60,
+  "detector_variant": "foreground",
+  "skill_configs": [
+    {
+      "controller": "local_ridge",
+      "neighbors": 10,
+      "ridge": 0.5,
+      "appearance_weight": 0.25,
+      "geometry_weight": 1.0,
+      "state_weight": 1.0,
+      "rotation_weight": 0.8,
+      "same_basket_family": true,
+      "preserve_transfer_modes": false,
+      "threshold": 60,
+      "detector_variant": "foreground"
+    },
+    {
+      "controller": "local_ridge",
+      "neighbors": 10,
+      "ridge": 0.5,
+      "appearance_weight": 0.25,
+      "geometry_weight": 1.0,
+      "state_weight": 1.0,
+      "rotation_weight": 0.8,
+      "same_basket_family": true,
+      "preserve_transfer_modes": true,
+      "threshold": 60,
+      "detector_variant": "foreground"
+    },
+    {
+      "controller": "weighted",
+      "neighbors": 3,
+      "ridge": 0.5,
+      "appearance_weight": 0.25,
+      "geometry_weight": 1.0,
+      "state_weight": 1.0,
+      "rotation_weight": 0.8,
+      "same_basket_family": true,
+      "preserve_transfer_modes": false,
+      "threshold": 60,
+      "detector_variant": "foreground"
+    },
+    {
+      "controller": "weighted",
+      "neighbors": 3,
+      "ridge": 0.5,
+      "appearance_weight": 0.25,
+      "geometry_weight": 1.0,
+      "state_weight": 1.0,
+      "rotation_weight": 0.8,
+      "same_basket_family": true,
+      "preserve_transfer_modes": false,
+      "threshold": 60,
+      "detector_variant": "foreground"
+    }
+  ]
+}

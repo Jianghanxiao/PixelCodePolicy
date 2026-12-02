@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "stack_blocks_three",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": false,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.npz": "54c0c3a4de5edc03e5aa547840cea6c51cd05b1650dabef73763df50707c3775",
+    "task_model.json": "95976200a7b35da6871a604d2ecb591b3a98bb36ff536b9755e29164d424bca3"
+  }
+}

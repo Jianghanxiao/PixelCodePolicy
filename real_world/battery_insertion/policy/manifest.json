@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "platform": "real_world",
+  "task": "battery_insertion",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "observation_cameras": [
+    "head"
+  ],
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "prediction_horizon": 16,
+  "execute_action_steps": 16,
+  "artifacts": {
+    "parameters.npz": "859aa7d9af5ebab0582ff2e49a833b6050fe29514e87c16760ebfb22d7df09e1",
+    "learned_structure.json": "db9cbfb1cbdef06d6e6550e31f3cfd55cfd37bdc5e27c234d7f0b46e4feda9a9"
+  }
+}

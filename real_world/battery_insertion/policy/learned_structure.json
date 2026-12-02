@@ -1,0 +1,86 @@
+{
+  "skills": [
+    "approach",
+    "grasp",
+    "lift_transfer",
+    "insert",
+    "release",
+    "retreat"
+  ],
+  "graph": [
+    [
+      "approach",
+      "grasp"
+    ],
+    [
+      "grasp",
+      "lift_transfer"
+    ],
+    [
+      "lift_transfer",
+      "insert"
+    ],
+    [
+      "insert",
+      "release"
+    ],
+    [
+      "release",
+      "retreat"
+    ]
+  ],
+  "vision": {
+    "occupied_threshold": 56.0,
+    "tray_correlation_min": 0.7243248462677002,
+    "target_margin_min": 52.0,
+    "target_margin_reference": 86.5,
+    "difference_threshold": 24.0,
+    "update_jump_px": 12.0,
+    "source_appearance_max_error": 0.0978557879201335
+  },
+  "controller": {
+    "neighbors": 5,
+    "bandwidth": 2.0
+  },
+  "goals": [
+    "Move the isolated upright cylinder into the single unoccupied tray cell",
+    "Preserve the other eleven cylinders and the tray"
+  ],
+  "roles": "Learned source-side arm with a second source-depth motion mode",
+  "skill_events": "Gripper derivative closure/opening and post-grasp height apex",
+  "effect_checks": "Original target filled and all eleven originally occupied cells preserved; repeated identity-verified source persistence stops at every carried/placement boundary; unknown under occlusion",
+  "retry_support": "No failed/retried demonstrations establish a physical retry controller",
+  "mode_counts": [
+    10,
+    12,
+    19,
+    9
+  ],
+  "skill_duration_range": [
+    [
+      74,
+      175
+    ],
+    [
+      30,
+      30
+    ],
+    [
+      13,
+      95
+    ],
+    [
+      42,
+      122
+    ],
+    [
+      20,
+      20
+    ],
+    [
+      7,
+      58
+    ]
+  ],
+  "final_refit_episode_count": 50
+}

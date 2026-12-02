@@ -1,0 +1,23 @@
+{
+  "foreground_threshold": 25,
+  "foreground_closing": 15,
+  "arm_pixel_split": 160.0,
+  "sift_xyz_weight": 0.25,
+  "sift_yaw_weight": 0.5,
+  "controller": "weighted_retrieval",
+  "controller_neighbors": 3,
+  "kernel_temperature": 0.4,
+  "local_ridge": 0.3,
+  "long_mode_distance": 1.0,
+  "attainment_position_m": 0.035,
+  "attainment_orientation_rad": 0.26,
+  "track_jump_px": 70.0,
+  "track_strong_inliers": 8,
+  "track_stale_decisions": 3,
+  "source_motion_invalidation_m": 0.025,
+  "object_motion_px": 12.0,
+  "target_radius_px": 55.0,
+  "geometry_anchor": true,
+  "bootstrap_position_tolerance_m": 0.005,
+  "controller_support_distance": 0.394030632947111
+}

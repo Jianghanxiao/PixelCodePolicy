@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "place_burger_fries",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "config.json": "be168b03d2218e37d1fa403ae8edea132bd4a6ed5d896108c43b15f144d418cd",
+    "parameters.npz": "4f00e146fb145d427a17f175ac3a07cc80f5d39cb2ab4f23bde42d0afabf96e3"
+  }
+}

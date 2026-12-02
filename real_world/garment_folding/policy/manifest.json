@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "platform": "real_world",
+  "task": "garment_folding",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "observation_cameras": [
+    "head"
+  ],
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "horizon": 16,
+  "execute_action_steps": 8,
+  "artifacts": {
+    "parameters.npz": "23f9194b3c84255f99f3203f028af67b9205275020a38e4edc8afa0cc3f2ca1c",
+    "model.json": "f9ef136f192f63237354950b9bae8770e6e46a468d80e477c25f7a2270a39325"
+  }
+}

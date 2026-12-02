@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "platform": "real_world",
+  "task": "small_pin_insertion",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "observation_cameras": [
+    "head"
+  ],
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "prediction_horizon": 16,
+  "execution_prefix": 4,
+  "execute_action_steps": 4,
+  "artifacts": {
+    "parameters.npz": "c6bc59d06ecc29bc36eee6da4e95407ccac1a1d16e6bcb6bf9768ce76b4bd9e8",
+    "selection.json": "3d5cc28041196a8383989b2a21b90eb8306b772bc6cb9da6728ab4c0c7e73d46"
+  }
+}

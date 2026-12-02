@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "platform": "real_world",
+  "task": "digit_drawing",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "observation_cameras": [
+    "head",
+    "wrist_2"
+  ],
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "prediction_horizon": 16,
+  "execution_prefix": 4,
+  "nominal_hz": 15,
+  "artifacts": {
+    "policy.py": "ce4bf05783868c0db5b18f6b075fb9bb6ffbec771543d0f2ace7e7b4067022fa",
+    "parameters.npz": "12246b29947a4bb6742c63d0f42c918d05b387296b3a25ab44c3dcba00d1c07a"
+  }
+}

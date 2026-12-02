@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "adjust_bottle",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "parameters.json": "fd82e1d56297212572193add4395b5c676d7db0f3f1034bed2667dc7d96d2ee1",
+    "parameters.npz": "a5bfe71fd98312bc505b96f8c8f431c77092d0c39df80a94c9d4b9a9cfc3ec84"
+  }
+}

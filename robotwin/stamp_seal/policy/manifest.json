@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "platform": "robotwin",
+  "task": "stamp_seal",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": false,
+  "robot_state_mode": "current",
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "artifacts": {
+    "model.json": "ae4a67319543a91d04ecb188fce7c349155295f6cc545a877c046d3d9b7531ec",
+    "parameters.npz": "1cfa282f7508ab73e7f5aac8815071ad1d2b3677a527e621887d7c77acc779d1"
+  }
+}

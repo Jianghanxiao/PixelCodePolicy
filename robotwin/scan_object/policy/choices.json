@@ -1,0 +1,43 @@
+{
+  "applicability_corridor_m": 0.06,
+  "attainment_angle_rad": 0.125,
+  "attainment_position_m": 0.0105,
+  "closed_gripper_max": 0.0502,
+  "duration_ridge": 10.0,
+  "entry_blend": {
+    "0": "linear",
+    "2": "linear",
+    "3": "cubic",
+    "4": "cubic"
+  },
+  "feature_design": "arm-ordered package bbox quadratic geometry, tool hull centroid and signed principal axis, own causal skill-entry measured pose, initial shape memory",
+  "input_styles": {
+    "3": "shape",
+    "4": "shape_mode_current"
+  },
+  "invocation_angle_rad": 0.125,
+  "invocation_position_m": 0.025,
+  "knots": 49,
+  "native_horizon": 16,
+  "package_motion_min_px": 28.0,
+  "notes": "Scale+measured-hand supported identity; current geometry and tool appearance modes for late approach; supported initial reentry and bounded continuation. No reserved method selection.",
+  "ridge": {
+    "0": 0.1,
+    "2": 10.0,
+    "3": 10.0,
+    "4": 100.0
+  },
+  "selection_notes": "DEV selected ridge, representation and entry anchoring; source measured 2-step settled max1.30mm/0.885deg informs a conservative10.5mm/7.16deg numeric attainment margin. No collection-command tracking calibration is claimed. Package static-through-close max19.72px and post-lift fresh min36.78px bracket28px effect threshold. Late tool appearance mode intercepts and reliable current package geometry selected; joint-mode alternatives were rejected on FIT/DEV. Bounded applicability/stall rules and source-calibrated scale/hand-motion updates are fixed before reserved access.",
+  "selection_status": "FIXED_FOR_SOURCE_LOCK_AND_IDENTICAL_ALL50_REFIT",
+  "tracker": {
+    "appearance_min": 0.65,
+    "max_area_ratio": 2.5,
+    "min_area_pixels": 100.0,
+    "min_area_ratio": 0.1,
+    "pixels_per_metre": 1000.0,
+    "pixels_per_radian": 80.0,
+    "static_gate_pixels": 35.0
+  },
+  "tracking_progress_m": 0.001,
+  "applicability_angle_rad": 0.35
+}

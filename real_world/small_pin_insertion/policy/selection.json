@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "task": "small_pin_insertion",
+  "platform": "real_world",
+  "version": "1.0",
+  "prediction_horizon": 16,
+  "execute_action_steps": 4,
+  "feature_method": "local_contrast",
+  "contrast_sigma": 5.0,
+  "contrast_cutoff": 12.0,
+  "saturation_max": 95,
+  "tabletop_roi": [
+    90,
+    95,
+    240,
+    195
+  ],
+  "fixture_search_roi": [
+    130,
+    108,
+    178,
+    154
+  ],
+  "fixture_template_roi": [
+    139,
+    130,
+    166,
+    146
+  ],
+  "fixture_hole_offset": [
+    13.0,
+    -4.0
+  ],
+  "peg_shape_bounds": {
+    "area": [
+      60,
+      170
+    ],
+    "height": [
+      12,
+      24
+    ],
+    "width": [
+      4,
+      13
+    ]
+  },
+  "trajectory_method": "same_reference_relative_translation_preserving_grasp",
+  "pickup_calibration": "source_camera_plane_tip_translation_preserving_grasp",
+  "ridge": 0.01,
+  "reference_metric": "relative_peg_xy",
+  "closed_threshold": 0.35,
+  "release_threshold": 0.42,
+  "grasp_settle_rows": 8,
+  "release_settle_rows": 10,
+  "internal_folds": 5,
+  "selection_scope": "Development used five folds over the 50 demonstrations (episode index modulo 5, ten held-out episodes each). Fitting for a held-out fold excludes its numeric rows, camera frames and landmarks. The final model fits all 50 demonstrations with this fixed recipe.",
+  "fixture_exclusion_box_offsets": [
+    -14,
+    -7,
+    14,
+    21
+  ],
+  "semantic_template": "normalized_intensity_patch_with_source_gripper_distractor_calibration",
+  "entry_correction_zero_at": "grasp_closure_and_first_release",
+  "camera_geometry": "source_measured_EE_rigid_tip_perspective",
+  "camera_plane_residual_weight": 2.0,
+  "camera_robust_loss_scale": 0.02,
+  "source_tip_annotation_uncertainty_px": 2,
+  "precision_entry_anchor": "actually_issued_carry_endpoint",
+  "acquisition_geometry_anchor": "earliest_action_or_measured_lowpoint_before_closure",
+  "budget_accounting": "source_phase_high_water_progress_with_separate_nonprogress_allowance",
+  "carry_retention_applicability": "source_closed_gripper_unknown_view_nominal; measured_opening_invalidates_until_supported_acquisition; confirmed_current_free_object_any_source_location",
+  "observed_goal_completion": "current_confirmed_visible_goal_open_gripper_and_postrelease_clear_pose_support_separated_from_contact_pose_support",
+  "unfinished_acquisition": "confirmed_current_free_object_restarts_supported_source_open_approach_even_with_closed_measured_gripper",
+  "source_relative_boundaries": "Accepted prior command minus selected source boundary target, applied once to complete remaining source motion.",
+  "unfinished_release": "At both release-containing phase boundaries, measured closed gripper and committed open target retain the issued tail until opening is observed or source-derived nonprogress budget ends.",
+  "arm_role_relation": "Source-inferred arm identity on each side of the detected fixture-relative origin; fit rejects mixed arm labels within a side. Replaces a density-dependent largest-margin boundary that failed on a held-out fold."
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "platform": "real_world",
+  "task": "rubiks_cube_rotation",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "observation_cameras": [
+    "head",
+    "wrist_1"
+  ],
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "horizon": 16,
+  "execute_action_steps": 4,
+  "artifacts": {
+    "bank.npz": "714e4cb20b3c05e9021cec8497a62f6749f6479b29bc23cd62c936aea6c5714c",
+    "model.json": "289ccd3126274b5ea2b17407e1978eac62984e6397d3662f52535a07294c1210"
+  }
+}

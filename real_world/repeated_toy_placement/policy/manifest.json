@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "platform": "real_world",
+  "task": "repeated_toy_placement",
+  "version": "1.0",
+  "entrypoint": "policy.py:load_policy",
+  "observation_mode": "current_rgb",
+  "initial_state": true,
+  "robot_state_mode": "current",
+  "observation_cameras": [
+    "head",
+    "wrist_1",
+    "wrist_2"
+  ],
+  "action_schema": "bimanual_absolute_ee_wxyz_v1",
+  "horizon": 16,
+  "execute_action_steps": 1,
+  "nominal_hz": 15,
+  "artifacts": {
+    "model.npz": "fb3b7ee6c4c9614f8a8c5b2728dfe066237218c7c3a44d297d16a656751013eb",
+    "parameters.json": "cfec363d2c1caf238f1ab14e6c02529ab80efb8bcc783a0ba4dc9d72afc44079"
+  }
+}

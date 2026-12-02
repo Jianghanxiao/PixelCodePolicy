@@ -1,0 +1,22 @@
+{
+  "can_area_bounds": [
+    434.0,
+    896.0
+  ],
+  "basket_area_bounds": [
+    7385.0,
+    10496.0
+  ],
+  "confidence_min": 0.45,
+  "can_jump": 14.63184880929224,
+  "basket_jump": 24.432462912227777,
+  "content_pixel_min": 25,
+  "lift_pixel_threshold": 4.0,
+  "attainment_tolerance_m": 0.012,
+  "severe_attainment_error_m": 0.075,
+  "outside_position_tolerance_pixels": 8.0,
+  "no_progress_issued_budget": 64,
+  "can_identity_mse_max": 0.02,
+  "orientation_attainment_tolerance_deg": 17.869768377851987,
+  "orientation_noise_p99_deg": 3.2174420944629967
+}
