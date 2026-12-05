@@ -70,6 +70,8 @@ https://github.com/user-attachments/assets/09ac9fc2-1d8f-492d-9a87-0f3cc5d27369
 
 ## News
 
+- **[2026-12]** 🖐️ **Pixel Code Policy on a dexterous hand.** Building on the amazing [Dex-S0](https://arxiv.org/abs/2611.38281) framework, Claude adapted its low-level controller into a Pixel Code Policy version: the code itself outputs all 22 hand joint angles. On spray graffiti in simulation (16 perturbation settings × 10 unseen scenes), it succeeds 90% of the time when the high-level plan is perturbed, against 27% when that plan is executed as is. More is coming for Pixel Code Policy, stay tuned! ▶ [Full video](assets/news/pcp_dexs0_spray.mp4)
+  <br><a href="assets/news/pcp_dexs0_spray.mp4"><img src="assets/news/pcp_dexs0_spray.gif" alt="A simulated dexterous hand with a high-level plan that is 5 cm off. Executed as is, the hand knocks the spray can over; with Pixel Code Policy, it grasps the can and paints the circle." width="100%"></a>
 - **[2026-12]** Released the prompt, the real-world policies and the RoboTwin 2.0 policies for all 50 tasks.
 - **[2026-11]** Paper on [arXiv](https://arxiv.org/abs/2611.40331).
 
