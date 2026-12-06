@@ -1,0 +1,15 @@
+{
+ "entrypoint": "policy.py:load_policy",
+ "artifacts": {
+  "params.npz": "5beb113fcb096e30c8a9b3bfcb4fddf5ad8906c0b85ccb66beec5a41c535d134",
+  "skills.json": "2c2c34d789dc0125cd3ebbe0763a4f5904f056225ee5aebe2f8de25ab631eeb6"
+ },
+ "observation_cameras": [
+  "head",
+  "side"
+ ],
+ "robot_state_mode": "current",
+ "initial_state": false,
+ "task": "task_h",
+ "version": "1.3.0-fb3"
+}

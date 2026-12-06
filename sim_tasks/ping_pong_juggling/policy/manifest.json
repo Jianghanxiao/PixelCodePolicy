@@ -1,0 +1,14 @@
+{
+ "entrypoint": "policy.py:load_policy",
+ "artifacts": {
+  "params.json": "1ee86d4647db5868fb53d7951fe0b5e68253b7b96c9ef8b0c20e546056d797c3"
+ },
+ "observation_cameras": [
+  "head",
+  "side"
+ ],
+ "robot_state_mode": "current",
+ "initial_state": false,
+ "task": "task_i",
+ "version": "1.0"
+}

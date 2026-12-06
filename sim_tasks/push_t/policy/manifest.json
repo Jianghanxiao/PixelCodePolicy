@@ -1,0 +1,20 @@
+{
+ "entrypoint": "policy.py:load_policy",
+ "artifacts": {
+  "params.json": "869dff5b1eae09e1d71b5c4d5c483dbd30145927d8c871d6c3831d71aaf65c5a",
+  "background.npz": "0c8ca2d51d5d56886f6a0bb0ef9666de9af0ebd7876e2df4946f03ec20a88864",
+  "task_graph.json": "cddab8e43c4435361f45d0f4f24e26a408aecbd01d66f48d8d1f600c111f13aa"
+ },
+ "observation_cameras": [
+  "head"
+ ],
+ "robot_state_mode": "current",
+ "initial_state": false,
+ "task": "task_e",
+ "version": "1.0",
+ "modules": [
+  "te_vision.py",
+  "te_model.py",
+  "te_planner.py"
+ ]
+}

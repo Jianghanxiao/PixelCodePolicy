@@ -1,0 +1,83 @@
+{
+ "inferred_task": "Continuously rotate the lettered cube counter-clockwise about the vertical axis (as seen from the head camera) while it rests on the palm-up hand, without dropping it; rollout scoring is consistent with a net rotation of about two turns (720 deg) in 20 s.",
+ "entities": {
+  "hand": "16-joint four-finger hand, fixed base, palm up",
+  "cube": "rigid cube, 6 flat-coloured faces (white R, blue X, red M, cyan D, yellow E, green T) with black letters; random face on top at reset; settles onto the palm in the first steps"
+ },
+ "goal_relations": {
+  "yaw_rate": "cube yaw increases (CCW in head image); demonstrations: ~17.3 deg per decision (4 steps) in steady gait, ~88 deg per gait cycle",
+  "cube_place": "demonstrated cube orbit is phase-locked to the gait around (178, 85) px; per-episode mean within +-2 px; deviations revert within one gait cycle",
+  "in_hand": "top-face letter inside the calibrated head box and coloured cube pixels inside the side box",
+  "top_face": "normally preserved; one demonstration flips the cube during acquisition (not required, not forbidden)"
+ },
+ "constraints": {
+  "execution": [
+   "replay demonstrated command sequences (overshoot, timing, texture as demonstrated)",
+   "rate-limited joints: |ds| <= ~0.05 rad/step, so plans are not re-timed"
+  ],
+  "avoidance": [
+   "cube leaving the palm: no posture reset is commanded (fb1 regrasp removed after two drops)",
+   "freezing of the gait (stall)"
+  ],
+  "safety": [
+   "targets clipped to joint limits",
+   "commands are demonstrated commands"
+  ]
+ },
+ "skills": [
+  {
+   "name": "acquire",
+   "preconditions": [
+    "episode start, or gait lost while the cube is not known to be lost"
+   ],
+   "controller": "nearest demonstrated measured-state sample with segment continuation (margin=0.8)",
+   "expected_effects": [
+    "cube settles on the palm (top-face letter detected in head box)",
+    "joint state converges onto the gait limit cycle"
+   ],
+   "completion": "gait lock: limit-cycle distance < 0.442 with positive phase advance for 3 decisions",
+   "demonstrated_duration_steps": {
+    "min": 37,
+    "median": 58,
+    "max": 174
+   }
+  },
+  {
+   "name": "rotate",
+   "preconditions": [
+    "gait locked"
+   ],
+   "controller": "nearest demonstrated (measured state, cube position) sample with segment continuation (pos_weight=2.0, margin=0.8)",
+   "cycle_period_steps": 20.3,
+   "expected_effects_per_cycle": [
+    "cube yaw advances >= 30 deg (nominal ~88)",
+    "cube stays in hand"
+   ],
+   "verification": "at every measured gait-cycle boundary: visual yaw advance and presence; missing evidence = unknown",
+   "exit": "gait lost (distance > 1.579 for 8 decisions) -> acquire"
+  }
+ ],
+ "transitions": [
+  [
+   "acquire",
+   "rotate",
+   "gait_locked"
+  ],
+  [
+   "rotate",
+   "acquire",
+   "gait_lost"
+  ]
+ ],
+ "stall_coupling": {
+  "condition": "any skill, from action 100: visual yaw advance < 45 deg over the last 10 decisions with >= 5 valid increments, cube not lost",
+  "action": "re-plan the remaining motion by retrieving with cube-position weight 4.0 (instead of 2.0 / joint only) while the condition holds; selects demonstrated moments at the same gait phase in which the cube was displaced the same way (the expert's restoring responses)",
+  "ends": "as soon as the visual rotation recovers or the evidence is missing",
+  "replaces": "fb1 posture-reset regrasp (round-2 rollouts: two drops after it, no evidence of net benefit)"
+ },
+ "joint_stall_retry": {
+  "condition": "no visual yaw evidence; over 12 decisions: gait progress < 0.20 cycles and mean joint motion < 0.0505 rad/decision; in `rotate` after 40 actions, in `acquire` after 204 actions in the skill",
+  "action": "fitted nominal gait-cycle command template for 5 decisions from the measured phase"
+ },
+ "terminal": "only when the 400-action budget is exhausted"
+}

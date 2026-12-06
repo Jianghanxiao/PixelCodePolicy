@@ -1,0 +1,20 @@
+{
+ "lookat": [
+  -0.12048058956861496,
+  -0.0067137363366782665,
+  0.5576326847076416
+ ],
+ "cameras": {
+  "head": [
+   135.0,
+   -55.0,
+   0.36
+  ],
+  "side": [
+   90.0,
+   -15.0,
+   0.36
+  ]
+ },
+ "note": "free cameras (azimuth deg, elevation deg, distance m) looking at lookat; the policy images are rendered with these at 320x240"
+}

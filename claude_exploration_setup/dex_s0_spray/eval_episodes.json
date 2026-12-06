@@ -1,0 +1,21 @@
+{
+ "episodes": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  108,
+  109,
+  112
+ ],
+ "clean_replay_failed": [
+  107,
+  110,
+  111
+ ],
+ "pool": "100-129",
+ "note": "111 replaced by 112: the clean replay of 111 succeeded once and failed once (GPU nondeterminism); 112 succeeded twice"
+}

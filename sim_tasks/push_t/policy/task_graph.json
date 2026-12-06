@@ -1,0 +1,96 @@
+{
+ "task": "push the T block onto the fixed T-shaped target (pose in params.goal)",
+ "goal_relation": "geodesic pose error E = sqrt(|dc|^2 + rho^2 dtheta^2) of block keypoints (rho = 43.8); equals the RMS point distance near the goal (E <= 1 -> coverage >= 0.96); drive E as low as perception allows (operators stopped at E 4-14 units)",
+ "entities": {
+  "block": "T: bar 120x30 + stem 30x90 (workspace units), quasi-static, frictionless contact",
+  "disc": "robot, radius ~15 (effective contact radius r_eff), kinematic, PD-tracked",
+  "target": "static T outline, pose fitted from the background image"
+ },
+ "skills": {
+  "approach": {
+   "pre": "block pose known (vision or model prediction)",
+   "controller": "visibility-graph path around the T inflated by r_clear, PD-lead commands",
+   "effect": "disc at staging point, block unchanged",
+   "verify": "block pose unchanged (deviation tolerance), disc at staging point"
+  },
+  "push": {
+   "pre": "disc at staging point in front of the chosen contact",
+   "controller": "straight push along the chosen direction for the chosen depth; parameters selected with the fitted push model by time-to-go cost",
+   "effect": "block pose follows model prediction; error E reduced",
+   "verify": "observed block pose vs predicted pose at each decision; outcome logged at boundary"
+  },
+  "settle": {
+   "controller": "hold final target 2 steps",
+   "effect": "contact ends, block static"
+  },
+  "escape": {
+   "pre": "disc overlaps the block (e.g. initial placement)",
+   "controller": "leave along the outward normal of the nearest edge (3 steps), then re-plan"
+  },
+  "hold": {
+   "pre": "E <= e_done or no push improves E",
+   "controller": "retreat to hold_clearance and hold",
+   "verify": "if the episode continues after hold_patience decisions, tighten e_done and refine"
+  }
+ },
+ "transitions": [
+  [
+   "init",
+   "approach+push",
+   "always (plan)"
+  ],
+  [
+   "push",
+   "approach+push",
+   "plan nearly consumed (skill boundary) -> verify effect, select next push"
+  ],
+  [
+   "approach/push",
+   "approach+push",
+   "observed block deviates from predicted effect beyond tolerance -> re-plan"
+  ],
+  [
+   "any",
+   "escape",
+   "disc overlaps the block"
+  ],
+  [
+   "escape",
+   "approach+push",
+   "next decision"
+  ],
+  [
+   "push",
+   "approach+push (other contact)",
+   "no progress at boundary -> contact excluded; 4x -> hold"
+  ],
+  [
+   "any",
+   "hold",
+   "E <= e_done or no improving push (after single-push and two-push lookahead)"
+  ],
+  [
+   "hold",
+   "approach+push",
+   "block disturbed or episode not ended after patience (tighten tolerance)"
+  ]
+ ],
+ "constraints": {
+  "avoid": [
+   "touching the block during approach (clearance r_clear)",
+   "pushing the block into the walls (block vertices kept inside [block_lo, block_hi])",
+   "commands outside [0, 512]"
+  ],
+  "precision_critical": "final pushes when E < ~10 units: small depths, re-planned from fresh observations",
+  "corner_contacts": "contacts closer than corner_margin to convex corners are not used"
+ },
+ "parameters_from_data": [
+  "goal pose",
+  "block template dilation",
+  "background",
+  "PD gains",
+  "push model cog/k/r_eff",
+  "push speed (p75 of demonstrated in-contact speed)",
+  "approach speed (0.9 x p75 of demonstrated free speed)"
+ ]
+}

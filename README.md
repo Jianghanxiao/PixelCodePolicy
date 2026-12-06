@@ -70,11 +70,12 @@ https://github.com/user-attachments/assets/09ac9fc2-1d8f-492d-9a87-0f3cc5d27369
 
 ## News
 
-- **[2026-12]** 🚀 **Pushing Pixel Code Policy to the limit.** Two harder tasks with the same prompt, still with no neural network at inference time. **Ping-pong ball juggling with random kicks** (Franka arm with a paddle, MuJoCo): from two camera images, the code sends 16-step action chunks of paddle poses at 50 Hz and keeps the ball up for 20 s in all 100 test episodes, each with about six random kicks that never appear in its demonstrations (replaying the most similar demonstration without cameras succeeds in 1%, even without kicks). **Pen spinning** (Wuji Hand 2, wuji-mjlab): the code outputs all 20 finger joint angles, 50 times a second, and finishes the 19-second spinning routine in 85% of 200 episodes with a new pen size, mass and friction, against 97% for the released RL policy it learned from. Both in simulation. We can't stop playing with it 🤯 Try it with your Claude on your own tasks! If there's a task you'd love to see and you can get demonstrations for it, feel free to ping us 🙌 ▶ [Video](assets/news/pcp_juggle_pen.mp4)
+- **[2026-12]** 📦 **Code for the simulated tasks.** The final Pixel Code Policies of ping-pong juggling, pen spinning, in-hand cube rotation, Push-T and Dex-S0 spray painting are in [`sim_tasks/`](sim_tasks): code and fitted parameters, one folder per task. The simulation setup Claude explored them in, with install steps and the commands that reproduce the reported numbers, is in [`claude_exploration_setup/`](claude_exploration_setup).
+- **[2026-12]** 🚀 **Pushing Pixel Code Policy to the limit.** Two harder tasks with the same prompt, still with no neural network at inference time. **Ping-pong ball juggling with random kicks** (Franka arm with a paddle, MuJoCo): from two camera images, the code sends 16-step action chunks of paddle poses at 50 Hz and keeps the ball up for 20 s in all 100 test episodes, each with about six random kicks that never appear in its demonstrations (replaying the most similar demonstration without cameras succeeds in 1%, even without kicks). **Pen spinning** (Wuji Hand 2, wuji-mjlab): the code outputs all 20 finger joint angles, 50 times a second, and finishes the 19-second spinning routine in 85% of 200 episodes with a new pen size, mass and friction, against 97% for the released RL policy it learned from. Both in simulation. We can't stop playing with it 🤯 Try it with your Claude on your own tasks! If there's a task you'd love to see and you can get demonstrations for it, feel free to ping us 🙌 ▶ [Video](assets/news/pcp_juggle_pen.mp4) · Code: [juggling](sim_tasks/ping_pong_juggling), [pen spinning](sim_tasks/pen_spinning)
   <br><a href="assets/news/pcp_juggle_pen.mp4"><img src="assets/news/pcp_juggle_pen.gif" alt="Two simulations side by side: a robot arm with a round paddle keeps a ping-pong ball bouncing while arrows mark random kicks to the ball, and a robot hand spins a pen. Under each, counters and the two camera images the code reads." width="100%"></a>
-- **[2026-12]** 🧪 **One prompt, two new tasks.** We let Claude explore Pixel Code Policy on new tasks by itself, with the same prompt and no task description. **In-hand cube rotation** (LEAP hand, MuJoCo Playground): Claude distilled an RL policy into pure code that runs on a CPU and outputs all 16 joint angles, 20 times a second; it keeps the cube spinning (at least two turns in 20 s, no drop) in 89.5% of 200 episodes, against 97.5% for the RL expert it learned from. **Push-T**: from the same 206 human demonstrations and the same 96×96 image as Diffusion Policy, 99.0% success over 500 episodes, against 65.4% for Diffusion Policy (LeRobot's reported result). Both in simulation. Things are becoming interesting! ▶ Videos: [cube rotation](assets/news/pcp_leap_rotate.mp4) · [Push-T](assets/news/pcp_pusht.mp4)
+- **[2026-12]** 🧪 **One prompt, two new tasks.** We let Claude explore Pixel Code Policy on new tasks by itself, with the same prompt and no task description. **In-hand cube rotation** (LEAP hand, MuJoCo Playground): Claude distilled an RL policy into pure code that runs on a CPU and outputs all 16 joint angles, 20 times a second; it keeps the cube spinning (at least two turns in 20 s, no drop) in 89.5% of 200 episodes, against 97.5% for the RL expert it learned from. **Push-T**: from the same 206 human demonstrations and the same 96×96 image as Diffusion Policy, 99.0% success over 500 episodes, against 65.4% for Diffusion Policy (LeRobot's reported result). Both in simulation. Things are becoming interesting! ▶ Videos: [cube rotation](assets/news/pcp_leap_rotate.mp4) · [Push-T](assets/news/pcp_pusht.mp4) · Code: [cube rotation](sim_tasks/cube_rotation), [Push-T](sim_tasks/push_t)
   <br><a href="assets/news/pcp_leap_rotate.mp4"><img src="assets/news/pcp_leap_rotate.gif" alt="A simulated four-finger robot hand, palm up, spins a lettered cube; a side panel shows the 16 joint angles the code outputs for the next 0.8 s and the total angle the cube has turned." width="49%"></a> <a href="assets/news/pcp_pusht.mp4"><img src="assets/news/pcp_pusht.gif" alt="Push-T in simulation: a pusher disc moves a grey T block onto the green T target; a side panel shows the 96x96 image the policy sees and the share of the target covered." width="49%"></a>
-- **[2026-12]** 🖐️ **Pixel Code Policy on a dexterous hand.** Building on the amazing [Dex-S0](https://arxiv.org/abs/2611.38281) framework, Claude adapted its low-level controller into a Pixel Code Policy version: the code itself outputs all 22 hand joint angles. On spray graffiti in simulation (16 perturbation settings × 10 unseen scenes), it succeeds 90% of the time when the high-level plan is perturbed, against 27% when that plan is executed as is. More is coming for Pixel Code Policy, stay tuned! ▶ [Full video](assets/news/pcp_dexs0_spray.mp4)
+- **[2026-12]** 🖐️ **Pixel Code Policy on a dexterous hand.** Building on the amazing [Dex-S0](https://arxiv.org/abs/2611.38281) framework, Claude adapted its low-level controller into a Pixel Code Policy version: the code itself outputs all 22 hand joint angles. On spray graffiti in simulation (16 perturbation settings × 10 unseen scenes), it succeeds 90% of the time when the high-level plan is perturbed, against 27% when that plan is executed as is. More is coming for Pixel Code Policy, stay tuned! ▶ [Full video](assets/news/pcp_dexs0_spray.mp4) · Code: [spray painting](sim_tasks/dex_s0_spray)
   <br><a href="assets/news/pcp_dexs0_spray.mp4"><img src="assets/news/pcp_dexs0_spray.gif" alt="A simulated dexterous hand with a high-level plan that is 5 cm off. Executed as is, the hand knocks the spray can over; with Pixel Code Policy, it grasps the can and paints the circle." width="100%"></a>
 - **[2026-12]** Released the prompt, the real-world policies and the RoboTwin 2.0 policies for all 50 tasks.
 - **[2026-11]** Paper on [arXiv](https://arxiv.org/abs/2611.40331).
@@ -270,6 +271,19 @@ The four adapted programs are in [`real_world/adaptation/`](real_world/adaptatio
 
 The tested program for each of the 50 tasks. See [`robotwin/`](robotwin).
 
+### Simulated tasks
+
+| Task | Simulator | What the policy sees | Runtime code |
+| --- | --- | --- | :---: |
+| [Ping-pong juggling](sim_tasks/ping_pong_juggling) | MuJoCo, Franka Panda with a paddle | 2 RGB cameras + paddle pose | [872 lines](sim_tasks/ping_pong_juggling/policy/policy.py) |
+| [Pen spinning](sim_tasks/pen_spinning) | wuji-mjlab, Wuji Hand 2 | 2 RGB cameras + 20 joint angles | [556 lines](sim_tasks/pen_spinning/policy/policy.py) |
+| [In-hand cube rotation](sim_tasks/cube_rotation) | MuJoCo Playground, LEAP hand | 2 RGB cameras + 16 joint angles | [654 lines](sim_tasks/cube_rotation/policy/policy.py) |
+| [Push-T](sim_tasks/push_t) | gym-pusht | one 96×96 RGB image + pusher position | [1122 lines](sim_tasks/push_t/policy/policy.py) |
+| [Dex-S0 spray painting](sim_tasks/dex_s0_spray) | DexSuite, Sharpa hand | wrist depth + finger angles + upstream plan | [583 lines](sim_tasks/dex_s0_spray/policy/policy.py) |
+
+None of them gets the simulator's object state. Results are on each task page; to run the policies and reproduce
+them, see [`claude_exploration_setup/`](claude_exploration_setup), the simulation setup Claude explored these tasks in.
+
 ## Run a released policy
 
 ```bash
@@ -323,6 +337,8 @@ scripts/
 real_world/<task>/              README + policy/ (run-time files) for 14 real-world tasks
 real_world/adaptation/<case>/   four adapted programs
 robotwin/<task>/                README + policy/ for each of the 50 RoboTwin 2.0 tasks
+sim_tasks/<task>/               README + policy/ for five simulated tasks (juggling, pen, cube, Push-T, Dex-S0)
+claude_exploration_setup/       the simulation setup Claude explored the simulated tasks in: run and reproduce them
 assets/                         videos used in the READMEs
 ```
 

@@ -1,0 +1,30 @@
+{
+ "width": 224,
+ "height": 224,
+ "fx": 204.99667929948097,
+ "fy": 204.99667929948097,
+ "cx": 111.5,
+ "cy": 111.5,
+ "vertical_fov_deg": 57.3,
+ "camera_position_in_wrist": [
+  -0.010200001892525993,
+  0.008999999534293096,
+  -0.07299999979298072
+ ],
+ "camera_quat_wxyz_in_wrist": [
+  0.5000000100596924,
+  0.499999995323182,
+  -0.49999999237795306,
+  -0.5000000022391724
+ ],
+ "camera_axes": "renderer convention: the camera looks along its -z axis, +y is image up, +x image right",
+ "depth": "z-depth along the optical axis in metres, clipped at 0.30 m (values >= 0.30 mean nothing nearer)",
+ "table_check": {
+  "z_percentiles": [
+   0.4675,
+   0.4729,
+   0.478
+  ],
+  "valid_pixels": 5785
+ }
+}

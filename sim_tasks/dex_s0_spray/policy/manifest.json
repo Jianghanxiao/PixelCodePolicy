@@ -1,0 +1,10 @@
+{
+ "entrypoint": "policy.py:load_policy",
+ "task": "spray",
+ "version": "1.2-fb2",
+ "artifacts": {
+  "params.npz": "066791f76c62647db1fd7bd2611bc8d2468523779c9ea84ae34a16146c8b6977",
+  "config.json": "549f49d9059e85fe25114ffd918b795cb25f88f7a7e4780cd51a66500737282b",
+  "calibration.json": "95012e78dd8a30e07731d8ec0147de5cc8f539269e68ea025487cc97bde52c9f"
+ }
+}

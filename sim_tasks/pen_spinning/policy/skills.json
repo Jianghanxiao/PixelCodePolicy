@@ -1,0 +1,157 @@
+{
+ "task": "task_h",
+ "description": "in-hand rod twirling: rotate the rod in the palm-up hand by about 922 deg (head-view projection) through a time-locked finger-gaiting choreography and hold it at the final orientation",
+ "skills": [
+  {
+   "name": "settle_initial_grasp",
+   "kind": "hold",
+   "start": 0,
+   "end": 151,
+   "rod_angle_start_deg": -52.20294078656116,
+   "rod_angle_end_deg": -52.315434571373686,
+   "rotation_deg": -0.11249378481252847,
+   "flip_peak": [],
+   "verify_time": 151,
+   "rod_angle_tolerance_deg": 8.0,
+   "demo_abs_angle_dev_deg_q99_at_end": 3.1610371610912846,
+   "expected_effect": "rod rotated by -0 deg (head view) to the demonstrated angle; rod still inside the demonstrated presence region"
+  },
+  {
+   "name": "twirl_1",
+   "kind": "twirl",
+   "start": 151,
+   "end": 231,
+   "rod_angle_start_deg": -52.315434571373686,
+   "rod_angle_end_deg": -187.11122754869663,
+   "rotation_deg": -134.79579297732295,
+   "flip_peak": [
+    221
+   ],
+   "verify_time": 231,
+   "rod_angle_tolerance_deg": 36.662841796875,
+   "demo_abs_angle_dev_deg_q99_at_end": 15.641118633950791,
+   "expected_effect": "rod rotated by -135 deg (head view) to the demonstrated angle; rod still inside the demonstrated presence region"
+  },
+  {
+   "name": "twirl_2",
+   "kind": "twirl",
+   "start": 231,
+   "end": 314,
+   "rod_angle_start_deg": -187.11122754869663,
+   "rod_angle_end_deg": -321.7570644817017,
+   "rotation_deg": -134.64583693300509,
+   "flip_peak": [
+    301
+   ],
+   "verify_time": 314,
+   "rod_angle_tolerance_deg": 12.493799209594727,
+   "demo_abs_angle_dev_deg_q99_at_end": 5.8614188388945605,
+   "expected_effect": "rod rotated by -135 deg (head view) to the demonstrated angle; rod still inside the demonstrated presence region"
+  },
+  {
+   "name": "twirl_3",
+   "kind": "twirl",
+   "start": 314,
+   "end": 443,
+   "rod_angle_start_deg": -321.7570644817017,
+   "rod_angle_end_deg": -585.6524734762696,
+   "rotation_deg": -263.8954089945679,
+   "flip_peak": [
+    431
+   ],
+   "verify_time": 443,
+   "rod_angle_tolerance_deg": 65.9480972290039,
+   "demo_abs_angle_dev_deg_q99_at_end": 32.97404886323633,
+   "expected_effect": "rod rotated by -264 deg (head view) to the demonstrated angle; rod still inside the demonstrated presence region"
+  },
+  {
+   "name": "twirl_4",
+   "kind": "twirl",
+   "start": 443,
+   "end": 518,
+   "rod_angle_start_deg": -585.6524734762696,
+   "rod_angle_end_deg": -704.5735262704968,
+   "rotation_deg": -118.9210527942272,
+   "flip_peak": [
+    510
+   ],
+   "verify_time": 518,
+   "rod_angle_tolerance_deg": 30.47503662109375,
+   "demo_abs_angle_dev_deg_q99_at_end": 9.244288685311917,
+   "expected_effect": "rod rotated by -119 deg (head view) to the demonstrated angle; rod still inside the demonstrated presence region"
+  },
+  {
+   "name": "twirl_5",
+   "kind": "twirl",
+   "start": 518,
+   "end": 556,
+   "rod_angle_start_deg": -704.5735262704968,
+   "rod_angle_end_deg": -748.4549311257997,
+   "rotation_deg": -43.88140485530289,
+   "flip_peak": [
+    544
+   ],
+   "verify_time": 556,
+   "rod_angle_tolerance_deg": 19.817636489868164,
+   "demo_abs_angle_dev_deg_q99_at_end": 9.908818254616758,
+   "expected_effect": "rod rotated by -44 deg (head view) to the demonstrated angle; rod still inside the demonstrated presence region"
+  },
+  {
+   "name": "twirl_6",
+   "kind": "twirl",
+   "start": 556,
+   "end": 649,
+   "rod_angle_start_deg": -748.4549311257997,
+   "rod_angle_end_deg": -929.3508644941581,
+   "rotation_deg": -180.89593336835844,
+   "flip_peak": [
+    632
+   ],
+   "verify_time": 649,
+   "rod_angle_tolerance_deg": 37.1198844909668,
+   "demo_abs_angle_dev_deg_q99_at_end": 11.087068131163965,
+   "expected_effect": "rod rotated by -181 deg (head view) to the demonstrated angle; rod still inside the demonstrated presence region"
+  },
+  {
+   "name": "final_align",
+   "kind": "align",
+   "start": 649,
+   "end": 736,
+   "rod_angle_start_deg": -929.3508644941581,
+   "rod_angle_end_deg": -972.7553203702233,
+   "rotation_deg": -43.404455876065185,
+   "flip_peak": [],
+   "verify_time": 736,
+   "rod_angle_tolerance_deg": 9.813362121582031,
+   "demo_abs_angle_dev_deg_q99_at_end": 4.778495897687408,
+   "expected_effect": "rod rotated by -43 deg (head view) to the demonstrated angle; rod still inside the demonstrated presence region"
+  },
+  {
+   "name": "final_hold",
+   "kind": "hold",
+   "start": 736,
+   "end": 1019,
+   "rod_angle_start_deg": -972.7553203702233,
+   "rod_angle_end_deg": -974.7626890616268,
+   "rotation_deg": -2.007368691403485,
+   "flip_peak": [],
+   "verify_time": 1018,
+   "rod_angle_tolerance_deg": 12.890417098999023,
+   "demo_abs_angle_dev_deg_q99_at_end": 6.433700308693761,
+   "expected_effect": "rod rotated by -2 deg (head view) to the demonstrated angle; rod still inside the demonstrated presence region"
+  }
+ ],
+ "goal": {
+  "head_theta_deg_median": -974.4916381835938,
+  "head_theta_dev_deg_q99": 5.366717560518748,
+  "side_theta_deg_median": 14.75850456515524,
+  "side_theta_deg_q01_q99": [
+   7.8509224448174475,
+   21.673185497465354
+  ],
+  "total_rotation_deg": -922.0225830078125
+ },
+ "decision_period": 4,
+ "horizon": 16,
+ "transition_rule": "time-locked linear chain (demonstrations are time-aligned to the step); verification at each boundary; no retry is demonstrated"
+}

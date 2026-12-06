@@ -1,0 +1,30 @@
+{
+ "entrypoint": "policy.py:load_policy",
+ "artifacts": {
+  "params.npz": "2b68126bebd5b538fbad488ed50459d0d5f0d58ce1b19b1fc1a640716cf1aed0",
+  "policy_params.json": "f69a04baa4f2c0191129879eb3126ba2a310671e173d2957822ff4d70206cbf4",
+  "task_structure.json": "9a0e274f44ed770a39cf0c99095fe5ffe985b47440c029a3ef73b9bb58623ecd"
+ },
+ "observation_cameras": [
+  "head",
+  "side"
+ ],
+ "robot_state_mode": "current",
+ "initial_state": false,
+ "task": "task_g",
+ "version": "1.2.0-fb2",
+ "source_files": {
+  "policy.py": "c1658ac15f35b51c6c48a961138df77a1d629960f07e4f86388e8de3f807d4c3",
+  "features.py": "8ed97f9c2917903b65db84aa442ab42fb489b1bfdceb64101f6df0f7d8dd278f",
+  "cube_tracker.py": "ecd2d859fa81cfcb40b90bb84fb5711427ad5d9d642a2253910db1a58f9a9485",
+  "fit.py": "19d30631f56138ff3f12221f87c4cfa66ed9a711126d95ad3829e9ba9118ab7e"
+ },
+ "demonstrations": {
+  "path": "../../../../data/pcp/task_g.zarr",
+  "episodes": 50,
+  "first_id": "task_g_000",
+  "last_id": "task_g_049",
+  "fitted_on": 50,
+  "excluded": []
+ }
+}

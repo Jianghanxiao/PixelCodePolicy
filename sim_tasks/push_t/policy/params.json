@@ -1,0 +1,105 @@
+{
+ "interface": {
+  "action_low": 0.0,
+  "action_high": 512.0,
+  "horizon": 16,
+  "execute": 8
+ },
+ "goal": {
+  "pose": [
+   257.6329760307505,
+   257.0151409110987,
+   0.784894301765358
+  ]
+ },
+ "vision": {
+  "y_fill": 158.485,
+  "delta": 2.4180561613474887,
+  "soft": 5.333333333333333,
+  "agent_mask_r": 24.0,
+  "rms_ok": 0.13
+ },
+ "model": {
+  "kp": 100.0,
+  "kv": 20.0,
+  "nsub": 10,
+  "cog": [
+   -0.04751770006005378,
+   44.73268349867208
+  ],
+  "k": 54.85405442744453,
+  "r_eff": 14.403066185717565
+ },
+ "planner": {
+  "corner_margin": 7.0,
+  "contact_spacing": 6.0,
+  "betas_deg": [
+   -25.0,
+   0.0,
+   25.0
+  ],
+  "gap": 10.0,
+  "r_clear": 22.0,
+  "agent_lo": 15.0,
+  "agent_hi": 497.0,
+  "cmd_lo": 2.0,
+  "cmd_hi": 510.0,
+  "v_app": 16.13,
+  "v_push": 7.84,
+  "v_corner": 8.0,
+  "decel": 25.0,
+  "lead": 2,
+  "settle": 2,
+  "ds": 2.5,
+  "depth_max": 150.0,
+  "app_overhead": 2.0,
+  "v_prog": 2.83,
+  "t_fine": 12.47,
+  "e_s": 1.0,
+  "rho": 2.5,
+  "min_gain": 0.5,
+  "min_ratio": 0.97,
+  "block_lo": 12.0,
+  "block_hi": 500.0,
+  "min_travel": 12.0,
+  "cont_radius": 4.0,
+  "cont_betas_deg": [
+   -15.0,
+   0.0,
+   15.0
+  ],
+  "max_attempts": 12,
+  "approach_disturb": 0.5,
+  "verify_abs": 2.0,
+  "verify_rel": 0.15,
+  "lookahead_k": 10,
+  "lookahead_depth": 120.0,
+  "lookahead_ratio": 0.92,
+  "lookahead_spacing": 12.0
+ },
+ "execution": {
+  "e_done": 1.2,
+  "e_floor": 0.5,
+  "e_tighten": 0.7,
+  "hold_patience": 2,
+  "hold_exit_factor": 2.5,
+  "hold_clearance": 30.0,
+  "min_visible": 0.45,
+  "min_support": 0.75,
+  "agent_resync": 1.0,
+  "static_merge_pos": 2.5,
+  "static_merge_ang_deg": 2.0,
+  "static_merge_max": 6,
+  "tol_frac": 0.3,
+  "tol_pos_min": 1.5,
+  "tol_pos_max": 4.0,
+  "tol_ang_min_deg": 1.2,
+  "tol_ang_max_deg": 3.0,
+  "replan_remaining": 8,
+  "overlap_margin": 1.0,
+  "escape_clearance": 10.0,
+  "progress_abs": 0.2,
+  "progress_rel": 0.03,
+  "max_no_progress": 4
+ }
+}
